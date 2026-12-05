@@ -3,10 +3,10 @@
  "generated": "2026-12-05",
  "source": "Meine_Rezeptsammlung_2026.pdf",
  "counts": {
-  "total": 168,
-  "einzelrezepte": 2,
+  "total": 217,
+  "einzelrezepte": 13,
   "weltkueche": 164,
-  "us-klassiker": 2
+  "us-klassiker": 40
  },
  "recipes": [
   {
@@ -15878,6 +15878,358 @@
    ]
   },
   {
+   "id": "texas-smash-burger-hausgemachte-pommes",
+   "title": "Texas Smash Burger & Hausgemachte Pommes",
+   "collection": "us-klassiker",
+   "region": "US-Klassiker",
+   "category": null,
+   "servings": 2,
+   "servingsEstimated": false,
+   "servingsNote": null,
+   "image": "texas-smash-burger-hausgemachte-pommes.webp",
+   "imageSource": "ai",
+   "description": null,
+   "tip": null,
+   "details": [],
+   "dataNotes": [],
+   "sourcePages": [
+    161,
+    162
+   ],
+   "ingredients": [
+    {
+     "amount": 300.0,
+     "unit": "g",
+     "item": "Rindsfaschiertes (ca. 20 % Fettanteil)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "",
+     "item": "Burger-Buns (Brioche-Brötchen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 4.0,
+     "unit": "Scheibe",
+     "item": "Cheddar-Käse",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 0.5,
+     "unit": "",
+     "item": "rote Zwiebel (in feine Ringe geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Essiggurkerl (in dünne Scheiben geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "",
+     "item": "vorwiegend festkochende Erdäpfel",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Butterschmalz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "item": "ausreichend Pflanzenöl zum Frittieren, Salz, grober Pfeffer",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Homemade Fries: Erdäpfel in gleichmäßige Stifte schneiden und ca. 30 Minuten in kaltem Wasser wässern. Danach gründlich abtrocknen. In Pflanzenöl bei ca. 140 °C etwa 5 bis 6 Minuten vorgaren, herausheben und abtropfen lassen. Vor dem Servieren bei 180 °C in 2 bis 3 Minuten goldbraun und knusprig ausbacken, anschließend sofort salzen.",
+     "group": null
+    },
+    {
+     "text": "Burger: Das Faschierte in 4 gleich große Kugeln formen. Eine schwere Gusspfanne stark erhitzen.",
+     "group": null
+    },
+    {
+     "text": "Die Buns halbieren und die Schnittflächen in etwas Butterschmalz goldbraun anrösten.",
+     "group": null
+    },
+    {
+     "text": "Fleischkugeln in die rauchend heiße Pfanne legen und sofort mit einem stabilen Spatel hauchdünn flachdrücken. Kräftig salzen und pfeffern.",
+     "group": null
+    },
+    {
+     "text": "Nach rund 90 Sekunden wenden, direkt mit je einer Scheibe Cheddar belegen und schmelzen lassen.",
+     "group": null
+    },
+    {
+     "text": "Je zwei Patties aufeinandersetzen, in die Buns füllen und mit Zwiebelringen und Gurkerlscheiben garnieren.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "baked-mac-and-cheese-ueberbackene-kaesemakkaroni",
+   "title": "Baked Mac and Cheese (Überbackene Käsemakkaroni)",
+   "collection": "us-klassiker",
+   "region": "US-Klassiker",
+   "category": null,
+   "servings": 2,
+   "servingsEstimated": false,
+   "servingsNote": null,
+   "image": "baked-mac-and-cheese-ueberbackene-kaesemakkaroni.webp",
+   "imageSource": "ai",
+   "description": null,
+   "tip": null,
+   "details": [],
+   "dataNotes": [],
+   "sourcePages": [
+    162,
+    163
+   ],
+   "ingredients": [
+    {
+     "amount": 180.0,
+     "unit": "g",
+     "item": "Hörnchen oder kurze Makkaroni",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 25.0,
+     "unit": "g",
+     "item": "Butter",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 25.0,
+     "unit": "g",
+     "item": "glattes Mehl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 250.0,
+     "unit": "ml",
+     "item": "Vollmilch",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 80.0,
+     "unit": "ml",
+     "item": "Schlagobers",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 120.0,
+     "unit": "g",
+     "item": "kräftiger Bergkäse oder Cheddar (gerieben)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 40.0,
+     "unit": "g",
+     "item": "Gouda (gerieben)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 0.5,
+     "unit": "TL",
+     "item": "Estragonsenf oder Dijonsenf",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Semmelbrösel",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "item": "nach Geschmack Muskatnuss (frisch gerieben), Salz, weißer Pfeffer",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Backrohr auf 190 °C Ober-/Unterhitze vorheizen.",
+     "group": null
+    },
+    {
+     "text": "Teigwaren in reichlich Salzwasser ca. 2 Minuten kürzer als bissfest kochen und abseihen.",
+     "group": null
+    },
+    {
+     "text": "Butter in einem Topf schmelzen, Mehl beigeben und unter Rühren hell anschwitzen (Einbrenn).",
+     "group": null
+    },
+    {
+     "text": "Milch und Schlagobers langsam unter ständigem Schlagen mit der Schneerute zugießen. Einmal aufkochen und leicht eindicken lassen.",
+     "group": null
+    },
+    {
+     "text": "Vom Herd nehmen, Senf, Muskatnuss, Salz, Pfeffer und drei Viertel des geriebenen Käses einrühren, bis eine cremige Sauce entsteht.",
+     "group": null
+    },
+    {
+     "text": "Hörnchen unter die Käsesauce heben, in eine gebutterte Auflaufform füllen und mit dem restlichen Käse sowie den Semmelbröseln bestreuen.",
+     "group": null
+    },
+    {
+     "text": "Im vorgeheizten Rohr ca. 20 Minuten backen, bis die Kruste schön goldbraun überbacken ist.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "southern-fried-chicken-buttermilk-biscuits",
+   "title": "Southern Fried Chicken & Buttermilk Biscuits",
+   "collection": "us-klassiker",
+   "region": "US-Klassiker",
+   "category": null,
+   "servings": 2,
+   "servingsEstimated": false,
+   "servingsNote": null,
+   "image": "southern-fried-chicken-buttermilk-biscuits.webp",
+   "imageSource": "ai",
+   "description": null,
+   "tip": null,
+   "details": [],
+   "dataNotes": [],
+   "sourcePages": [
+    163,
+    164
+   ],
+   "ingredients": [
+    {
+     "amount": 4.0,
+     "unit": "",
+     "item": "Hühneroberkeulen (ausgelöst) oder Hühnerbrustfilets",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 290.0,
+     "unit": "ml",
+     "item": "Buttermilch (200 ml für Hendl, 90 ml für Biscuits)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 300.0,
+     "unit": "g",
+     "item": "glattes Mehl (150 g für Panier, 150 g für Biscuits)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 50.0,
+     "unit": "g",
+     "item": "kalte Butter (in Würfeln)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Backpulver",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 0.25,
+     "unit": "TL",
+     "item": "Natron",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "item": "Gewürze Paprikapulver edelsüß, Knoblauchpulver, Zwiebelpulver, Cayennepfeffer, Salz, Pfeffer",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "item": "reichlich Pflanzenöl zum Ausbacken",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Buttermilch-Biscuits: Backrohr auf 210 °C vorheizen. 150 g Mehl mit Backpulver, Natron und 1/2 TL Salz vermengen. Die kalte Butter rasch abbröseln. 90 ml kalte Buttermilch kurz unterkneten. Den Teig 2 cm dick ausrollen, 4 runde Teigstücke ausstechen und auf ein Backblech legen. Im Rohr ca. 12 bis 15 Minuten backen, bis sie schön aufgegangen sind.",
+     "group": null
+    },
+    {
+     "text": "Fried Chicken: Das Hühnerfleisch mit 200 ml Buttermilch, einer zerdrückten Knoblauchzehe, Salz und Pfeffer marinieren.",
+     "group": null
+    },
+    {
+     "text": "Das restliche Mehl (150 g) mit 1 TL Paprikapulver, 1/2 TL Knoblauchpulver, 1/2 TL Zwiebelpulver, Cayennepfeffer und Salz vermischen.",
+     "group": null
+    },
+    {
+     "text": "Hühnerteile aus der Buttermilch nehmen, im Würzmehl wälzen, nochmals kurz durch Buttermilch ziehen und wieder fest mehlieren, sodass eine schuppige Kruste entsteht.",
+     "group": null
+    },
+    {
+     "text": "In heißem Öl bei mittlerer Hitze ca. 6 bis 8 Minuten pro Seite goldbraun und knusprig ausbacken. Auf Küchenrolle abtropfen lassen.",
+     "group": null
+    }
+   ]
+  },
+  {
    "id": "louisiana-shrimp-po-boy-knuspriges-garnelen-sandwich",
    "title": "Louisiana Shrimp Po' Boy (Knuspriges Garnelen-Sandwich)",
    "collection": "us-klassiker",
@@ -15989,6 +16341,4263 @@
     },
     {
      "text": "Die Sandwich-Stangerl längs einschneiden, mit der Remoulade bestreichen und mit Salatstreifen, Paradeiserscheiben sowie den Garnelen füllen.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "chicago-deep-dish-mini-pizza",
+   "title": "Chicago Deep Dish Mini-Pizza",
+   "collection": "us-klassiker",
+   "region": "US-Klassiker",
+   "category": null,
+   "servings": 2,
+   "servingsEstimated": false,
+   "servingsNote": null,
+   "image": "chicago-deep-dish-mini-pizza.webp",
+   "imageSource": "ai",
+   "description": null,
+   "tip": null,
+   "details": [],
+   "dataNotes": [],
+   "sourcePages": [
+    165,
+    166
+   ],
+   "ingredients": [
+    {
+     "amount": 160.0,
+     "unit": "g",
+     "item": "glattes Mehl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 25.0,
+     "unit": "g",
+     "item": "Maisgrieß (Polenta)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 0.5,
+     "unit": "",
+     "item": "Trockengerm",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 90.0,
+     "unit": "ml",
+     "item": "lauwarmes Wasser",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 150.0,
+     "unit": "g",
+     "item": "Mozzarella (in Scheiben)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "g",
+     "item": "grobe Bratwurst (aus der Haut gedrückt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "g",
+     "item": "geschälte Paradeiser aus der Dose (grob zerkleinert)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 30.0,
+     "unit": "g",
+     "item": "Parmesan (gerieben)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "item": "nach Geschmack Olivenöl, Knoblauch, getrockneter Oregano, Salz, Pfeffer, Prise Zucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mehl, Polenta, Germ, 1/2 TL Salz und eine Prise Zucker mit 90 ml Wasser und 2 EL Olivenöl verkneten. Zugedeckt 45 Minuten an einem warmen Ort rasten lassen.",
+     "group": null
+    },
+    {
+     "text": "Backrohr auf 220 °C Ober-/Unterhitze vorheizen. Zwei kleine runde ofenfeste Formen oder Pfannen (ca. 16–18 cm) mit Öl einreiben.",
+     "group": null
+    },
+    {
+     "text": "Paradeiser mit gehacktem Knoblauch, Oregano, Salz und Pfeffer kurz einkochen lassen, bis eine dickflüssige Sauce entsteht.",
+     "group": null
+    },
+    {
+     "text": "Teig teilen, ausrollen und in die Formen legen, dabei einen 3 cm hohen Rand hochziehen.",
+     "group": null
+    },
+    {
+     "text": "Umgekehrte Schichtung: Zuerst die Mozzarellascheiben auf den Teigboden legen, darauf kleine Flocken des Bratwurstbräts verteilen. Die dicke Paradeisersauce gleichmäßig darübergeben und abschließend mit geriebenem Parmesan bestreuen.",
+     "group": null
+    },
+    {
+     "text": "Im vorgeheizten Rohr ca. 25 bis 30 Minuten backen, bis der Rand tiefgoldbraun gebacken ist. Vor dem Aufschneiden 5 Minuten rasten lassen.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "louisiana-gumbo-2",
+   "title": "Louisiana Gumbo",
+   "collection": "us-klassiker",
+   "region": "US-Klassiker",
+   "category": null,
+   "servings": 2,
+   "servingsEstimated": false,
+   "servingsNote": null,
+   "image": "louisiana-gumbo-2.webp",
+   "imageSource": "ai",
+   "description": null,
+   "tip": null,
+   "details": [],
+   "dataNotes": [],
+   "sourcePages": [
+    167
+   ],
+   "ingredients": [
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Pflanzenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "glattes Mehl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Zwiebel (fein gewürfelt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Stange",
+     "item": "Stangensellerie (fein gewürfelt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "grüne Paprika (gewürfelt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "",
+     "item": "Knoblauchzehen (gepresst)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 150.0,
+     "unit": "g",
+     "item": "Rauchwurst (z.B. Käsekrainer, in Scheiben)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 150.0,
+     "unit": "g",
+     "item": "Garnelen (geputzt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 500.0,
+     "unit": "ml",
+     "item": "Rindssuppe",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 0.5,
+     "unit": "TL",
+     "item": "Cajun-Gewürz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "item": "nach Geschmack Salz, Pfeffer, frische Petersilie",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Öl und Mehl in einem Topf bei mittlerer Hitze unter ständigem Rühren dunkelbraun anrösten (Einbrenn).",
+     "group": null
+    },
+    {
+     "text": "Zwiebel, Sellerie, Paprika und Knoblauch beigeben und kurz mitrösten.",
+     "group": null
+    },
+    {
+     "text": "Rauchwurst und Gewürze hinzufügen, mit Rindssuppe aufgießen und ca. 20 Minuten köcheln lassen.",
+     "group": null
+    },
+    {
+     "text": "Garnelen hinzufügen und weitere 5 Minuten mitgaren. Mit Petersilie bestreut servieren.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "georgia-peach-cobbler",
+   "title": "Georgia Peach Cobbler",
+   "collection": "us-klassiker",
+   "region": "US-Klassiker",
+   "category": null,
+   "servings": 2,
+   "servingsEstimated": false,
+   "servingsNote": null,
+   "image": "georgia-peach-cobbler.webp",
+   "imageSource": "ai",
+   "description": null,
+   "tip": null,
+   "details": [],
+   "dataNotes": [],
+   "sourcePages": [
+    168
+   ],
+   "ingredients": [
+    {
+     "amount": 3.0,
+     "unit": "",
+     "item": "reife Pfirsiche (gewürfelt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 50.0,
+     "unit": "g",
+     "item": "Kristallzucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Zitronensaft",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 50.0,
+     "unit": "g",
+     "item": "Butter (weich)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 50.0,
+     "unit": "g",
+     "item": "glattes Mehl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 50.0,
+     "unit": "g",
+     "item": "Zucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Backpulver",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 60.0,
+     "unit": "ml",
+     "item": "Vollmilch",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Backrohr auf 180 °C Ober-/Unterhitze vorheizen. Pfirsiche mit Zitronensaft und 50 g Kristallzucker in einer kleinen Auflaufform mischen.",
+     "group": null
+    },
+    {
+     "text": "Butter, Mehl, Zucker, Backpulver und Milch zu einem glatten Teig verrühren.",
+     "group": null
+    },
+    {
+     "text": "Den Teig löffelweise über die Pfirsiche verteilen.",
+     "group": null
+    },
+    {
+     "text": "Im Rohr ca. 30 Minuten backen, bis der Cobbler goldbraun ist.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "maryland-crab-cakes",
+   "title": "Maryland Crab Cakes",
+   "collection": "us-klassiker",
+   "region": "US-Klassiker",
+   "category": null,
+   "servings": 2,
+   "servingsEstimated": false,
+   "servingsNote": null,
+   "image": "maryland-crab-cakes.webp",
+   "imageSource": "ai",
+   "description": null,
+   "tip": null,
+   "details": [],
+   "dataNotes": [],
+   "sourcePages": [
+    168,
+    169
+   ],
+   "ingredients": [
+    {
+     "amount": 200.0,
+     "unit": "g",
+     "item": "Krabbenfleisch",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Semmelbrösel",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Mayonnaise",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Senf",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Ei",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "item": "nach Geschmack Petersilie, Schuss Worcestershire-Sauce, Salz, Pfeffer",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Krabbenfleisch mit Semmelbröseln, Mayonnaise, Senf, Ei und Gewürzen vorsichtig vermengen, damit das Fleisch nicht zerfällt.",
+     "group": null
+    },
+    {
+     "text": "Zwei flache Laibchen formen.",
+     "group": null
+    },
+    {
+     "text": "In einer Pfanne mit etwas Öl bei mittlerer Hitze ca. 3–4 Minuten pro Seite goldbraun braten.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "philly-cheesesteak-kaese-steak-sandwich",
+   "title": "Philly Cheesesteak (Käse-Steak-Sandwich)",
+   "collection": "us-klassiker",
+   "region": "US-Klassiker",
+   "category": null,
+   "servings": 2,
+   "servingsEstimated": false,
+   "servingsNote": null,
+   "image": "philly-cheesesteak-kaese-steak-sandwich.webp",
+   "imageSource": "ai",
+   "description": null,
+   "tip": null,
+   "details": [],
+   "dataNotes": [],
+   "sourcePages": [
+    169,
+    170
+   ],
+   "ingredients": [
+    {
+     "amount": 250.0,
+     "unit": "g",
+     "item": "Rindssteak (in dünne Streifen geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "",
+     "item": "Weißbrot-Stangerl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Zwiebel (in Streifen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 0.5,
+     "unit": "",
+     "item": "grüne Paprika (in Streifen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 4.0,
+     "unit": "Scheibe",
+     "item": "Provolone oder Schmelzkäse",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Pflanzenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "item": "nach Geschmack Salz, Pfeffer",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Zwiebel und Paprika in Öl anbraten.",
+     "group": null
+    },
+    {
+     "text": "Steakstreifen dazugeben, kurz scharf anbraten, würzen.",
+     "group": null
+    },
+    {
+     "text": "Käse darauflegen, bis er schmilzt. In die aufgeschnittenen Stangerl füllen.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "lobster-roll-hummer-sandwich",
+   "title": "Lobster Roll (Hummer-Sandwich)",
+   "collection": "us-klassiker",
+   "region": "US-Klassiker",
+   "category": null,
+   "servings": 2,
+   "servingsEstimated": false,
+   "servingsNote": null,
+   "image": "lobster-roll-hummer-sandwich.webp",
+   "imageSource": "ai",
+   "description": null,
+   "tip": null,
+   "details": [],
+   "dataNotes": [],
+   "sourcePages": [
+    170
+   ],
+   "ingredients": [
+    {
+     "amount": 200.0,
+     "unit": "g",
+     "item": "gekochtes Hummerfleisch (grob zerpflückt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "",
+     "item": "Hot-Dog-Buns (Brioche)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Mayonnaise",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Zitronensaft",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Stange",
+     "item": "Stangensellerie (fein gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "item": "etwas Schnittlauch, Salz, Pfeffer",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Hummerfleisch mit Mayonnaise, Zitronensaft, Sellerie und Schnittlauch vermengen. Mit Salz und Pfeffer abschmecken.",
+     "group": null
+    },
+    {
+     "text": "Die Buns in Butter anrösten und mit der Hummer-Mischung füllen.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "key-lime-pie-limetten-tarte",
+   "title": "Key Lime Pie (Limetten-Tarte)",
+   "collection": "us-klassiker",
+   "region": "US-Klassiker",
+   "category": null,
+   "servings": 2,
+   "servingsEstimated": false,
+   "servingsNote": null,
+   "image": "key-lime-pie-limetten-tarte.webp",
+   "imageSource": "ai",
+   "description": null,
+   "tip": null,
+   "details": [],
+   "dataNotes": [],
+   "sourcePages": [
+    171
+   ],
+   "ingredients": [
+    {
+     "amount": 150.0,
+     "unit": "g",
+     "item": "Butterkekse (zerbröselt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 60.0,
+     "unit": "g",
+     "item": "Butter (geschmolzen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 300.0,
+     "unit": "g",
+     "item": "Kondensmilch (gezuckert)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "ml",
+     "item": "Limettensaft",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Bio-Limette (Schale davon)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "ml",
+     "item": "Schlagobers (steif geschlagen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Kekskrümel mit Butter vermengen und in zwei kleine Formen als Boden drücken.",
+     "group": null
+    },
+    {
+     "text": "Kondensmilch mit Limettensaft und Abrieb glatt rühren. Die Creme auf die Böden verteilen.",
+     "group": null
+    },
+    {
+     "text": "Mindestens 3 Stunden kühlen. Vor dem Servieren mit Schlagobers garnieren.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "burnt-ends-karamellisierte-rindfleischwuerfel",
+   "title": "Burnt Ends (Karamellisierte Rindfleischwürfel)",
+   "collection": "us-klassiker",
+   "region": "US-Klassiker",
+   "category": null,
+   "servings": 2,
+   "servingsEstimated": false,
+   "servingsNote": null,
+   "image": "burnt-ends-karamellisierte-rindfleischwuerfel.webp",
+   "imageSource": "ai",
+   "description": null,
+   "tip": null,
+   "details": [],
+   "dataNotes": [],
+   "sourcePages": [
+    171,
+    172
+   ],
+   "ingredients": [
+    {
+     "amount": 300.0,
+     "unit": "g",
+     "item": "Rindfleisch (fettreich, gewürfelt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "BBQ-Sauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "brauner Zucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "item": "je 1/2 TL Knoblauchpulver, Paprikapulver, Salz, Pfeffer",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Fleischwürfel mit Gewürzen vermengen.",
+     "group": null
+    },
+    {
+     "text": "Im Ofen bei 150 °C ca. 2 Stunden garen.",
+     "group": null
+    },
+    {
+     "text": "Mit BBQ-Sauce bestreichen und weitere 15 Minuten karamellisieren lassen.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "nashville-hot-chicken-scharfes-hendl-nach-nashville-art",
+   "title": "Nashville Hot Chicken (Scharfes Hendl nach Nashville-Art)",
+   "collection": "us-klassiker",
+   "region": "US-Klassiker",
+   "category": null,
+   "servings": 2,
+   "servingsEstimated": false,
+   "servingsNote": null,
+   "image": "nashville-hot-chicken-scharfes-hendl-nach-nashville-art.webp",
+   "imageSource": "ai",
+   "description": null,
+   "tip": null,
+   "details": [],
+   "dataNotes": [],
+   "sourcePages": [
+    172
+   ],
+   "ingredients": [
+    {
+     "amount": 2.0,
+     "unit": "",
+     "item": "Hühnerbrustfilets",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "ml",
+     "item": "Buttermilch",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "g",
+     "item": "glattes Mehl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Cayennepfeffer",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "scharfes Paprikapulver",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "geschmolzene Butter",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "item": "nach Geschmack Salz, Pflanzenöl zum Ausbacken",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Hühnerbrustfilets mit Buttermilch und Salz würzen, 30 Min. ziehen lassen.",
+     "group": null
+    },
+    {
+     "text": "In einer Mischung aus Mehl, etwas Salz und Pfeffer wenden.",
+     "group": null
+    },
+    {
+     "text": "In heißem Öl ca. 6-8 Min. knusprig ausbacken.",
+     "group": null
+    },
+    {
+     "text": "Butter mit Cayennepfeffer und Paprikapulver verrühren und die heißen Hendlstücke darin wenden.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "apple-cider-donuts-apfelmost-krapfen",
+   "title": "Apple Cider Donuts (Apfelmost-Krapfen)",
+   "collection": "us-klassiker",
+   "region": "US-Klassiker",
+   "category": null,
+   "servings": 2,
+   "servingsEstimated": false,
+   "servingsNote": null,
+   "image": "apple-cider-donuts-apfelmost-krapfen.webp",
+   "imageSource": "ai",
+   "description": null,
+   "tip": null,
+   "details": [],
+   "dataNotes": [],
+   "sourcePages": [
+    175
+   ],
+   "ingredients": [
+    {
+     "amount": 250.0,
+     "unit": "g",
+     "item": "Mehl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Backpulver",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 0.5,
+     "unit": "TL",
+     "item": "Zimt",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Ei",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 60.0,
+     "unit": "ml",
+     "item": "Apfelmost (eingekocht)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 30.0,
+     "unit": "g",
+     "item": "Butter (weich)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 50.0,
+     "unit": "g",
+     "item": "Zucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Alle Zutaten zu einem glatten Teig verkneten, 30 Min. kühlen.",
+     "group": null
+    },
+    {
+     "text": "Ringe ausstechen und im heißen Öl goldbraun ausbacken.",
+     "group": null
+    },
+    {
+     "text": "In einer Zucker-Zimt-Mischung wälzen.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "chocolate-chip-cookies-schokolade-kekse",
+   "title": "Chocolate Chip Cookies (Schokolade-Kekse)",
+   "collection": "us-klassiker",
+   "region": "US-Klassiker",
+   "category": null,
+   "servings": 2,
+   "servingsEstimated": false,
+   "servingsNote": null,
+   "image": "chocolate-chip-cookies-schokolade-kekse.webp",
+   "imageSource": "ai",
+   "description": null,
+   "tip": null,
+   "details": [],
+   "dataNotes": [],
+   "sourcePages": [
+    175,
+    176
+   ],
+   "ingredients": [
+    {
+     "amount": 120.0,
+     "unit": "g",
+     "item": "Mehl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 60.0,
+     "unit": "g",
+     "item": "Butter",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 50.0,
+     "unit": "g",
+     "item": "brauner Zucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Ei",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 80.0,
+     "unit": "g",
+     "item": "Schokodrops (oder gehackte Schokolade)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Salz, 1/2 TL Backpulver",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Butter mit Zucker schaumig schlagen, Ei unterrühren.",
+     "group": null
+    },
+    {
+     "text": "Mehl, Backpulver und Salz unterheben, zuletzt Schokodrops einrühren.",
+     "group": null
+    },
+    {
+     "text": "Kleine Häufchen auf ein Blech setzen und bei 180 °C ca. 10-12 Min. backen.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "fried-catfish-gebackener-wels",
+   "title": "Fried Catfish (Gebackener Wels)",
+   "collection": "us-klassiker",
+   "region": "US-Klassiker",
+   "category": null,
+   "servings": 2,
+   "servingsEstimated": false,
+   "servingsNote": null,
+   "image": "fried-catfish-gebackener-wels.webp",
+   "imageSource": "ai",
+   "description": null,
+   "tip": null,
+   "details": [],
+   "dataNotes": [],
+   "sourcePages": [
+    173
+   ],
+   "ingredients": [
+    {
+     "amount": 300.0,
+     "unit": "g",
+     "item": "Welsfilet (in Stücke geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "g",
+     "item": "Maisgrieß (Polenta)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 50.0,
+     "unit": "g",
+     "item": "glattes Mehl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Paprikapulver edelsüß",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Cayennepfeffer",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "item": "reichlich Pflanzenöl zum Ausbacken",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "item": "nach Geschmack Salz, Pfeffer, Zitronenspalten",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Welsfilet salzen und pfeffern.",
+     "group": null
+    },
+    {
+     "text": "Maisgrieß, Mehl und Gewürze in einer Schale vermengen.",
+     "group": null
+    },
+    {
+     "text": "Fischstücke darin wälzen, bis sie rundum paniert sind.",
+     "group": null
+    },
+    {
+     "text": "In heißem Öl ca. 3–4 Minuten pro Seite goldbraun und knusprig ausbacken. Auf Küchenrolle abtropfen lassen und mit Zitrone servieren.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "new-york-bagels-bagels-nach-new-yorker-art",
+   "title": "New York Bagels (Bagels nach New Yorker Art)",
+   "collection": "us-klassiker",
+   "region": "US-Klassiker",
+   "category": null,
+   "servings": 2,
+   "servingsEstimated": false,
+   "servingsNote": null,
+   "image": "new-york-bagels-bagels-nach-new-yorker-art.webp",
+   "imageSource": "ai",
+   "description": null,
+   "tip": null,
+   "details": [],
+   "dataNotes": [],
+   "sourcePages": [
+    173,
+    174
+   ],
+   "ingredients": [
+    {
+     "amount": 4.0,
+     "unit": "",
+     "item": "Bagels",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 150.0,
+     "unit": "g",
+     "item": "Frischkäse",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "g",
+     "item": "Räucherlachs",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 0.5,
+     "unit": "",
+     "item": "rote Zwiebel (in dünnen Ringen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Kapern",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "item": "nach Geschmack frischer Dill, frisch gemahlener schwarzer Pfeffer",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Bagels halbieren und nach Belieben kurz toasten.",
+     "group": null
+    },
+    {
+     "text": "Beide Hälften großzügig mit Frischkäse bestreichen.",
+     "group": null
+    },
+    {
+     "text": "Mit Räucherlachs belegen, Zwiebelringe und Kapern darauf verteilen.",
+     "group": null
+    },
+    {
+     "text": "Mit frischem Dill und einer Prise Pfeffer verfeinern und zuklappen.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "shrimp-cocktail-garnelen-cocktail",
+   "title": "Shrimp Cocktail (Garnelen-Cocktail)",
+   "collection": "us-klassiker",
+   "region": "US-Klassiker",
+   "category": null,
+   "servings": 2,
+   "servingsEstimated": false,
+   "servingsNote": null,
+   "image": "shrimp-cocktail-garnelen-cocktail.webp",
+   "imageSource": "ai",
+   "description": null,
+   "tip": null,
+   "details": [],
+   "dataNotes": [],
+   "sourcePages": [
+    174,
+    175
+   ],
+   "ingredients": [
+    {
+     "amount": 200.0,
+     "unit": "g",
+     "item": "Garnelen (gekocht, geschält und kalt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "ml",
+     "item": "Paradeisermark (Tomatenmark) oder Ketchup",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Kren (Meerrettich, gerieben)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Worcestershiresauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Zitronensaft",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Tabasco",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Paradeisermark, Kren, Worcestershiresauce, Zitronensaft und Tabasco zu einer Cocktail-Sauce verrühren.",
+     "group": null
+    },
+    {
+     "text": "Die kalten Garnelen in Gläsern anrichten.",
+     "group": null
+    },
+    {
+     "text": "Mit der Sauce übergießen und kalt servieren.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "smoked-brisket-geraeucherte-rinderbrust",
+   "title": "Smoked Brisket (Geräucherte Rinderbrust)",
+   "collection": "us-klassiker",
+   "region": "US-Klassiker",
+   "category": null,
+   "servings": 2,
+   "servingsEstimated": false,
+   "servingsNote": null,
+   "image": "smoked-brisket-geraeucherte-rinderbrust.webp",
+   "imageSource": "ai",
+   "description": null,
+   "tip": null,
+   "details": [],
+   "dataNotes": [],
+   "sourcePages": [
+    176
+   ],
+   "ingredients": [
+    {
+     "amount": 600.0,
+     "unit": "g",
+     "item": "Rinderbrust (gut durchzogen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "grober schwarzer Pfeffer",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Meersalz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rinderbrust parieren und mit Salz und Pfeffer einreiben.",
+     "group": null
+    },
+    {
+     "text": "Im Smoker oder Ofen bei 110 °C ca. 6-8 Stunden garen, bis eine Kerntemperatur von 90 °C erreicht ist.",
+     "group": null
+    },
+    {
+     "text": "Vor dem Anschneiden mindestens 30 Minuten in Alufolie rasten lassen.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "green-chile-enchiladas-gruene-chili-enchiladas",
+   "title": "Green Chile Enchiladas (Grüne Chili-Enchiladas)",
+   "collection": "us-klassiker",
+   "region": "US-Klassiker",
+   "category": null,
+   "servings": 2,
+   "servingsEstimated": false,
+   "servingsNote": null,
+   "image": "green-chile-enchiladas-gruene-chili-enchiladas.webp",
+   "imageSource": "ai",
+   "description": null,
+   "tip": null,
+   "details": [],
+   "dataNotes": [],
+   "sourcePages": [
+    176,
+    177
+   ],
+   "ingredients": [
+    {
+     "amount": 4.0,
+     "unit": "",
+     "item": "Mais-Tortillas",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "g",
+     "item": "gekochtes Hühnerfleisch (zerpflückt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "ml",
+     "item": "Salsa Verde (aus grünen Chilis)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "g",
+     "item": "geriebener Käse",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Tortillas mit Huhn und etwas Sauce füllen, rollen und in eine Form legen.",
+     "group": null
+    },
+    {
+     "text": "Mit restlicher Sauce und Käse bedecken.",
+     "group": null
+    },
+    {
+     "text": "Bei 180 °C ca. 20 Minuten backen, bis der Käse schmilzt.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "chimichangas",
+   "title": "Chimichangas",
+   "collection": "us-klassiker",
+   "region": "US-Klassiker",
+   "category": null,
+   "servings": 2,
+   "servingsEstimated": false,
+   "servingsNote": null,
+   "image": "chimichangas.webp",
+   "imageSource": "ai",
+   "description": null,
+   "tip": null,
+   "details": [],
+   "dataNotes": [],
+   "sourcePages": [
+    177
+   ],
+   "ingredients": [
+    {
+     "amount": 2.0,
+     "unit": "",
+     "item": "große Weizen-Tortillas",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "g",
+     "item": "faschiertes Rindfleisch (gebraten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "item": "reichlich Pflanzenöl zum Frittieren",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Tortillas mit Fleisch und Käse füllen, zu Paketen falten und mit Zahnstochern fixieren.",
+     "group": null
+    },
+    {
+     "text": "In heißem Öl goldbraun frittieren.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "banana-pudding-bananenpudding",
+   "title": "Banana Pudding (Bananenpudding)",
+   "collection": "us-klassiker",
+   "region": "US-Klassiker",
+   "category": null,
+   "servings": 2,
+   "servingsEstimated": false,
+   "servingsNote": null,
+   "image": "banana-pudding-bananenpudding.webp",
+   "imageSource": "ai",
+   "description": null,
+   "tip": null,
+   "details": [],
+   "dataNotes": [],
+   "sourcePages": [
+    177,
+    178
+   ],
+   "ingredients": [
+    {
+     "amount": 2.0,
+     "unit": "",
+     "item": "Bananen (in Scheiben)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "g",
+     "item": "Vanillepudding (zubereitet)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 50.0,
+     "unit": "g",
+     "item": "Butterkekse (zerbröselt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "ml",
+     "item": "Schlagobers (steif geschlagen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Keksbrösel in zwei Gläser füllen.",
+     "group": null
+    },
+    {
+     "text": "Schichtweise Bananenscheiben und Vanillepudding daraufgeben.",
+     "group": null
+    },
+    {
+     "text": "Mit Schlagobers toppen und kurz kühlen.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "chili-dogs-chili-hot-dog",
+   "title": "Chili Dogs (Chili-Hot-Dog)",
+   "collection": "us-klassiker",
+   "region": "US-Klassiker",
+   "category": null,
+   "servings": 2,
+   "servingsEstimated": false,
+   "servingsNote": null,
+   "image": "chili-dogs-chili-hot-dog.webp",
+   "imageSource": "ai",
+   "description": null,
+   "tip": null,
+   "details": [],
+   "dataNotes": [],
+   "sourcePages": [
+    178
+   ],
+   "ingredients": [
+    {
+     "amount": 2.0,
+     "unit": "",
+     "item": "Hot-Dog-Weckerl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "",
+     "item": "Frankfurter Würstel",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 150.0,
+     "unit": "g",
+     "item": "Chili con Carne (fertig zubereitet)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Cheddar (gerieben)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Zwiebel (fein gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Würstel im heißen Wasser erwärmen.",
+     "group": null
+    },
+    {
+     "text": "Hot-Dog-Weckerl aufschneiden und kurz toasten.",
+     "group": null
+    },
+    {
+     "text": "Würstel in die Weckerl legen, mit Chili con Carne und Zwiebeln belegen, mit Käse bestreuen.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "king-salmon-gebratener-koenigslachs",
+   "title": "King Salmon (Gebratener Königslachs)",
+   "collection": "us-klassiker",
+   "region": "US-Klassiker",
+   "category": null,
+   "servings": 2,
+   "servingsEstimated": false,
+   "servingsNote": null,
+   "image": "king-salmon-gebratener-koenigslachs.webp",
+   "imageSource": "ai",
+   "description": null,
+   "tip": null,
+   "details": [],
+   "dataNotes": [],
+   "sourcePages": [
+    179
+   ],
+   "ingredients": [
+    {
+     "amount": 2.0,
+     "unit": "",
+     "item": "Lachsfilet",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Butter",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Zitrone (in Spalten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "item": "nach Geschmack Salz, Pfeffer, frischer Dill",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Lachsfilets salzen und pfeffern.",
+     "group": null
+    },
+    {
+     "text": "In einer Pfanne in Butter bei mittlerer Hitze ca. 3–4 Minuten pro Seite glasig braten.",
+     "group": null
+    },
+    {
+     "text": "Mit Zitronenspalten und frischem Dill garniert servieren.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "mississippi-mud-pie-mississippi-schlammtorte",
+   "title": "Mississippi Mud Pie (Mississippi Schlammtorte)",
+   "collection": "us-klassiker",
+   "region": "US-Klassiker",
+   "category": null,
+   "servings": 2,
+   "servingsEstimated": false,
+   "servingsNote": null,
+   "image": "mississippi-mud-pie-mississippi-schlammtorte.webp",
+   "imageSource": "ai",
+   "description": null,
+   "tip": null,
+   "details": [],
+   "dataNotes": [],
+   "sourcePages": [
+    179,
+    180
+   ],
+   "ingredients": [
+    {
+     "amount": 150.0,
+     "unit": "g",
+     "item": "Butterkekse (zerbröselt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 60.0,
+     "unit": "g",
+     "item": "Butter (geschmolzen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "g",
+     "item": "dunkle Schokolade (geschmolzen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 150.0,
+     "unit": "ml",
+     "item": "Schlagobers (50 ml für die Schokomasse, 100 ml als Topping)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Kakaopulver",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Kekskrümel mit Butter mischen und als Boden in zwei kleine Formen drücken.",
+     "group": null
+    },
+    {
+     "text": "Schokolade mit 50 ml Schlagobers schmelzen, abkühlen lassen und auf dem Boden verteilen.",
+     "group": null
+    },
+    {
+     "text": "Restlichen Schlagobers steif schlagen, daraufgeben und mit Kakao bestreuen. Kühl servieren.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "white-clam-pizza-pizza-mit-venusmuscheln",
+   "title": "White Clam Pizza (Pizza mit Venusmuscheln)",
+   "collection": "us-klassiker",
+   "region": "US-Klassiker",
+   "category": null,
+   "servings": 2,
+   "servingsEstimated": false,
+   "servingsNote": null,
+   "image": "white-clam-pizza-pizza-mit-venusmuscheln.webp",
+   "imageSource": "ai",
+   "description": null,
+   "tip": null,
+   "details": [],
+   "dataNotes": [],
+   "sourcePages": [
+    180
+   ],
+   "ingredients": [
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Pizzateig",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Dose",
+     "item": "Venusmuscheln (abgetropft)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "",
+     "item": "Knoblauchzehen (fein gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "EL",
+     "item": "Olivenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Petersilie (gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 80.0,
+     "unit": "g",
+     "item": "Mozzarella (gerieben)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Ofen auf 220 °C Ober-/Unterhitze vorheizen. Teig ausrollen.",
+     "group": null
+    },
+    {
+     "text": "Mit Olivenöl bestreichen und Knoblauch darauf verteilen. Muscheln und Mozzarella daraufgeben.",
+     "group": null
+    },
+    {
+     "text": "Ca. 10–12 Minuten goldbraun backen. Mit Petersilie bestreuen.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "poke-bowl-bowl-mit-mariniertem-fisch-tofu",
+   "title": "Poke Bowl (Bowl mit mariniertem Fisch/Tofu)",
+   "collection": "us-klassiker",
+   "region": "US-Klassiker",
+   "category": null,
+   "servings": 2,
+   "servingsEstimated": false,
+   "servingsNote": null,
+   "image": "poke-bowl-bowl-mit-mariniertem-fisch-tofu.webp",
+   "imageSource": "ai",
+   "description": null,
+   "tip": null,
+   "details": [],
+   "dataNotes": [],
+   "sourcePages": [
+    180,
+    181
+   ],
+   "ingredients": [
+    {
+     "amount": 150.0,
+     "unit": "g",
+     "item": "Sushireis",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "g",
+     "item": "Lachsfilet (gewürfelt) oder Tofu",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Sojasauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Sesamöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 0.5,
+     "unit": "",
+     "item": "Avocado (gewürfelt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Karotte (in feine Streifen geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "item": "nach Geschmack Sesam",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Reis nach Packungsanweisung kochen.",
+     "group": null
+    },
+    {
+     "text": "Fisch oder Tofu mit Sojasauce und Sesamöl marinieren.",
+     "group": null
+    },
+    {
+     "text": "Reis in zwei Schüsseln füllen, darauf Fisch/Tofu, Avocado und Karotten anrichten. Mit Sesam bestreuen.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "shrimp-and-grits-garnelen-mit-maisgriess",
+   "title": "Shrimp and Grits (Garnelen mit Maisgrieß)",
+   "collection": "us-klassiker",
+   "region": "US-Klassiker",
+   "category": null,
+   "servings": 2,
+   "servingsEstimated": false,
+   "servingsNote": null,
+   "image": "shrimp-and-grits-garnelen-mit-maisgriess.webp",
+   "imageSource": "ai",
+   "description": null,
+   "tip": null,
+   "details": [],
+   "dataNotes": [],
+   "sourcePages": [
+    181,
+    182
+   ],
+   "ingredients": [
+    {
+     "amount": 100.0,
+     "unit": "g",
+     "item": "Maisgrieß (Polenta)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 400.0,
+     "unit": "ml",
+     "item": "Wasser oder Rindssuppe",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "g",
+     "item": "Garnelen (geschält)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Cajun-Gewürz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Butter",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Frühlingszwiebel (gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Maisgrieß in kochender Flüssigkeit ca. 5-10 Minuten zu cremiger Polenta kochen.",
+     "group": null
+    },
+    {
+     "text": "Garnelen in einer Pfanne mit Butter und Cajun-Gewürz ca. 3 Minuten scharf anbraten.",
+     "group": null
+    },
+    {
+     "text": "Polenta in Teller füllen, Garnelen daraufsetzen und mit Frühlingszwiebeln bestreuen.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "palisade-peach-pie-pfirsich-tarte-aus-colorado",
+   "title": "Palisade Peach Pie (Pfirsich-Tarte aus Colorado)",
+   "collection": "us-klassiker",
+   "region": "US-Klassiker",
+   "category": null,
+   "servings": 2,
+   "servingsEstimated": false,
+   "servingsNote": null,
+   "image": "palisade-peach-pie-pfirsich-tarte-aus-colorado.webp",
+   "imageSource": "ai",
+   "description": null,
+   "tip": null,
+   "details": [],
+   "dataNotes": [],
+   "sourcePages": [
+    182
+   ],
+   "ingredients": [
+    {
+     "amount": 300.0,
+     "unit": "g",
+     "item": "glattes Mehl / kalte Butter (für den Teig)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 500.0,
+     "unit": "g",
+     "item": "reife Pfirsiche (in Spalten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 80.0,
+     "unit": "g",
+     "item": "Kristallzucker / Maisstärke (für die Füllung)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "item": "nach Geschmack Zimt, Salz, eiskaltes Wasser",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Teigzutaten rasch zu einem mürben Teig verkneten und kalt rasten lassen.",
+     "group": null
+    },
+    {
+     "text": "Pfirsiche mit Zucker, Stärke und Zimt vermengen.",
+     "group": null
+    },
+    {
+     "text": "Den Teig ausrollen, in eine passende Form legen, die Füllung darauf verteilen und mit einem Teigdeckel schließen.",
+     "group": null
+    },
+    {
+     "text": "Im vorgeheizten Backrohr bei 190 °C ca. 45 Minuten goldbraun backen.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "marionberry-pie-brombeer-tarte-aus-oregon",
+   "title": "Marionberry Pie (Brombeer-Tarte aus Oregon)",
+   "collection": "us-klassiker",
+   "region": "US-Klassiker",
+   "category": null,
+   "servings": 2,
+   "servingsEstimated": false,
+   "servingsNote": null,
+   "image": "marionberry-pie-brombeer-tarte-aus-oregon.webp",
+   "imageSource": "ai",
+   "description": null,
+   "tip": null,
+   "details": [],
+   "dataNotes": [],
+   "sourcePages": [
+    182,
+    183
+   ],
+   "ingredients": [
+    {
+     "amount": 300.0,
+     "unit": "g",
+     "item": "glattes Mehl / kalte Butter (für den Teig)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 500.0,
+     "unit": "g",
+     "item": "frische Brombeeren",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "g",
+     "item": "Kristallzucker / Maisstärke (für die Füllung)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Zitronensaft",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mürbteig wie bei der Pfirsich-Tarte zubereiten und kühlen.",
+     "group": null
+    },
+    {
+     "text": "Beeren mit Zucker, Stärke und Zitronensaft vorsichtig mischen.",
+     "group": null
+    },
+    {
+     "text": "In die vorbereitete Form füllen, mit Teig abdecken und bei 190 °C ca. 45 Minuten backen.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "pork-tenderloin-sandwich-schweinefilet-sandwich-aus-indiana",
+   "title": "Pork Tenderloin Sandwich (Schweinefilet-Sandwich aus Indiana)",
+   "collection": "us-klassiker",
+   "region": "US-Klassiker",
+   "category": null,
+   "servings": 2,
+   "servingsEstimated": false,
+   "servingsNote": null,
+   "image": "pork-tenderloin-sandwich-schweinefilet-sandwich-aus-indiana.webp",
+   "imageSource": "ai",
+   "description": null,
+   "tip": null,
+   "details": [],
+   "dataNotes": [],
+   "sourcePages": [
+    183
+   ],
+   "ingredients": [
+    {
+     "amount": 200.0,
+     "unit": "g",
+     "item": "Schweinefilet (flach geklopft)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 50.0,
+     "unit": "g",
+     "item": "Mehl / Ei / Semmelbrösel (für die Panier)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "",
+     "item": "große Semmeln oder Brioche-Buns",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "item": "nach Geschmack Häuptelsalat, Mayonnaise, Salz, Pfeffer, Öl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Schweinefilet würzen und klassisch in Mehl, Ei und Bröseln panieren.",
+     "group": null
+    },
+    {
+     "text": "In reichlich heißem Öl goldbraun ausbacken.",
+     "group": null
+    },
+    {
+     "text": "Die Semmeln rösten, mit Mayo bestreichen, Salat und das Schnitzel daraufgeben.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "funeral-potatoes-erdaepfelauflauf-aus-utah",
+   "title": "Funeral Potatoes (Erdäpfelauflauf aus Utah)",
+   "collection": "us-klassiker",
+   "region": "US-Klassiker",
+   "category": null,
+   "servings": 2,
+   "servingsEstimated": false,
+   "servingsNote": null,
+   "image": "funeral-potatoes-erdaepfelauflauf-aus-utah.webp",
+   "imageSource": "ai",
+   "description": null,
+   "tip": null,
+   "details": [],
+   "dataNotes": [],
+   "sourcePages": [
+    184
+   ],
+   "ingredients": [
+    {
+     "amount": 600.0,
+     "unit": "g",
+     "item": "Erdäpfel (gekocht, gewürfelt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 150.0,
+     "unit": "g",
+     "item": "Sauerrahm / geriebener Bergkäse",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 50.0,
+     "unit": "g",
+     "item": "Butter (geschmolzen) / Semmelbrösel",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "item": "nach Geschmack Zwiebel, Salz, Pfeffer",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Erdäpfel, Sauerrahm, Zwiebel und Käse gut vermengen und würzen. In eine gebutterte Auflaufform füllen, mit Butter und Bröseln bestreuen.",
+     "group": null
+    },
+    {
+     "text": "Im Rohr bei 180 °C ca. 30 Minuten goldbraun überbacken.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "avocado-toast-avocado-brot-mit-pochiertem-ei",
+   "title": "Avocado Toast (Avocado-Brot mit pochiertem Ei)",
+   "collection": "us-klassiker",
+   "region": "US-Klassiker",
+   "category": null,
+   "servings": 2,
+   "servingsEstimated": false,
+   "servingsNote": null,
+   "image": "avocado-toast-avocado-brot-mit-pochiertem-ei.webp",
+   "imageSource": "ai",
+   "description": null,
+   "tip": null,
+   "details": [],
+   "dataNotes": [],
+   "sourcePages": [
+    184,
+    185
+   ],
+   "ingredients": [
+    {
+     "amount": 2.0,
+     "unit": "Scheibe",
+     "item": "Vollkornbrot",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "reife Avocado",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "",
+     "item": "Eier",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Zitronensaft",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "item": "nach Geschmack Chiliflocken, Salz, Pfeffer, Kresse",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Das Brot toasten.",
+     "group": null
+    },
+    {
+     "text": "Avocado schälen, mit Zitronensaft, Salz und Pfeffer grob zerdrücken und auf dem Brot verstreichen.",
+     "group": null
+    },
+    {
+     "text": "Eier pochieren oder als Spiegeleier braten und auf die Avocado setzen. Mit Kresse und Chiliflocken garnieren.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "huckleberry-pie-heidelbeer-tarte-aus-montana",
+   "title": "Huckleberry Pie (Heidelbeer-Tarte aus Montana)",
+   "collection": "us-klassiker",
+   "region": "US-Klassiker",
+   "category": null,
+   "servings": 2,
+   "servingsEstimated": false,
+   "servingsNote": null,
+   "image": "huckleberry-pie-heidelbeer-tarte-aus-montana.webp",
+   "imageSource": "ai",
+   "description": null,
+   "tip": null,
+   "details": [],
+   "dataNotes": [],
+   "sourcePages": [
+    185
+   ],
+   "ingredients": [
+    {
+     "amount": 300.0,
+     "unit": "g",
+     "item": "glattes Mehl / kalte Butter (für den Teig)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 400.0,
+     "unit": "g",
+     "item": "Heidelbeeren (frisch oder TK)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 80.0,
+     "unit": "g",
+     "item": "Kristallzucker / Maisstärke",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Zitronensaft",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mürbteig aus Mehl und Butter rasch verkneten, kühlen.",
+     "group": null
+    },
+    {
+     "text": "Beeren mit Zucker, Stärke und Zitronensaft vermengen.",
+     "group": null
+    },
+    {
+     "text": "Teig ausrollen, in eine Form füllen, die Beerenmasse daraufgeben und mit Teigstreifen belegen. Bei 190 °C ca. 40 Minuten backen.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "pepperoni-roll-pizzabroetchen-mit-salami-aus-west-virginia",
+   "title": "Pepperoni Roll (Pizzabrötchen mit Salami aus West Virginia)",
+   "collection": "us-klassiker",
+   "region": "US-Klassiker",
+   "category": null,
+   "servings": 2,
+   "servingsEstimated": false,
+   "servingsNote": null,
+   "image": "pepperoni-roll-pizzabroetchen-mit-salami-aus-west-virginia.webp",
+   "imageSource": "ai",
+   "description": null,
+   "tip": null,
+   "details": [],
+   "dataNotes": [],
+   "sourcePages": [
+    185,
+    186
+   ],
+   "ingredients": [
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Pizzateig",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 150.0,
+     "unit": "g",
+     "item": "Salami (in dünnen Scheiben)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 150.0,
+     "unit": "g",
+     "item": "Mozzarella (gerieben)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Pizzateig ausrollen und in Rechtecke schneiden.",
+     "group": null
+    },
+    {
+     "text": "Mit Salami und Käse belegen, fest einrollen.",
+     "group": null
+    },
+    {
+     "text": "Bei 200 °C ca. 15–20 Minuten goldbraun backen.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "biscuits-and-gravy-scones-mit-wurstsauce",
+   "title": "Biscuits and Gravy (Scones mit Wurstsauce)",
+   "collection": "us-klassiker",
+   "region": "US-Klassiker",
+   "category": null,
+   "servings": 2,
+   "servingsEstimated": false,
+   "servingsNote": null,
+   "image": "biscuits-and-gravy-scones-mit-wurstsauce.webp",
+   "imageSource": "ai",
+   "description": null,
+   "tip": null,
+   "details": [],
+   "dataNotes": [],
+   "sourcePages": [
+    186
+   ],
+   "ingredients": [
+    {
+     "amount": 4.0,
+     "unit": "",
+     "item": "Buttermilch-Biscuits (siehe Rezept 4)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "g",
+     "item": "Salsiccia oder würzige Bratwurst (aus der Haut gedrückt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "glattes Mehl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 350.0,
+     "unit": "ml",
+     "item": "Vollmilch",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "item": "nach Geschmack Salz, frisch gemahlener schwarzer Pfeffer, Prise Cayennepfeffer",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Wurst in einer Pfanne krümelig anbraten.",
+     "group": null
+    },
+    {
+     "text": "Mehl über das Wurstbrät stäuben, kurz mitrösten.",
+     "group": null
+    },
+    {
+     "text": "Milch unter Rühren aufgießen und einköcheln lassen, bis eine dickflüssige Sauce entsteht. Mit Salz und Pfeffer kräftig würzen.",
+     "group": null
+    },
+    {
+     "text": "Biscuits aufschneiden und mit der warmen Wurstsauce übergießen.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "cornbread-maisbrot",
+   "title": "Cornbread (Maisbrot)",
+   "collection": "us-klassiker",
+   "region": "US-Klassiker",
+   "category": null,
+   "servings": 2,
+   "servingsEstimated": false,
+   "servingsNote": null,
+   "image": "cornbread-maisbrot.webp",
+   "imageSource": "ai",
+   "description": null,
+   "tip": null,
+   "details": [],
+   "dataNotes": [],
+   "sourcePages": [
+    187
+   ],
+   "ingredients": [
+    {
+     "amount": 150.0,
+     "unit": "g",
+     "item": "Maisgrieß (Polenta)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "g",
+     "item": "glattes Mehl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Backpulver",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Ei",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "ml",
+     "item": "Buttermilch",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 50.0,
+     "unit": "g",
+     "item": "Butter (geschmolzen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Kristallzucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "item": "nach Geschmack Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Backrohr auf 200 °C vorheizen.",
+     "group": null
+    },
+    {
+     "text": "Trockene Zutaten vermengen, dann Ei, Buttermilch und Butter einrühren.",
+     "group": null
+    },
+    {
+     "text": "In eine kleine eingefettete Form füllen und ca. 20–25 Minuten backen, bis es goldbraun ist.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "sweet-potato-pie-suesskartoffel-tarte",
+   "title": "Sweet Potato Pie (Süßkartoffel-Tarte)",
+   "collection": "us-klassiker",
+   "region": "US-Klassiker",
+   "category": null,
+   "servings": 2,
+   "servingsEstimated": false,
+   "servingsNote": null,
+   "image": "sweet-potato-pie-suesskartoffel-tarte.webp",
+   "imageSource": "ai",
+   "description": null,
+   "tip": null,
+   "details": [],
+   "dataNotes": [],
+   "sourcePages": [
+    187,
+    188
+   ],
+   "ingredients": [
+    {
+     "amount": 300.0,
+     "unit": "g",
+     "item": "Süßkartoffeln (gekocht und püriert)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 150.0,
+     "unit": "g",
+     "item": "Mürbteig (fertig oder selbstgemacht)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 80.0,
+     "unit": "g",
+     "item": "brauner Zucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Ei",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "ml",
+     "item": "Schlagobers",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 0.5,
+     "unit": "TL",
+     "item": "Zimt",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mürbteig in eine Form legen.",
+     "group": null
+    },
+    {
+     "text": "Süßkartoffelpüree mit Zucker, Ei, Schlagobers und Zimt glatt rühren.",
+     "group": null
+    },
+    {
+     "text": "Auf den Teig füllen und bei 180 °C ca. 35-40 Minuten backen.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "chicken-and-waffles-backhendl-mit-waffeln",
+   "title": "Chicken and Waffles (Backhendl mit Waffeln)",
+   "collection": "us-klassiker",
+   "region": "US-Klassiker",
+   "category": null,
+   "servings": 2,
+   "servingsEstimated": false,
+   "servingsNote": null,
+   "image": "chicken-and-waffles-backhendl-mit-waffeln.webp",
+   "imageSource": "ai",
+   "description": null,
+   "tip": null,
+   "details": [],
+   "dataNotes": [],
+   "sourcePages": [
+    188,
+    189
+   ],
+   "ingredients": [
+    {
+     "amount": 2.0,
+     "unit": "",
+     "item": "Hühnerbrustfilets (paniert wie in Rezept 4)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "g",
+     "item": "Mehl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Backpulver",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Ei",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 150.0,
+     "unit": "ml",
+     "item": "Milch",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 30.0,
+     "unit": "g",
+     "item": "geschmolzene Butter",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "item": "nach Geschmack Ahornsirup, Pflanzenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Hühnerfilets wie in Rezept 4 beschrieben knusprig ausbacken.",
+     "group": null
+    },
+    {
+     "text": "Für die Waffeln Mehl, Backpulver, Ei, Milch und Butter zu einem glatten Teig verrühren.",
+     "group": null
+    },
+    {
+     "text": "Waffeln im Waffeleisen backen. Hendl auf den Waffeln anrichten und mit Ahornsirup beträufeln.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "bettinas-lasagne",
+   "title": "Bettinas Lasagne",
+   "collection": "einzelrezepte",
+   "region": "Einzelrezepte",
+   "category": "Hauptgerichte",
+   "servings": 6,
+   "servingsEstimated": true,
+   "servingsNote": "Die PDF nennt keine Personenzahl; 6 Portionen ergeben sich aus 750 g Hackfleisch und vier Lagen.",
+   "image": "bettinas-lasagne.webp",
+   "imageSource": "ai",
+   "description": "Ein herzhaftes und erprobtes Rezept für eine klassische Lasagne mit einer kräftigen Sauce Bolognese und einer cremigen, selbstgemachten Bechamelsauce.",
+   "tip": null,
+   "details": [
+    {
+     "label": "Backzeit",
+     "value": "ca. 25 Minuten bei 220 °C (vorgeheizt)"
+    }
+   ],
+   "dataNotes": [],
+   "sourcePages": [
+    3,
+    4,
+    5
+   ],
+   "ingredients": [
+    {
+     "amount": 750.0,
+     "unit": "g",
+     "item": "Rinderfaschiertes (Hackfleisch)",
+     "note": null,
+     "group": "Sauce Bolognese",
+     "estimated": false
+    },
+    {
+     "amount": 1000.0,
+     "unit": "ml",
+     "item": "Tomatensauce",
+     "note": null,
+     "group": "Sauce Bolognese",
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "große Zwiebel (alternativ 2 kleine)",
+     "note": null,
+     "group": "Sauce Bolognese",
+     "estimated": false
+    },
+    {
+     "amount": 125.0,
+     "unit": "ml",
+     "item": "Rotwein zum Ablöschen",
+     "note": null,
+     "group": "Sauce Bolognese",
+     "estimated": false
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "item": "Fix-Einbrenn (optional zum Eindicken)",
+     "note": null,
+     "group": "Sauce Bolognese",
+     "estimated": false
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "item": "Gewürze: Salz, Pfeffer, süßer Paprika, Oregano, Knoblauchgranulat, Basilikum, Thymian, Majoran",
+     "note": null,
+     "group": "Sauce Bolognese",
+     "estimated": false
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "item": "Fett oder Öl zum Anrösten",
+     "note": null,
+     "group": "Sauce Bolognese",
+     "estimated": false
+    },
+    {
+     "amount": 1000.0,
+     "unit": "ml",
+     "item": "Milch",
+     "note": null,
+     "group": "Bechamelsauce",
+     "estimated": false
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "item": "Mehl (nach Bedarf)",
+     "note": null,
+     "group": "Bechamelsauce",
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Würfel",
+     "item": "Rama (oder Butter/Margarine)",
+     "note": null,
+     "group": "Bechamelsauce",
+     "estimated": false
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "item": "Salz, Pfeffer und geriebene Muskatnuss",
+     "note": null,
+     "group": "Bechamelsauce",
+     "estimated": false
+    },
+    {
+     "amount": 250.0,
+     "unit": "g",
+     "item": "Mozzarella",
+     "note": null,
+     "group": "Zum Schichten",
+     "estimated": false
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "item": "Parmesan (gerieben)",
+     "note": null,
+     "group": "Zum Schichten",
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "Packung",
+     "item": "Lasagneblätter",
+     "note": null,
+     "group": "Zum Schichten",
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Zwiebel würfelig schneiden und in heißem Fett anrösten.",
+     "group": "Sauce Bolognese"
+    },
+    {
+     "text": "Das Faschierte dazugeben und ebenfalls anrösten. Mit Salz, Pfeffer und etwas süßem Paprika würzen.",
+     "group": "Sauce Bolognese"
+    },
+    {
+     "text": "Mit einem guten Achtel Rotwein ablöschen und den Rotwein verdampfen lassen.",
+     "group": "Sauce Bolognese"
+    },
+    {
+     "text": "Die Tomatensauce beimengen. Mit Oregano, Knoblauchgranulat, Basilikum, Thymian und Majoran kräftig würzen.",
+     "group": "Sauce Bolognese"
+    },
+    {
+     "text": "Eventuell mit etwas Fix-Einbrenn eindicken, damit die Sauce nicht zu flüssig ist. Anschließend warmhalten.",
+     "group": "Sauce Bolognese"
+    },
+    {
+     "text": "Achtung: Die Bechamelsauce kann beim ersten Mal etwas heikel sein (große Anbrenngefahr) – immer durchgehend rühren.",
+     "group": "Bechamelsauce"
+    },
+    {
+     "text": "⅓ des Rama-Würfels in einem Topf verflüssigen.",
+     "group": "Bechamelsauce"
+    },
+    {
+     "text": "Mit einem Schneebesen Mehl einrühren, bis die Masse relativ fest ist. Es dürfen sich keine Bröckerl bilden. Falls zu viel Mehl erwischt wurde, einfach noch etwas Rama dazugeben.",
+     "group": "Bechamelsauce"
+    },
+    {
+     "text": "Wenn die Masse weiße Ränder bekommt, etwas Milch (ca. ¼ bis ½ l) dazugießen.",
+     "group": "Bechamelsauce"
+    },
+    {
+     "text": "Immer weiterrühren, bis die Masse warm wird, dann dickt sie ein. Sobald sie eindickt, nach und nach die restliche Milch einrühren.",
+     "group": "Bechamelsauce"
+    },
+    {
+     "text": "Reichlich mit Salz, Pfeffer und geriebener Muskatnuss würzen.",
+     "group": "Bechamelsauce"
+    },
+    {
+     "text": "Wieder warten, bis die Sauce warm ist, wodurch sie nochmals dicker wird. Sollte sie schlussendlich zu flüssig erscheinen, noch ein bisschen Mehl einrühren. Sauce abschmecken und evtl. nachwürzen.",
+     "group": "Bechamelsauce"
+    },
+    {
+     "text": "Den Mozzarella in kleine Würfel schneiden und in drei gleich große Teile aufteilen.",
+     "group": "Lasagne schichten und backen"
+    },
+    {
+     "text": "Eine Auflaufform mit etwas Rama ausfetten.",
+     "group": "Lasagne schichten und backen"
+    },
+    {
+     "text": "1. Lage: Lasagneblätter auslegen (an den Ecken brechen, leicht überlappend auflegen). Darauf Bologneseauce verteilen, dann Bechamelsauce und den ersten Teil des Mozzarella beifügen.",
+     "group": "Lasagne schichten und backen"
+    },
+    {
+     "text": "2. und 3. Lage: genau wie die 1. Lage schichten.",
+     "group": "Lasagne schichten und backen"
+    },
+    {
+     "text": "4. Lage: Eine letzte Schicht Lasagneblätter auflegen. Die restliche Bechamelsauce deckend auf den Blättern verteilen, Parmesan auf der gesamten Oberfläche aufstreuen und mit einigen Ramaflocken abschließen.",
+     "group": "Lasagne schichten und backen"
+    },
+    {
+     "text": "Die Lasagne im vorgeheizten Rohr bei 220 °C für ca. 25 Minuten backen. Sie ist fertig, wenn sie oben schön goldbraun gebacken ist.",
+     "group": "Lasagne schichten und backen"
+    }
+   ]
+  },
+  {
+   "id": "filet-wellington",
+   "title": "Filet Wellington",
+   "collection": "einzelrezepte",
+   "region": "Einzelrezepte",
+   "category": "Hauptgerichte",
+   "servings": 2,
+   "servingsEstimated": true,
+   "servingsNote": "Die PDF nennt keine Personenzahl; 2 Portionen ergeben sich aus ca. 20 cm Lungenbraten und einer Packung Blätterteig.",
+   "image": "filet-wellington.webp",
+   "imageSource": "ai",
+   "description": "Ein traditionelles, handschriftliches Rezept für ein klassisches Filet Wellington, zubereitet mit Schweinslungenbraten und einer feinen Champignon-Brösel-Füllung im Blätterteigmantel.",
+   "tip": null,
+   "details": [
+    {
+     "label": "Vorbereitungszeit",
+     "value": "ca. 30 Minuten"
+    },
+    {
+     "label": "Backzeit",
+     "value": "ca. 30 Minuten"
+    }
+   ],
+   "dataNotes": [],
+   "sourcePages": [
+    6,
+    7
+   ],
+   "ingredients": [
+    {
+     "amount": 1.0,
+     "unit": "Packung",
+     "item": "Blätterteig",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 20.0,
+     "unit": "cm",
+     "item": "Schweinslungenbraten",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "item": "Fett zum Anbraten",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Tasse",
+     "item": "Champignons (klein gehackt)",
+     "note": null,
+     "group": "Füllung",
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Ei (roh)",
+     "note": null,
+     "group": "Füllung",
+     "estimated": false
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "item": "Brösel (Paniermehl, nach Bedarf für die Bindung)",
+     "note": null,
+     "group": "Füllung",
+     "estimated": false
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "item": "Petersilie (feingehackt)",
+     "note": null,
+     "group": "Füllung",
+     "estimated": false
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "item": "Salz und Pfeffer",
+     "note": null,
+     "group": "Füllung",
+     "estimated": false
+    },
+    {
+     "amount": 125.0,
+     "unit": "ml",
+     "item": "Wasser (zum Aufgießen des Bratensafts)",
+     "note": null,
+     "group": "Füllung",
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Fleisch anbraten: Den Lungenbraten mit wenig Salz und Pfeffer einreiben und rundherum kurz in heißem Fett anbraten. Danach das Fleisch herausnehmen.",
+     "group": null
+    },
+    {
+     "text": "Füllung zubereiten: Die klein gehackten Champignons ca. ¼ Stunde weich dünsten. Dazu gibt man Salz, Pfeffer und den mit ⅛ l Wasser aufgegossenen Bratensaft.",
+     "group": null
+    },
+    {
+     "text": "Anschließend 1 rohes Ei und so viele Brösel unterrühren, dass eine streichfähige Masse entsteht. Das Ei in der noch heißen Masse stocken lassen. Erst jetzt die Petersilie untermischen und die Masse abkühlen lassen.",
+     "group": null
+    },
+    {
+     "text": "Rollen und Vorbereiten: Den Blätterteig etwas auswalken und ca. ⅔ der Fläche mit der abgekühlten Fülle bestreichen. Das Fleisch in der Mitte darauflegen und einrollen. Mit Öl bepinseln und auf ein mit Backpapier belegtes Blech legen.",
+     "group": null
+    },
+    {
+     "text": "Backen: Etwa ½ Stunde bei vorgeheiztem Rohr (200 °C) backen, bis der Teig eine schöne hellbraune Farbe hat.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "krustenbraten",
+   "title": "Krustenbraten",
+   "collection": "einzelrezepte",
+   "region": "Einzelrezepte",
+   "category": "Hauptgerichte",
+   "servings": 6,
+   "servingsEstimated": true,
+   "servingsNote": "Die PDF nennt keine Personenzahl; 6 Portionen ergeben sich aus 1,5 kg Schweinebauch.",
+   "image": "krustenbraten.webp",
+   "imageSource": "ai",
+   "description": "Ein Rezept für einen klassischen, saftigen Schweinekrustenbraten mit einer herrlich knusprigen Schwarte und einer aromatischen Bier-Sauce.",
+   "tip": null,
+   "details": [
+    {
+     "label": "Vorbereitungszeit",
+     "value": "ca. 30 Minuten"
+    },
+    {
+     "label": "Kochzeit",
+     "value": "ca. 3 Stunden"
+    }
+   ],
+   "dataNotes": [],
+   "sourcePages": [
+    8,
+    9,
+    10
+   ],
+   "ingredients": [
+    {
+     "amount": 1500.0,
+     "unit": "g",
+     "item": "Schweinebauch (Wammerl) mit Schwarte, ohne Knochen",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Öl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1000.0,
+     "unit": "ml",
+     "item": "Geflügelfond",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Zwiebel (gewürfelt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Möhre (in Scheiben geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "g",
+     "item": "Knollensellerie (gewürfelt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "item": "Puderzucker (zum Bestäuben)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Tomatenmark",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "ml",
+     "item": "dunkles Bier oder Malzbier",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "item": "Salz und Pfeffer",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "",
+     "item": "Knoblauchzehen (halbiert)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "Scheibe",
+     "item": "Ingwer",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Kümmel",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Zweig",
+     "item": "Majoran",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Lorbeerblatt",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "item": "Cayennepfeffer",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Backofen auf 130 °C vorheizen (Ober-/Unterhitze). Den Geflügelfond erhitzen. Öl in einem Bräter erwärmen und den Schweinebauch – die Schwarte soll noch nicht eingeschnitten sein – von allen Fleischseiten (nicht die Schwarte) anbraten. Die Geflügelbrühe in den Bräter gießen und den Schweinebauch mit der Schwarte nach unten in den Bräter legen. Für 1 Stunde in den Backofen geben.",
+     "group": null
+    },
+    {
+     "text": "Den Schweinebauch aus dem Bräter nehmen und den Geflügelfond vorübergehend in einen Topf gießen. Im Bräter die Zwiebelwürfel, Möhren- und Selleriewürfel anschwitzen, etwas Puderzucker darauf stäuben, das Tomatenmark zugeben und dieses ebenfalls mitanrösten. Den Geflügelfond anschließend wieder zurück in den Bräter gießen.",
+     "group": null
+    },
+    {
+     "text": "Nun die Schwarte des Schweinebauchs im Abstand von ca. 1 cm einschneiden (so dick, wie die Bratenscheiben später sein sollen). Den Bauch kräftig salzen und pfeffern und mit der Schwarte nach oben zurück in den Bräter legen. Bei 160 °C für weitere 2 Stunden braten. Von Zeit zu Zeit mit dem dunklen Bier oder Malzbier begießen.",
+     "group": null
+    },
+    {
+     "text": "Nach 1,5 Stunden der gesamten Bratzeit den Knoblauch, Ingwer, Kümmel, Majoran und das Lorbeerblatt mit in die Sauce geben.",
+     "group": null
+    },
+    {
+     "text": "Den Braten aus dem Ofen nehmen. Die Sauce durch ein Sieb gießen und auffangen. Den Backofen auf 220 °C hochschalten und den Schweinebauch wieder in den Ofen geben. Die Betriebsart auf Umluftgrillen umstellen und die Schwarte in ca. 20–30 Minuten knusprig aufpoppen lassen.",
+     "group": null
+    },
+    {
+     "text": "In der Zwischenzeit die aufgefangene Sauce in einem Topf auf die Hälfte reduzieren lassen und mit Salz, Pfeffer und Cayennepfeffer abschmecken. Falls notwendig, mit etwas Speisestärke (in kaltem Wasser angerührt) binden.",
+     "group": null
+    },
+    {
+     "text": "Den fertigen Krustenbraten aus dem Ofen nehmen, in Scheiben schneiden und zusammen mit der Sauce servieren.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "lasagne-klassische-variante",
+   "title": "Lasagne – klassische Variante",
+   "collection": "einzelrezepte",
+   "region": "Einzelrezepte",
+   "category": "Hauptgerichte",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Die PDF nennt keine Personenzahl; 4 Portionen ergeben sich aus 350 g Hackfleisch und 500 g Lasagneplatten.",
+   "image": "lasagne-klassische-variante.webp",
+   "imageSource": "ai",
+   "description": null,
+   "tip": null,
+   "details": [],
+   "dataNotes": [],
+   "sourcePages": [
+    11,
+    12
+   ],
+   "ingredients": [
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Karotte (ca. 100 g)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "g",
+     "item": "Knollensellerie",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Zwiebel (ca. 100 g)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "EL",
+     "item": "Olivenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 350.0,
+     "unit": "g",
+     "item": "gemischtes Hackfleisch",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "item": "Salz und Pfeffer",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "ml",
+     "item": "trockener Weißwein (z. B. Pinot Grigio)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 700.0,
+     "unit": "ml",
+     "item": "passierte Tomaten",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Lorbeerblatt",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 50.0,
+     "unit": "g",
+     "item": "Butter",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "EL",
+     "item": "Mehl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 500.0,
+     "unit": "ml",
+     "item": "Milch",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 500.0,
+     "unit": "g",
+     "item": "Lasagne-Platten",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "frisch geriebene Muskatnuss",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 250.0,
+     "unit": "g",
+     "item": "Mozzarellakäse",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "g",
+     "item": "Parmesankäse",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Für das Ragù Karotte, Sellerie und Zwiebel in kleine, feine Würfel schneiden. Das Gemüse in 3 EL Olivenöl bei mittlerer Hitze in einem Topf andünsten.",
+     "group": null
+    },
+    {
+     "text": "Das Hackfleisch zugeben und bei großer Hitze gut anbräunen lassen. Mehrmals durchrühren, damit sich keine Klumpen bilden.",
+     "group": null
+    },
+    {
+     "text": "Das Ragù mit Salz und Pfeffer würzen und mit einem halben Glas Weißwein ablöschen.",
+     "group": null
+    },
+    {
+     "text": "Wenn der Wein verkocht ist, die passierten Tomaten und das Lorbeerblatt in die Sauce geben. Alles für 1 Stunde zugedeckt bei geringer Hitze köcheln.",
+     "group": null
+    },
+    {
+     "text": "Für die Bechamelsauce in einem kleinen Topf die Butter zerlassen. Mit einem Schneebesen das Mehl in die Butter einrühren und nach und nach unter Rühren die Milch dazugeben. Die Sauce köcheln lassen und so lange rühren, bis sie eindickt und eine cremige Konsistenz entsteht. Mit Salz und Muskat würzen.",
+     "group": null
+    },
+    {
+     "text": "Den Ofen auf 180 °C vorheizen.",
+     "group": null
+    },
+    {
+     "text": "Den Mozzarella fein würfeln und den Parmesan reiben.",
+     "group": null
+    },
+    {
+     "text": "In einer feuerfesten Auflaufform etwas Ragù auf dem Boden verstreichen. Eine Schicht Lasagneplatten einlegen. Eine dünne Schicht Fleischsauce, ein paar Mozzarella-Würfelchen und eine dünne Schicht Bechamelsauce gleichmäßig auf den Platten verteilen. Alles mit der nächsten Schicht Lasagneplatten bedecken, darauf wieder Ragù, Käse und Bechamel geben und immer so weiter.",
+     "group": null
+    },
+    {
+     "text": "Den Abschluss bildet eine Schicht Bechamelsauce, die nur mit dem geriebenen Parmesankäse bestreut wird.",
+     "group": null
+    },
+    {
+     "text": "Die Lasagne bei 180 °C für 25–30 Minuten im Ofen backen, bis sie goldbraun wird.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "mildes-huehner-biryani-pfanne-und-reiskocher",
+   "title": "Mildes Hühner-Biryani – Pfanne und Reiskocher",
+   "collection": "einzelrezepte",
+   "region": "Einzelrezepte",
+   "category": "Hauptgerichte",
+   "servings": 4,
+   "servingsEstimated": false,
+   "servingsNote": "Laut Rezept ca. 3–4 Portionen.",
+   "image": "mildes-huehner-biryani-pfanne-und-reiskocher.webp",
+   "imageSource": "ai",
+   "description": "Mild gewürztes Biryani, das in der Pfanne vorbereitet und im Reiskocher fertig gegart wird. Dazu passt ein Gurken-Raita.",
+   "tip": "Sehr gut passt ein Raita aus Naturjoghurt, geriebener Gurke, etwas Salz und einer Prise Kreuzkümmel.",
+   "details": [],
+   "dataNotes": [],
+   "sourcePages": [
+    13,
+    14,
+    15
+   ],
+   "ingredients": [
+    {
+     "amount": 2.0,
+     "unit": "Tasse",
+     "item": "Basmati-Reis",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.25,
+     "unit": "Tasse",
+     "item": "Wasser",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 450.0,
+     "unit": "g",
+     "item": "Hühnerfleisch (in mundgerechten Stücken)",
+     "note": "450–500 g",
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "große Zwiebel (in feinen Streifen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 150.0,
+     "unit": "g",
+     "item": "Naturjoghurt",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "EL",
+     "item": "passierte Tomaten (oder 1 kleine fein gewürfelte Tomate)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "",
+     "item": "Knoblauchzehen (fein gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "TL",
+     "item": "frisch geriebener Ingwer",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.5,
+     "unit": "EL",
+     "item": "Öl oder Ghee",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "TL",
+     "item": "Garam Masala",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "gemahlener Kreuzkümmel",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "gemahlener Koriander",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 0.5,
+     "unit": "TL",
+     "item": "Kurkuma",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 0.5,
+     "unit": "TL",
+     "item": "Salz (später abschmecken)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "",
+     "item": "Kardamomkapseln",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Lorbeerblatt",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "item": "optional: eine kleine Prise Chili – für mild einfach weglassen",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "g",
+     "item": "Naturjoghurt",
+     "note": null,
+     "group": "Gurken-Raita",
+     "estimated": false
+    },
+    {
+     "amount": 0.5,
+     "unit": "",
+     "item": "Salatgurke",
+     "note": null,
+     "group": "Gurken-Raita",
+     "estimated": false
+    },
+    {
+     "amount": 0.25,
+     "unit": "TL",
+     "item": "gemahlener Kreuzkümmel",
+     "note": null,
+     "group": "Gurken-Raita",
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Salz",
+     "note": null,
+     "group": "Gurken-Raita",
+     "estimated": false
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "item": "optional: 1 TL Zitronensaft",
+     "note": null,
+     "group": "Gurken-Raita",
+     "estimated": false
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "item": "optional: etwas frische Minze oder Koriander",
+     "note": null,
+     "group": "Gurken-Raita",
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Reis vorbereiten: Die 2 Tassen Basmati mehrmals mit kaltem Wasser waschen, bis das Wasser weitgehend klar bleibt. Abtropfen lassen.",
+     "group": null
+    },
+    {
+     "text": "Zwiebeln anbraten: Öl oder Ghee in einer großen Pfanne erhitzen. Zwiebeln bei mittlerer Hitze etwa 6–8 Minuten goldbraun braten.",
+     "group": null
+    },
+    {
+     "text": "Huhn anbraten: Hühnerstücke dazugeben und bei etwas stärkerer Hitze etwa 4 Minuten anbraten. Sie müssen innen noch nicht vollständig durch sein.",
+     "group": null
+    },
+    {
+     "text": "Würzen: Knoblauch und Ingwer dazugeben und kurz mitbraten. Garam Masala, Kreuzkümmel, Koriander, Kurkuma und Salz einrühren und etwa 30 Sekunden mitrösten.",
+     "group": null
+    },
+    {
+     "text": "Sauce machen: Tomate dazugeben und 1–2 Minuten einkochen lassen. Hitze reduzieren und den Joghurt einrühren. Noch etwa 2 Minuten sanft köcheln lassen.",
+     "group": null
+    },
+    {
+     "text": "In den Reiskocher: Die gesamte Huhn-Zwiebel-Mischung in den Reiskocher geben. Den gewaschenen Reis gleichmäßig darauf verteilen. Kardamom und Lorbeerblatt dazugeben. Nicht umrühren. Dann 2¼ Tassen Wasser gleichmäßig darüber gießen.",
+     "group": null
+    },
+    {
+     "text": "Kochen: Normalen Reis-Modus starten. Nach Programmende den Deckel noch 10 Minuten geschlossen lassen.",
+     "group": null
+    },
+    {
+     "text": "Fertigstellen: Lorbeerblatt und Kardamom entfernen. Reis und Huhn anschließend vorsichtig von unten nach oben auflockern und vermischen.",
+     "group": null
+    },
+    {
+     "text": "Gurke grob raspeln und leicht ausdrücken. Mit Joghurt, Kreuzkümmel und Salz verrühren.",
+     "group": "Gurken-Raita"
+    },
+    {
+     "text": "Nach Wunsch Zitronensaft und Kräuter dazugeben. Vor dem Servieren 10–15 Minuten kalt stellen.",
+     "group": "Gurken-Raita"
+    }
+   ]
+  },
+  {
+   "id": "echte-bolognese-aus-bologna-ragu-alla-bolognese",
+   "title": "Echte Bolognese aus Bologna (Ragù alla Bolognese)",
+   "collection": "einzelrezepte",
+   "region": "Einzelrezepte",
+   "category": "Hauptgerichte",
+   "servings": 4,
+   "servingsEstimated": false,
+   "servingsNote": "Laut Rezept ca. 4–6 Personen.",
+   "image": "echte-bolognese-aus-bologna-ragu-alla-bolognese.webp",
+   "imageSource": "ai",
+   "description": "Ein traditionelles Fleischragout nach dem Originalprinzip aus Bologna, das ganz ohne stückige Tomaten oder Passata auskommt. Das Geheimnis liegt in der langen Garzeit, einem sanft geschmorten Sofritto und der Zugabe von Milch für eine samtige Textur.",
+   "tip": "Das echte Ragù alla Bolognese wird in Italien traditionell nicht mit Spaghetti serviert, da die reichhaltige Sauce an den glatten Nudeln nicht optimal haftet. Perfekt eignen sich frische Tagliatelle oder breite Bandnudeln. Vor dem Servieren nach Belieben mit frisch geriebenem Parmesan oder Grana Padano bestreuen.",
+   "details": [
+    {
+     "label": "Vorbereitungszeit",
+     "value": "ca. 30–45 Minuten"
+    },
+    {
+     "label": "Kochzeit",
+     "value": "ca. 3 Stunden"
+    }
+   ],
+   "dataNotes": [],
+   "sourcePages": [
+    16,
+    17,
+    18
+   ],
+   "ingredients": [
+    {
+     "amount": 2.0,
+     "unit": "",
+     "item": "große weiße Zwiebeln",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "Stange",
+     "item": "Staudensellerie",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "",
+     "item": "mittelgroße Möhren",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "g",
+     "item": "Pancetta (alternativ Bauchspeck oder 80 g Hühnerleber)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 600.0,
+     "unit": "g",
+     "item": "grob gewolftes Rinderhackfleisch (oder Wildhack)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 4.0,
+     "unit": "EL",
+     "item": "Olivenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Tomatenmark",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "ml",
+     "item": "trockener Weißwein",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 800.0,
+     "unit": "ml",
+     "item": "kräftige Hühnerbrühe",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "ml",
+     "item": "Vollmilch",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "item": "Salz und frisch gemahlener schwarzer Pfeffer",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "frisch geriebene Muskatnuss",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Sofritto herstellen: Zwiebeln, Staudensellerie und Möhren sehr fein würfeln (oder im Mixer kurz hacken). In einem großen, schweren Topf (am besten aus Gusseisen) das Olivenöl erhitzen. Das fein gewürfelte Gemüse mit 1 TL Salz bei mittlerer Hitze mindestens 30 Minuten sanft schmoren, bis es weich und süßlich wird. Dabei regelmäßig umrühren, damit es keine dunkle Farbe annimmt.",
+     "group": null
+    },
+    {
+     "text": "Fleisch separat anbraten: Den Pancetta in kleine Würfel schneiden. In einer separaten Pfanne ohne zusätzliches Fett kross anbraten und anschließend herausnehmen. Im verbliebenen Fett das Rinderhackfleisch portionsweise bei sehr hoher Hitze kräftig anbraten, sodass es schöne Röstaromen entwickelt (es soll scharf bräunen und nicht im eigenen Saft kochen).",
+     "group": null
+    },
+    {
+     "text": "Zusammenführen und anrösten: Den krossen Pancetta und das angebratene Hackfleisch zum geschmorten Sofritto-Gemüse in den großen Topf geben. Das Tomatenmark hinzufügen und einige Minuten mitrösten lassen, bis es leicht karamellisiert und ein tiefes Aroma entfaltet.",
+     "group": null
+    },
+    {
+     "text": "Ablöschen: Die Fleisch-Gemüse-Mischung mit dem trockenen Weißwein ablöschen. Den Wein bei mittlerer Hitze fast vollständig einkochen lassen, bis der Alkohol verflogen ist.",
+     "group": null
+    },
+    {
+     "text": "Lange garen: Nach und nach etwas von der kräftigen Hühnerbrühe angießen, sodass das Ragù knapp bedeckt ist. Die Hitze auf die kleinste Stufe herunterschalten und das Ragù mit leicht geöffnetem Deckel für circa 3 Stunden ganz sanft köcheln lassen. Gelegentlich umrühren und immer wieder etwas Brühe nachgießen, sobald die Flüssigkeit weitgehend reduziert ist.",
+     "group": null
+    },
+    {
+     "text": "Verfeinern und abschmecken: In der letzten halben Stunde der Garzeit die Vollmilch unterrühren. Das sorgt für eine wunderbare Bindung, harmonisiert die Aromen und verleiht der Sauce eine cremige Textur. Zum Schluss das Ragù mit Salz, frisch gemahlenem schwarzen Pfeffer und einer Prise frisch geriebener Muskatnuss kräftig abschmecken.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "suess-saures-schweinefleisch",
+   "title": "Süß-saures Schweinefleisch",
+   "collection": "einzelrezepte",
+   "region": "Einzelrezepte",
+   "category": "Hauptgerichte",
+   "servings": 2,
+   "servingsEstimated": false,
+   "servingsNote": null,
+   "image": "suess-saures-schweinefleisch.webp",
+   "imageSource": "ai",
+   "description": "Ein süß-saures Hauptgericht mit zart gebratenem Schweinefleisch, Paprika und Ananas. Die Sauce basiert auf dem ursprünglichen Beilagenrezept.",
+   "tip": null,
+   "details": [],
+   "dataNotes": [],
+   "sourcePages": [
+    19,
+    20,
+    21
+   ],
+   "ingredients": [
+    {
+     "amount": 2.0,
+     "unit": "TL",
+     "item": "Kartoffelmehl",
+     "note": null,
+     "group": "Saucenmischung",
+     "estimated": false
+    },
+    {
+     "amount": 4.0,
+     "unit": "EL",
+     "item": "Wasser",
+     "note": null,
+     "group": "Saucenmischung",
+     "estimated": false
+    },
+    {
+     "amount": 4.0,
+     "unit": "EL",
+     "item": "Ananassaft",
+     "note": null,
+     "group": "Saucenmischung",
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "EL",
+     "item": "Essig",
+     "note": null,
+     "group": "Saucenmischung",
+     "estimated": false
+    },
+    {
+     "amount": 4.0,
+     "unit": "EL",
+     "item": "Zucker",
+     "note": null,
+     "group": "Saucenmischung",
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Salz",
+     "note": null,
+     "group": "Saucenmischung",
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "TL",
+     "item": "Sojasauce",
+     "note": null,
+     "group": "Saucenmischung",
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Ketchup",
+     "note": null,
+     "group": "Saucenmischung",
+     "estimated": false
+    },
+    {
+     "amount": 1.5,
+     "unit": "TL",
+     "item": "Worcestershiresauce",
+     "note": null,
+     "group": "Saucenmischung",
+     "estimated": false
+    },
+    {
+     "amount": 300.0,
+     "unit": "g",
+     "item": "Schweinefilet oder mageres Schweinekarree (in mundgerechte Würfel geschnitten)",
+     "note": null,
+     "group": "Schweinefleisch und Gemüse",
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Speisestärke",
+     "note": null,
+     "group": "Schweinefleisch und Gemüse",
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Sojasauce",
+     "note": null,
+     "group": "Schweinefleisch und Gemüse",
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Knoblauchzehe (feingehackt)",
+     "note": null,
+     "group": "Schweinefleisch und Gemüse",
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Zwiebel (feingehackt)",
+     "note": null,
+     "group": "Schweinefleisch und Gemüse",
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "grüner Paprika (ohne Samen, fein gewürfelt)",
+     "note": null,
+     "group": "Schweinefleisch und Gemüse",
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Dose",
+     "item": "kleine Ananas (würfelig geschnitten mit etwas Saft)",
+     "note": null,
+     "group": "Schweinefleisch und Gemüse",
+     "estimated": false
+    },
+    {
+     "amount": 1.5,
+     "unit": "EL",
+     "item": "Öl (1 EL fürs Fleisch, ½ EL fürs Gemüse)",
+     "note": null,
+     "group": "Schweinefleisch und Gemüse",
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Saucenmischung vorbereiten: Das Kartoffelmehl im Wasser auflösen. Es ist besonders wichtig, dass keine Klümpchen darin sind. Danach die restlichen Zutaten der Saucenmischung hinzugeben und alles gut vermischen.",
+     "group": null
+    },
+    {
+     "text": "Schweinefleisch anbraten: Die Fleischwürfel mit Speisestärke und 1 EL Sojasauce vermengen. 1 EL Öl in einer großen Pfanne oder einem Wok stark erhitzen. Das Fleisch portionsweise rundum 3–4 Minuten goldbraun braten, dann aus der Pfanne nehmen und beiseitestellen.",
+     "group": null
+    },
+    {
+     "text": "Gemüse braten: Restliches Öl in die Pfanne geben. Knoblauch und Zwiebel kurz anbraten, dann Paprika zugeben und bei mittlerer Hitze etwa 2 Minuten pfannenrühren. Ananaswürfel hinzufügen und die Saucenmischung darübergießen.",
+     "group": null
+    },
+    {
+     "text": "Fertigstellen: Unter ständigem Rühren langsam aufkochen, bis die Sauce glänzt und leicht glasig wird. Schweinefleisch samt Fleischsaft zurück in die Pfanne geben und 2–3 Minuten in der Sauce fertig garen, bis es vollständig durchgegart ist. Mit Reis servieren.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "gougeres-franzoesische-kaesewindbeutel",
+   "title": "Gougères – Französische Käsewindbeutel",
+   "collection": "einzelrezepte",
+   "region": "Einzelrezepte",
+   "category": "Vorspeisen und Beilagen",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Die PDF nennt keine Personenzahl; 4 Portionen als Aperitif-Häppchen ergeben sich aus 250 ml Milch und 4 Eiern.",
+   "image": "gougeres-franzoesische-kaesewindbeutel.webp",
+   "imageSource": "ai",
+   "description": null,
+   "tip": "Die kleinen Gougères werden mit einem Aperitif serviert (Kir, Crémant oder Weißwein).",
+   "details": [],
+   "dataNotes": [
+    "Die PDF enthält zusätzlich eine englische Fassung desselben Rezepts (Seite 23); hier ist die deutsche Fassung übernommen."
+   ],
+   "sourcePages": [
+    22,
+    23
+   ],
+   "ingredients": [
+    {
+     "amount": 250.0,
+     "unit": "ml",
+     "item": "Milch",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "g",
+     "item": "Butter",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 150.0,
+     "unit": "g",
+     "item": "Mehl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 4.0,
+     "unit": "",
+     "item": "Eier",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 50.0,
+     "unit": "g",
+     "item": "Käse (Gruyère oder Comté)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "item": "Eigelb zum Bestreichen und geriebener Käse zum Bestreuen",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Die Milch in einer Saucenpfanne zusammen mit der Butter und dem Salz zum Kochen bringen.",
+     "group": null
+    },
+    {
+     "text": "Das Mehl dazugeben und die Mixtur für 4–5 Minuten auf niedriger Hitze rühren, bis sie die Seiten der Pfanne verlässt.",
+     "group": null
+    },
+    {
+     "text": "Danach abkühlen lassen und die Eier einzeln mit einem Holzkochlöffel unterheben.",
+     "group": null
+    },
+    {
+     "text": "Den Käse in kleine, ca. 5 mm große Würfel schneiden und in der Mixtur gleichmäßig verteilen.",
+     "group": null
+    },
+    {
+     "text": "Daraus kleine Bällchen mit einem Löffel formen und auf ein eingefettetes Backblech geben.",
+     "group": null
+    },
+    {
+     "text": "Die kleinen Bällchen mit Eigelb bepinseln und mit geriebenem Käse überstreuen.",
+     "group": null
+    },
+    {
+     "text": "Den Ofen auf 170 °C vorheizen und für 20–25 Minuten backen.",
      "group": null
     }
    ]
@@ -16110,6 +20719,158 @@
     },
     {
      "text": "Am Kugelgriller oder Gasgriller bei geschlossenem Deckel und mittlerer Hitze etwa zehn Minuten backen.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "suess-saure-sauce",
+   "title": "Süß-Saure Sauce",
+   "collection": "einzelrezepte",
+   "region": "Einzelrezepte",
+   "category": "Vorspeisen und Beilagen",
+   "servings": 2,
+   "servingsEstimated": false,
+   "servingsNote": null,
+   "image": "suess-saure-sauce.webp",
+   "imageSource": "ai",
+   "description": "Ein traditionelles, handschriftlich festgehaltenes Rezept für eine köstliche süß-saure Sauce. Perfekt als Beilage oder Basis für asiatische Gerichte.",
+   "tip": null,
+   "details": [],
+   "dataNotes": [],
+   "sourcePages": [
+    25,
+    26
+   ],
+   "ingredients": [
+    {
+     "amount": 2.0,
+     "unit": "TL",
+     "item": "Kartoffelmehl",
+     "note": null,
+     "group": "Saucenmischung",
+     "estimated": false
+    },
+    {
+     "amount": 4.0,
+     "unit": "EL",
+     "item": "Wasser",
+     "note": null,
+     "group": "Saucenmischung",
+     "estimated": false
+    },
+    {
+     "amount": 4.0,
+     "unit": "EL",
+     "item": "Ananassaft",
+     "note": null,
+     "group": "Saucenmischung",
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "EL",
+     "item": "Essig",
+     "note": null,
+     "group": "Saucenmischung",
+     "estimated": false
+    },
+    {
+     "amount": 4.0,
+     "unit": "EL",
+     "item": "Zucker",
+     "note": null,
+     "group": "Saucenmischung",
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Salz",
+     "note": null,
+     "group": "Saucenmischung",
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "TL",
+     "item": "Sojasauce",
+     "note": null,
+     "group": "Saucenmischung",
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Ketchup",
+     "note": null,
+     "group": "Saucenmischung",
+     "estimated": false
+    },
+    {
+     "amount": 1.5,
+     "unit": "TL",
+     "item": "Worcestershiresauce",
+     "note": null,
+     "group": "Saucenmischung",
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Knoblauchzehe (feingehackt)",
+     "note": null,
+     "group": "Gemüse",
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Zwiebel (feingehackt)",
+     "note": null,
+     "group": "Gemüse",
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "grüner Paprika (ohne Samen, fein gewürfelt)",
+     "note": null,
+     "group": "Gemüse",
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Dose",
+     "item": "kleine Ananas (würfelig geschnitten mit etwas Saft)",
+     "note": null,
+     "group": "Gemüse",
+     "estimated": false
+    },
+    {
+     "amount": 1.5,
+     "unit": "EL",
+     "item": "Öl",
+     "note": null,
+     "group": "Gemüse",
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Saucenmischung vorbereiten: Das Kartoffelmehl im Wasser auflösen. Es ist besonders wichtig, dass keine Klümpchen darin sind. Danach die restlichen Zutaten der Saucenmischung hinzugeben und alles gut vermischen.",
+     "group": null
+    },
+    {
+     "text": "Anbraten: Eine Pfanne erhitzen und das Öl hineingeben. Knoblauch und Zwiebeln darin anbraten, dann den Paprika dazugeben. Bei mittlerer Hitze ca. 2 Minuten pfannenrühren (= Braten unter ständigem Rühren).",
+     "group": null
+    },
+    {
+     "text": "Zusammenführen: Dann die Ananaswürfel hineingeben und gleich die Saucenmischung darüber gießen.",
+     "group": null
+    },
+    {
+     "text": "Einkochen: Unter ständigem Rühren langsam zum Kochen bringen. Fertig ist die Sauce, wenn sie zu glänzen beginnt und ein bisschen glasig ausschaut.",
      "group": null
     }
    ]
@@ -16254,6 +21015,237 @@
     },
     {
      "text": "Die Takoyaki aus der Form nehmen und auf einen Teller geben. Mit Sōsu, Mayonnaise, Aonori und Katsuobushi verzieren und sofort servieren.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "kaiserschmarrn",
+   "title": "Kaiserschmarrn",
+   "collection": "einzelrezepte",
+   "region": "Einzelrezepte",
+   "category": "Backen und Süßes",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Die PDF nennt keine Personenzahl; 4 Portionen ergeben sich aus 4 Eiern und 240 g Mehl.",
+   "image": "kaiserschmarrn.webp",
+   "imageSource": "ai",
+   "description": null,
+   "tip": null,
+   "details": [],
+   "dataNotes": [],
+   "sourcePages": [
+    30
+   ],
+   "ingredients": [
+    {
+     "amount": 4.0,
+     "unit": "",
+     "item": "Eier",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 60.0,
+     "unit": "g",
+     "item": "Zucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 16.0,
+     "unit": "g",
+     "item": "Vanillezucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 500.0,
+     "unit": "ml",
+     "item": "Milch",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 240.0,
+     "unit": "g",
+     "item": "Mehl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Butter",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "item": "Puderzucker zum Servieren",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Eier trennen.",
+     "group": null
+    },
+    {
+     "text": "Eiweiß mit dem Zucker zu Eischnee aufschlagen.",
+     "group": null
+    },
+    {
+     "text": "In einer anderen Schüssel die Eigelbe, die Milch, das Mehl und den Vanillezucker zu einer homogenen Masse verrühren.",
+     "group": null
+    },
+    {
+     "text": "Danach den Eischnee vorsichtig unterheben.",
+     "group": null
+    },
+    {
+     "text": "Die Butter in eine Pfanne geben. Sobald die Pfanne heiß ist, die Masse hineingeben und zudecken.",
+     "group": null
+    },
+    {
+     "text": "Bei mittlerer bis niedriger Hitze anbraten, bis die Masse oben fest wird.",
+     "group": null
+    },
+    {
+     "text": "Sobald das passiert, die Masse umdrehen und zerteilen und fertig braten. Dann mit dem Puderzucker überstreuen.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "sachertorte",
+   "title": "Sachertorte",
+   "collection": "einzelrezepte",
+   "region": "Einzelrezepte",
+   "category": "Backen und Süßes",
+   "servings": 10,
+   "servingsEstimated": true,
+   "servingsNote": "Die PDF nennt keine Personenzahl; das Rezept ergibt eine Torte mit ca. 10 Stücken.",
+   "image": "sachertorte.webp",
+   "imageSource": "ai",
+   "description": null,
+   "tip": null,
+   "details": [],
+   "dataNotes": [],
+   "sourcePages": [
+    31,
+    32
+   ],
+   "ingredients": [
+    {
+     "amount": 160.0,
+     "unit": "g",
+     "item": "Kochschokolade",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 150.0,
+     "unit": "g",
+     "item": "Mehl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 150.0,
+     "unit": "g",
+     "item": "Butter",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 130.0,
+     "unit": "g",
+     "item": "Kristallzucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "g",
+     "item": "Staubzucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 8.0,
+     "unit": "",
+     "item": "Eier",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 0.5,
+     "unit": "Packerl",
+     "item": "Vanillezucker (oder 1 Vanilleschote)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Die 8 Eier trennen und in 2 verschiedene Schüsseln geben.",
+     "group": null
+    },
+    {
+     "text": "Das Eiweiß mit dem Kristallzucker und einer Prise Salz zu Eischnee aufschlagen.",
+     "group": null
+    },
+    {
+     "text": "Die Dotter mit dem Staubzucker schaumig rühren und dann die Butter stückchenweise dazugeben und weiter schaumig rühren.",
+     "group": null
+    },
+    {
+     "text": "Dann den Vanillezucker bzw. das ausgekratzte Mark der Vanilleschote dazugeben.",
+     "group": null
+    },
+    {
+     "text": "Die Kochschokolade in der Mikrowelle verflüssigen, dazugeben und einrühren.",
+     "group": null
+    },
+    {
+     "text": "Danach den Eischnee vorsichtig unterheben und das Mehl ebenfalls vorsichtig einrühren.",
+     "group": null
+    },
+    {
+     "text": "Den fertigen Tortenteig in eine gebutterte Tortenform geben und bei 190 °C eine Stunde lang backen.",
      "group": null
     }
    ]

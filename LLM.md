@@ -65,6 +65,9 @@ Der Rezepte-Bereich ist ein eigenständiges Modul neben dem Feed.
 
 ### Besonderheiten
 - Alle Fotos sind KI-generiert; `imageSource` ist daher immer `ai`. Der Validator erzwingt das.
+- Der Service Worker (`public/sw.js`) wird beim Build über das Plugin `serviceWorkerAssetList` in
+  `vite.config.ts` mit den gehashten Assets versorgt. **Bei Änderungen an der App-Shell die
+  Cache-Version in `public/sw.js` hochzählen**, sonst liefern Rückkehrer alte Dateien aus.
 - Rekonstruierte oder geschätzte Werte stehen in `dataNotes` bzw. in den Zutaten-Notizen und werden angezeigt.
 - Die Pipeline zur Erzeugung des Datensatzes liegt in `scripts/recipes/` und wird nicht von der CI ausgeführt.
 

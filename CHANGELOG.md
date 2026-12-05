@@ -4,15 +4,19 @@ Alle nennenswerten Änderungen an diesem Projekt werden in dieser Datei dokument
 
 ## [Unreleased] - Dezember 2026
 
-### Rezepte-Bereich (neu, Zwischenstand)
+### Rezepte-Bereich (neu)
 - **Zweiter Bereich:** Umschalter zwischen News-Feed und Rezepten, erreichbar auch über `#rezepte`.
-- **Datensatz:** aktuell 168 Rezepte mit KI-Foto in `public/data/recipes.json` (1344 Zutaten, 395 Zubereitungsschritte). Der vollständige Datensatz umfasst 217 Rezepte (13 Einzelrezepte, 164 Weltküche, 40 US-Klassiker); die restlichen 49 werden ergänzt, sobald das Guthaben für die Bildgenerierung wieder freigeschaltet ist.
+- **Datensatz:** 217 Rezepte (13 Einzelrezepte, 164 Weltküche, 40 US-Klassiker) mit 1711 Zutaten und 610 Zubereitungsschritten in `public/data/recipes.json`.
 - **Tagesrezept:** deterministischer Vorschlag pro Tag mit „Neu würfeln"-Button.
 - **Liste:** Suche, Sammlungsfilter und Sortierung; Detailansicht mit Portionen-Stepper und abhakbaren Schritten.
 - **Fotos:** jedes Rezept hat ein Foto; alle Fotos sind KI-generiert und werden in der App gekennzeichnet. Die Fotos aus der Quell-PDF werden nicht veröffentlicht.
 - **Zustand:** abgehakte Schritte, Portionen, Tagesrezept und Filter liegen im `localStorage`.
 - **Qualität:** `scripts/validate-recipes.py` prüft Rezeptdaten und Fotos; das Gate läuft in `scripts/local-ci.sh` und im Deploy-Workflow.
 - **Pipeline:** `scripts/recipes/` enthält die Werkzeuge zur Erzeugung von Datensatz und Fotos, inklusive aller Bild-Prompts in `prompts.json`.
+
+### Behoben
+- **Service Worker:** Die Pre-Cache-Liste nannte Build-Dateien ohne Hash, die es nicht gibt — das Install schlug still fehl, die App war nie offlinefähig. Die gehashten Assets werden jetzt beim Build in den Worker eingesetzt, HTML und Rezeptdaten werden netz-vor-cache geladen, damit keine alten Rezepte hängen bleiben.
+- **Pages-Deploy:** `actions/deploy-pages` von v4 auf v5 gehoben — v4 fand das hochgeladene Artifact nicht mehr und ließ jedes Deployment scheitern.
 
 ## [Unreleased] - April 2026
 
