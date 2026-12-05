@@ -685,7 +685,10 @@ document.addEventListener('DOMContentLoaded', () => {
   document.addEventListener('visibilitychange', _checkRefreshOnVisible);
   if ('serviceWorker' in navigator) {
     const hadController = Boolean(navigator.serviceWorker.controller);
-    navigator.serviceWorker.register('./sw.js').catch(() => {});
+    navigator.serviceWorker.register('./sw.js').catch((err) => {
+      // Nicht stillschweigend scheitern: ohne funktionierenden SW gibt es kein Offline.
+      console.warn('Service Worker konnte nicht registriert werden:', err);
+    });
     navigator.serviceWorker.addEventListener('controllerchange', () => {
       if (hadController) _showUpdateBanner();
     });

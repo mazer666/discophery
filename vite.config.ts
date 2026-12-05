@@ -1,4 +1,36 @@
-import { defineConfig } from 'vite';
+import { existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { dirname, resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+import { defineConfig, type Plugin } from 'vite';
+
+const ROOT = dirname(fileURLToPath(import.meta.url));
+
+/**
+ * Schreibt die gehashten Build-Dateien in den Service Worker, damit die App
+ * auch offline startet. Ohne diese Liste fehlen JS und CSS nach dem Neuladen.
+ */
+function serviceWorkerAssetList(): Plugin {
+  return {
+    name: 'sw-asset-list',
+    apply: 'build',
+    enforce: 'post',
+    closeBundle() {
+      const assetsDir = resolve(ROOT, 'dist', 'assets');
+      const swPath = resolve(ROOT, 'dist', 'sw.js');
+      if (!existsSync(assetsDir) || !existsSync(swPath)) return;
+
+      const files = readdirSync(assetsDir)
+        .filter((name) => name.endsWith('.js') || name.endsWith('.css'))
+        .map((name) => `./assets/${name}`);
+
+      const sw = readFileSync(swPath, 'utf-8');
+      const marker = '/*__BUILD_ASSETS__*/ []';
+      if (!sw.includes(marker)) return;
+      writeFileSync(swPath, sw.replace(marker, JSON.stringify(files, null, 2)));
+    },
+  };
+}
 
 export default defineConfig({
   base: '/discophery/',
@@ -12,6 +44,7 @@ export default defineConfig({
     }
   },
   plugins: [
+    serviceWorkerAssetList(),
     {
       name: 'strip-crossorigin-from-css',
       transformIndexHtml(html) {
