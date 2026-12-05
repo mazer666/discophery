@@ -59,6 +59,7 @@ Der Rezepte-Bereich ist ein eigenständiges Modul neben dem Feed.
 
 ### Speicher-Schlüssel
 - `discophery_recipe_steps`: abgehakte Zubereitungsschritte je Rezept.
+- `discophery_recipe_ingredients`: abgehakte Zutaten je Rezept.
 - `discophery_recipe_servings`: gewählte Personenzahl je Rezept.
 - `discophery_recipe_daily`: Tagesrezept und Datum.
 - `discophery_recipe_filter`: Suchbegriff, Sammlung und Sortierung.

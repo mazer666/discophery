@@ -105,6 +105,17 @@ with sync_playwright() as p:
     detail_img_ok = page.eval_on_selector('.recipe-detail__img', 'i => i.complete && i.naturalWidth > 0')
     check('Detail-Foto geladen', detail_img_ok)
 
+    # Abhakbare Zutaten
+    ing_boxes = page.locator('.recipe-ingredient__checkbox').count()
+    check('Jede Zutat ist abhakbar', ing_boxes == ing_count, '%d von %d' % (ing_boxes, ing_count))
+    ing_progress_before = page.inner_text('.recipe-ingredients__progress')
+    page.locator('.recipe-ingredient__checkbox').first.check()
+    page.wait_for_timeout(150)
+    ing_progress_after = page.inner_text('.recipe-ingredients__progress')
+    check('Zutat abhaken zaehlt hoch',
+          ing_progress_before != ing_progress_after,
+          '%s -> %s' % (ing_progress_before, ing_progress_after))
+
     ai_badge = page.locator('.recipe-badge--ai').count()
     check('Foto als KI-generiert gekennzeichnet', ai_badge == 1, ai_badge)
 
@@ -133,6 +144,9 @@ with sync_playwright() as p:
     page.wait_for_timeout(300)
     persisted = page.locator('.recipe-step--done').count()
     check('Abgehakte Schritte ueberleben Reload', persisted >= 1, persisted)
+
+    ing_persisted = page.locator('.recipe-ingredient--done').count()
+    check('Abgehakte Zutaten ueberleben Reload', ing_persisted >= 1, ing_persisted)
 
     # 10) Neu wuerfeln
     page.keyboard.press('Escape')

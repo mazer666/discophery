@@ -283,6 +283,46 @@ export function countRecipesInProgress(recipes: Recipe[]): number {
   return count;
 }
 
+// ── Abgehakte Zutaten ───────────────────────────────────────────────────────
+
+type IngredientMap = Record<string, number[]>;
+
+/** Indizes der abgehakten Zutaten eines Rezepts. */
+export function getCheckedIngredients(recipeId: string): number[] {
+  const map = readJson<IngredientMap>(CONFIG.STORAGE_KEYS.RECIPE_INGREDIENTS, {});
+  const list = map[recipeId];
+  return Array.isArray(list) ? list.filter((n) => typeof n === 'number') : [];
+}
+
+/** Setzt die abgehakten Zutaten eines Rezepts. */
+export function setCheckedIngredients(recipeId: string, indices: number[]): void {
+  const map = readJson<IngredientMap>(CONFIG.STORAGE_KEYS.RECIPE_INGREDIENTS, {});
+  const unique = Array.from(new Set(indices)).sort((a, b) => a - b);
+  if (unique.length === 0) {
+    delete map[recipeId];
+  } else {
+    map[recipeId] = unique;
+  }
+  writeJson(CONFIG.STORAGE_KEYS.RECIPE_INGREDIENTS, map);
+}
+
+/** Schaltet eine einzelne Zutat um und gibt den neuen Zustand zurück. */
+export function toggleIngredient(recipeId: string, index: number): number[] {
+  const current = getCheckedIngredients(recipeId);
+  const next = current.indexOf(index) === -1
+    ? current.concat([index])
+    : current.filter((n) => n !== index);
+  setCheckedIngredients(recipeId, next);
+  return next;
+}
+
+/** Fortschritt der abgehakten Zutaten eines Rezepts. */
+export function ingredientProgress(recipe: Recipe, checked: number[]): { done: number; total: number } {
+  const total = recipe.ingredients.length;
+  const valid = checked.filter((n) => n >= 0 && n < total);
+  return { done: valid.length, total: total };
+}
+
 // ── Portionen ────────────────────────────────────────────────────────────────
 
 type ServingsMap = Record<string, number>;

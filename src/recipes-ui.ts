@@ -22,16 +22,20 @@ import {
   getCheckedSteps,
   getDailyRecipe,
   getServings,
+  getCheckedIngredients,
   imageUrl,
+  ingredientProgress,
   loadRecipes,
   regionsFor,
   rerollDaily,
   scaleAmount,
   servingsFactor,
+  setCheckedIngredients,
   setCheckedSteps,
   setServings,
   sortRecipes,
   stepProgress,
+  toggleIngredient,
   toggleStep,
 } from './recipes';
 import type { Recipe, RecipeCollection, RecipeFilter, RecipeSort } from './types';
@@ -571,7 +575,39 @@ function renderIngredientsBox(): void {
   let currentGroup: string | null | undefined = undefined;
   let list: HTMLUListElement | null = null;
 
-  for (const ing of recipe.ingredients) {
+  const checked = getCheckedIngredients(recipe.id);
+  const progress = ingredientProgress(recipe, checked);
+
+  const actions = el('div', 'recipe-ingredients__actions');
+  actions.appendChild(el(
+    'span',
+    'recipe-ingredients__progress',
+    progress.done + ' von ' + progress.total + ' Zutaten erledigt',
+  ));
+  if (progress.done < progress.total) {
+    const all = el('button', 'btn btn--ghost', 'Alle abhaken');
+    all.type = 'button';
+    all.addEventListener('click', () => {
+      setCheckedIngredients(recipe.id, recipe.ingredients.map((_, i) => i));
+      renderIngredientsBox();
+      refreshCards();
+    });
+    actions.appendChild(all);
+  }
+  if (progress.done > 0) {
+    const reset = el('button', 'btn btn--ghost', 'Zurücksetzen');
+    reset.type = 'button';
+    reset.addEventListener('click', () => {
+      setCheckedIngredients(recipe.id, []);
+      renderIngredientsBox();
+      refreshCards();
+    });
+    actions.appendChild(reset);
+  }
+  container.appendChild(actions);
+
+  for (let index = 0; index < recipe.ingredients.length; index += 1) {
+    const ing = recipe.ingredients[index];
     if (ing.group !== currentGroup) {
       currentGroup = ing.group;
       if (currentGroup) container.appendChild(el('h4', 'recipe-ingredients__group', currentGroup));
@@ -579,7 +615,20 @@ function renderIngredientsBox(): void {
       container.appendChild(list);
     }
 
-    const item = el('li', 'recipe-ingredient' + (ing.estimated ? ' recipe-ingredient--estimated' : ''));
+    const isDone = checked.indexOf(index) !== -1;
+    const item = el('li', 'recipe-ingredient'
+      + (ing.estimated ? ' recipe-ingredient--estimated' : '')
+      + (isDone ? ' recipe-ingredient--done' : ''));
+
+    const box = el('input', 'recipe-ingredient__checkbox');
+    box.type = 'checkbox';
+    box.checked = isDone;
+    box.id = 'recipe-ingredient-' + recipe.id + '-' + index;
+    box.addEventListener('change', () => {
+      toggleIngredient(recipe.id, index);
+      item.classList.toggle('recipe-ingredient--done', box.checked);
+      renderIngredientsProgress();
+    });
 
     const amount = el('span', 'recipe-ingredient__amount');
     const scaled = scaleAmount(ing.amount, factor);
@@ -591,12 +640,27 @@ function renderIngredientsBox(): void {
     const name = el('span', 'recipe-ingredient__item', ing.item);
     if (ing.note) name.appendChild(el('span', 'recipe-ingredient__note', ing.note));
 
-    item.appendChild(amount);
-    item.appendChild(name);
+    const label = el('label', 'recipe-ingredient__label');
+    label.htmlFor = box.id;
+    label.appendChild(amount);
+    label.appendChild(name);
+
+    item.appendChild(box);
+    item.appendChild(label);
     if (list) list.appendChild(item);
   }
 
   ingredientsBox.appendChild(container);
+}
+
+/** Aktualisiert nur die Fortschrittsanzeige der Zutaten (nach dem Abhaken). */
+function renderIngredientsProgress(): void {
+  const recipe = openRecipe;
+  if (!recipe || !ingredientsBox) return;
+  const target = ingredientsBox.querySelector('.recipe-ingredients__progress');
+  if (!target) return;
+  const progress = ingredientProgress(recipe, getCheckedIngredients(recipe.id));
+  target.textContent = progress.done + ' von ' + progress.total + ' Zutaten erledigt';
 }
 
 function renderStepsBox(): void {

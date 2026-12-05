@@ -194,6 +194,8 @@ export const CONFIG = {
     // ── Rezepte ──────────────────────────────────────────────────────────────
     /** Objekt { Rezept-ID: [Schritt-Index, ...] } — abgehakte Kochschritte */
     RECIPE_STEPS:        'discophery_recipe_steps',
+    /** Objekt { Rezept-ID: Indizes } — abgehakte Zutaten */
+    RECIPE_INGREDIENTS:  'discophery_recipe_ingredients',
     /** Objekt { Rezept-ID: Portionenzahl } — vom User gewählte Portionen */
     RECIPE_SERVINGS:     'discophery_recipe_servings',
     /** Objekt { date: 'JJJJ-MM-TT', id: Rezept-ID } — Rezept des Tages */
