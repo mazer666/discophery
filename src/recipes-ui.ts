@@ -91,6 +91,27 @@ function byId(id: string): HTMLElement | null {
   return document.getElementById(id);
 }
 
+const SVG_NS = 'http://www.w3.org/2000/svg';
+
+/** Icon-Pfade (Material-Formen, 24 × 24, gefüllt mit currentColor). */
+const ICON_DOWNLOAD = 'M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z';
+const ICON_SHARE =
+  'M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9c-1.66 0-3 1.34-3 3s1.34 3 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65 0 1.61 1.31 2.92 2.92 2.92s2.92-1.31 2.92-2.92-1.31-2.92-2.92-2.92z';
+
+/** Erzeugt ein Inline-SVG-Icon – ohne innerHTML, wie im restlichen Modul. */
+function icon(path: string): SVGElement {
+  const svg = document.createElementNS(SVG_NS, 'svg');
+  svg.setAttribute('viewBox', '0 0 24 24');
+  svg.setAttribute('aria-hidden', 'true');
+  svg.setAttribute('focusable', 'false');
+  svg.classList.add('recipe-action__icon');
+  const shape = document.createElementNS(SVG_NS, 'path');
+  shape.setAttribute('d', path);
+  shape.setAttribute('fill', 'currentColor');
+  svg.appendChild(shape);
+  return svg;
+}
+
 /** "2 Portionen" bzw. "ca. 2 Portionen" bei geschätzter Basis. */
 function servingsLabel(recipe: Recipe, servings: number): string {
   const text = servings + (servings === 1 ? ' Portion' : ' Portionen');
@@ -535,22 +556,32 @@ function openShareMenu(recipe: Recipe, anchor: HTMLElement): void {
   shareMenu = menu;
   shareMenuButton = anchor;
   anchor.setAttribute('aria-expanded', 'true');
+
+  // Fehlt unten der Platz, öffnet das Menü nach oben.
+  const rect = menu.getBoundingClientRect();
+  if (rect.bottom > window.innerHeight - 8) {
+    menu.classList.add('recipe-share__menu--up');
+  }
 }
 
 /** Aktionsleiste im Detail: PDF speichern und teilen. */
 function renderRecipeActions(recipe: Recipe): HTMLElement {
   const wrap = el('div', 'recipe-actions');
 
-  const pdfButton = el('button', 'recipe-action recipe-action--primary', 'Als PDF speichern');
+  const pdfButton = el('button', 'recipe-action recipe-action--primary');
   pdfButton.type = 'button';
+  pdfButton.appendChild(icon(ICON_DOWNLOAD));
+  pdfButton.appendChild(el('span', 'recipe-action__label', 'Als PDF speichern'));
   pdfButton.addEventListener('click', () => {
     void downloadRecipePdf(recipe);
   });
   wrap.appendChild(pdfButton);
 
   const shareWrap = el('div', 'recipe-share');
-  const shareButton = el('button', 'recipe-action', 'Teilen');
+  const shareButton = el('button', 'recipe-action');
   shareButton.type = 'button';
+  shareButton.appendChild(icon(ICON_SHARE));
+  shareButton.appendChild(el('span', 'recipe-action__label', 'Teilen'));
   shareButton.setAttribute('aria-haspopup', 'menu');
   shareButton.setAttribute('aria-expanded', 'false');
   shareButton.addEventListener('click', (event) => {
@@ -642,8 +673,6 @@ function renderDetailBody(): void {
     body.appendChild(el('p', 'recipe-detail__desc', recipe.description));
   }
 
-  body.appendChild(renderRecipeActions(recipe));
-
   if (recipe.details.length > 0) {
     const list = el('dl', 'recipe-detail__details');
     for (const detail of recipe.details) {
@@ -682,6 +711,9 @@ function renderDetailBody(): void {
     ? 'Quelle: eigene Rezeptsammlung (Discophery)'
     : 'Quelle: Meine Rezeptsammlung 2026, Seite ' + recipe.sourcePages.join(', ');
   body.appendChild(el('p', 'recipe-source', sourceText));
+
+  // Aktionen stehen unterhalb des Rezepts.
+  body.appendChild(renderRecipeActions(recipe));
 }
 
 function changeServings(recipe: Recipe, value: number): void {
