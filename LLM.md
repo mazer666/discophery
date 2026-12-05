@@ -39,6 +39,37 @@ Ein persönlicher, werbefreier News-Feed als Single-Page-App (SPA). Fokus auf Sc
 
 ---
 
+## 🍳 Rezepte-Bereich
+
+Der Rezepte-Bereich ist ein eigenständiges Modul neben dem Feed.
+
+### Dateien
+- `src/recipes.ts`: Laden von `public/data/recipes.json`, Filter, Sortierung, Mengenformatierung, Tagesrezept und gesamter `localStorage`-Zustand.
+- `src/recipes-ui.ts`: Aufbau des Bereichs (Umschalter, Tagesrezept, Werkzeugleiste, Karten, Detailansicht) und Hash-Routing (`#rezepte`, `#rezept/<id>`).
+- `src/types.ts`: Typen für Rezepte, Zutaten und Schritte.
+- `style-recipes.css`: Styles des Bereichs.
+- `scripts/validate-recipes.py`: Gate für Rezeptdaten und Fotos (ohne Abhängigkeiten).
+- `scripts/smoke-recipes.py`: optionaler Browser-Test (braucht Playwright, kein CI-Gate).
+
+### Datenfluss
+1. `main.ts` ruft `initRecipes()` auf; der Datensatz wird einmalig per `fetch` geladen.
+2. `recipes.ts` hält die Daten im Speicher und filtert bzw. sortiert sie für die Liste.
+3. Die Detailansicht berechnet Mengen aus der gewählten Personenzahl und schreibt Änderungen in den `localStorage`.
+4. Das Tagesrezept wird deterministisch aus dem Datum abgeleitet; „Neu würfeln" speichert für heute eine andere Wahl.
+
+### Speicher-Schlüssel
+- `discophery_recipe_steps`: abgehakte Zubereitungsschritte je Rezept.
+- `discophery_recipe_servings`: gewählte Personenzahl je Rezept.
+- `discophery_recipe_daily`: Tagesrezept und Datum.
+- `discophery_recipe_filter`: Suchbegriff, Sammlung und Sortierung.
+
+### Besonderheiten
+- Alle Fotos sind KI-generiert; `imageSource` ist daher immer `ai`. Der Validator erzwingt das.
+- Rekonstruierte oder geschätzte Werte stehen in `dataNotes` bzw. in den Zutaten-Notizen und werden angezeigt.
+- Die Pipeline zur Erzeugung des Datensatzes liegt in `scripts/recipes/` und wird nicht von der CI ausgeführt.
+
+---
+
 ## 📜 Coding-Regeln
 1. **Kommentare auf Deutsch**: Erklärungen für den Anwender (User-Stories) auf Deutsch, rein technische Implementierungsdetails in Englisch.
 2. **Kein innerHTML**: Aus Sicherheitsgründen (XSS) immer `textContent` oder DOM-Element-Erzeugung nutzen.

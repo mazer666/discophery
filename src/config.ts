@@ -190,6 +190,16 @@ export const CONFIG = {
     /** Array von Feed-IDs aus dem Katalog, die der User schon einmal "gesehen" hat
      *  (für Auto-Aktivierung neu hinzugefügter enabled:true-Feeds). */
     SEEN_CATALOGUE_IDS:  'discophery_seen_catalogue_ids',
+
+    // ── Rezepte ──────────────────────────────────────────────────────────────
+    /** Objekt { Rezept-ID: [Schritt-Index, ...] } — abgehakte Kochschritte */
+    RECIPE_STEPS:        'discophery_recipe_steps',
+    /** Objekt { Rezept-ID: Portionenzahl } — vom User gewählte Portionen */
+    RECIPE_SERVINGS:     'discophery_recipe_servings',
+    /** Objekt { date: 'JJJJ-MM-TT', id: Rezept-ID } — Rezept des Tages */
+    RECIPE_DAILY:        'discophery_recipe_daily',
+    /** Objekt { collection, region, sort } — zuletzt gewählte Filter der Rezeptliste */
+    RECIPE_FILTER:       'discophery_recipe_filter',
   },
 
   // ═══════════════════════════════════════════════════════════════════════════

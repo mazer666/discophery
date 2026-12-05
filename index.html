@@ -107,6 +107,19 @@
     </header><!-- /app-header -->
 
 
+    <!-- ── Bereichsumschalter (News / Rezepte) ─────────────────────── -->
+    <nav id="view-tabs" class="view-tabs" role="tablist" aria-label="Bereiche">
+      <button id="tab-news" class="view-tab" type="button" role="tab"
+              aria-selected="true" aria-controls="app-main">
+        News
+      </button>
+      <button id="tab-recipes" class="view-tab" type="button" role="tab"
+              aria-selected="false" aria-controls="recipes-view">
+        Rezepte
+      </button>
+    </nav>
+
+
     <!-- ── Filter-Chips ───────────────────────────────────────────── -->
     <!--
       ui.js rendert hier dynamisch einen Chip pro aktiver Kategorie.
@@ -190,6 +203,70 @@
       >
         <!-- Wird von ui.js befüllt — kein innerHTML, nur createElement -->
       </section>
+
+
+      <!-- ── Rezepte ──────────────────────────────────────────────── -->
+      <section id="recipes-view" class="recipes-view" aria-label="Rezepte" hidden>
+
+        <div id="recipes-loading" class="status-message" role="status" aria-live="polite">
+          <div class="spinner" aria-hidden="true"></div>
+          <p class="status-message__text">Rezepte werden geladen …</p>
+        </div>
+
+        <div id="recipes-error" class="status-message" role="alert" hidden>
+          <div class="status-message__icon" aria-hidden="true">⚠️</div>
+          <p class="status-message__text">Rezepte konnten nicht geladen werden.</p>
+          <p class="status-message__sub">Bitte die Seite neu laden.</p>
+        </div>
+
+        <div id="recipes-content" hidden>
+
+          <!-- Rezept des Tages — wird von recipes-ui.ts gefüllt -->
+          <section id="recipe-daily" class="recipe-daily" aria-labelledby="recipe-daily-heading"></section>
+
+          <!-- Werkzeugleiste: Suche, Sammlung, Region, Sortierung -->
+          <div class="recipes-toolbar">
+
+            <div class="recipes-search">
+              <label class="visually-hidden" for="recipe-search">Rezepte durchsuchen</label>
+              <input id="recipe-search" class="recipes-search__input" type="search"
+                     placeholder="Rezept oder Zutat suchen …"
+                     autocomplete="off" spellcheck="false">
+            </div>
+
+            <div id="recipe-collection-chips" class="recipe-chips"
+                 role="group" aria-label="Sammlung"></div>
+
+            <div class="recipes-selects">
+              <label class="visually-hidden" for="recipe-region">Region</label>
+              <select id="recipe-region" class="recipes-select"></select>
+
+              <label class="visually-hidden" for="recipe-sort">Sortierung</label>
+              <select id="recipe-sort" class="recipes-select">
+                <option value="category">Nach Kategorie</option>
+                <option value="title">Alphabetisch</option>
+              </select>
+            </div>
+
+          </div>
+
+          <p id="recipe-count" class="recipe-count" role="status" aria-live="polite"></p>
+
+          <section id="recipe-grid" class="recipe-grid" aria-label="Rezeptliste"></section>
+
+          <div id="recipe-empty" class="status-message" hidden>
+            <div class="status-message__icon" aria-hidden="true">🔍</div>
+            <p class="status-message__text">Keine Rezepte für diese Auswahl.</p>
+            <button id="btn-recipe-reset" class="btn btn--ghost" type="button">
+              Filter zurücksetzen
+            </button>
+          </div>
+
+          <p class="recipe-footnote">Alle Fotos in diesem Bereich sind KI-generiert.</p>
+
+        </div>
+
+      </section><!-- /recipes-view -->
 
     </main><!-- /app-main -->
 
@@ -365,6 +442,39 @@
 
     </div><!-- /feed-manager -->
   </div><!-- /feed-manager-backdrop -->
+
+
+  <!-- ═══════════════════════════════════════════════════════════════════
+       REZEPT-DETAIL
+       ═══════════════════════════════════════════════════════════════════ -->
+  <div
+    id="recipe-detail-backdrop"
+    class="modal-backdrop"
+    role="presentation"
+    aria-hidden="true"
+  >
+    <div
+      id="recipe-detail"
+      class="modal modal--recipe"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="recipe-detail-title"
+    >
+      <div class="modal__header">
+        <h2 id="recipe-detail-title" class="modal__title"></h2>
+        <button id="btn-close-recipe" class="icon-button" type="button" aria-label="Rezept schließen">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+               stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+               aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div id="recipe-detail-body" class="recipe-detail__body"></div>
+    </div>
+  </div>
 
 
   <!-- Scroll-to-top FAB -->

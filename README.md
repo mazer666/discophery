@@ -15,6 +15,29 @@ Diese App aggregiert RSS-Feeds deiner Lieblingsseiten und präsentiert sie in ei
 - **Offline-Ready** — Dank Service-Worker auch ohne aktive Internetverbindung nutzbar.
 - **Voll anpassbar** — Integrierter Feed-Manager für Katalog- und benutzerdefinierte Feeds.
 - **Streaming-Neu-Feeds** — Neue Inhalte bei Amazon Prime, Netflix, Disney+, Apple TV+, Filmfriend, MagentaTV und Netzkino (via werstreamt.es, 2× täglich aktualisiert).
+- **Rezepte** — Zweiter Bereich mit einer privaten Rezeptsammlung, Tagesvorschlag und Kochmodus (siehe unten).
+
+---
+
+## 🍳 Rezepte-Bereich
+
+Neben dem News-Feed gibt es einen zweiten Bereich mit einer privaten Rezeptsammlung.
+
+- **Tagesrezept** — Jeden Tag ein anderer Vorschlag, per „Neu würfeln" lässt sich für heute ein anderes Rezept ziehen.
+- **Alle Rezepte** — Der vollständige Datensatz umfasst 217 Rezepte in drei Sammlungen (Einzelrezepte, Weltküche, US-Klassiker), sortierbar und durchsuchbar. Veröffentlicht sind aktuell 168 Rezepte; die restlichen werden ergänzt, sobald die Bildgenerierung wieder freigeschaltet ist.
+- **Portionen** — Die Personenzahl ist pro Rezept einstellbar; alle Mengen skalieren mit.
+- **Kochmodus** — Zubereitungsschritte lassen sich abhaken; der Stand bleibt im Browser gespeichert.
+- **Fotos** — Jedes Rezept hat ein Foto. Alle Fotos sind KI-generiert; die App kennzeichnet das im Detail.
+- **Datenschutz** — Wie beim Feed bleibt alles lokal: abgehakte Schritte, Portionen und Filter liegen im `localStorage`.
+
+Die Rezeptdaten liegen in `public/data/recipes.json`, die Fotos in `public/recipes/`.
+Wie der Datensatz entsteht, steht in `scripts/recipes/README.md`.
+
+Optionaler Browser-Test (braucht Playwright, kein CI-Gate):
+```bash
+npm run build && npm run preview
+python3 scripts/smoke-recipes.py
+```
 
 ---
 
@@ -57,12 +80,18 @@ Das fertige Projekt liegt im Ordner `docs/` (optimiert für GitHub Pages).
 discophery/
 ├── src/                ← TypeScript Quellcode
 │   ├── main.ts         ← Einstiegspunkt
-│   ├── config.ts       ← Zentrale Konfiguration (Feeds, Timeouts)
+│   ├── config.ts       ← Zentrale Konfiguration (Feeds, Timeouts, Storage-Keys)
 │   ├── feed.ts         ← Feed-Loader & Parser
 │   ├── ui.ts           ← UI-Logik & Event-Handling
+│   ├── recipes.ts      ← Rezeptdaten, Filter, Sortierung, Mengen, Zustand
+│   ├── recipes-ui.ts   ← Rezept-Bereich (Tagesrezept, Liste, Detail)
 │   └── ...
 ├── public/             ← Statische Assets (Icons, Manifest, leere feeds.json)
+│   ├── data/           ← recipes.json (Rezeptdatensatz)
+│   └── recipes/        ← Rezeptfotos (WebP)
 ├── scripts/            ← Hilfs- und Migrationsskripte
+│   ├── validate-recipes.py  ← Prüfung von Rezeptdaten und Fotos
+│   └── recipes/        ← Pipeline zur Erzeugung des Datensatzes
 ├── archive/            ← Veraltete Dokumentation und Code-Relikte
 ├── index.html          ← HTML-Grundgerüst
 └── vite.config.ts      ← Vite Konfiguration

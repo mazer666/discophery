@@ -1,0 +1,162 @@
+#!/usr/bin/env python3
+"""Optionaler Browser-Smoke-Test fuer den Rezepte-Bereich.
+
+Kein CI-Gate: der Test braucht Playwright und einen laufenden Server.
+
+Voraussetzungen:
+    pip install playwright && playwright install chromium
+    npm run build && npm run preview
+
+Aufruf:
+    python3 scripts/smoke-recipes.py
+
+Umgebungsvariablen:
+    SMOKE_BASE    Basis-URL (Standard: http://localhost:4173/discophery/)
+    SMOKE_SHOTS   Ordner fuer Screenshots (optional)
+    SMOKE_RESULT  Datei fuer das Ergebnis-JSON (optional)
+"""
+import json
+import os
+import sys
+
+from playwright.sync_api import sync_playwright
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+BASE = os.environ.get('SMOKE_BASE') or 'http://localhost:4173/discophery/'
+SHOTS = os.environ.get('SMOKE_SHOTS') or ''
+RESULT = os.environ.get('SMOKE_RESULT') or ''
+
+with open(os.path.join(ROOT, 'public', 'data', 'recipes.json'), encoding='utf-8') as fh:
+    DATA = json.load(fh)
+TOTAL = len(DATA['recipes'])
+US = sum(1 for r in DATA['recipes'] if r['collection'] == 'us-klassiker')
+
+results = []
+console_errors = []
+page_errors = []
+
+
+def check(name, ok, info=''):
+    results.append({'name': name, 'ok': bool(ok), 'info': info})
+    print(('OK   ' if ok else 'FAIL ') + name + ((' — ' + str(info)) if info else ''))
+
+
+def shot(page, name):
+    if SHOTS:
+        os.makedirs(SHOTS, exist_ok=True)
+        page.screenshot(path=os.path.join(SHOTS, name), full_page=False)
+
+
+with sync_playwright() as p:
+    browser = p.chromium.launch()
+    page = browser.new_page(viewport={'width': 1280, 'height': 900})
+    page.on('console', lambda m: console_errors.append(m.text) if m.type == 'error' else None)
+    page.on('pageerror', lambda e: page_errors.append(str(e)))
+
+    page.goto(BASE + '#rezepte')
+    page.wait_for_selector('.recipe-card', timeout=20000)
+
+    # 1) Rezept des Tages
+    daily_title = page.inner_text('.recipe-daily__title').strip()
+    check('Tagesrezept vorhanden', bool(daily_title), daily_title)
+    daily_img_ok = page.eval_on_selector('.recipe-daily__img', 'i => i.complete && i.naturalWidth > 0')
+    check('Tagesrezept-Foto geladen', daily_img_ok)
+
+    # 2) Karten
+    cards = page.locator('.recipe-card').count()
+    check('%d Karten' % TOTAL, cards == TOTAL, cards)
+
+    # 3) Stichprobe Bilder
+    srcs = page.eval_on_selector_all('.recipe-card__img', 'els => els.slice(0, 12).map(e => e.src)')
+    bad = [(src, page.request.get(src).status) for src in srcs if page.request.get(src).status != 200]
+    check('Kartenfotos erreichbar (Stichprobe 12)', not bad, bad)
+
+    shot(page, '01-rezepte.png')
+
+    # 4) Suche
+    page.fill('#recipe-search', 'schnitzel')
+    page.wait_for_timeout(200)
+    filtered = page.locator('.recipe-card').count()
+    check('Suche filtert', 0 < filtered < TOTAL, page.inner_text('#recipe-count'))
+
+    # 5) Sammlung
+    page.fill('#recipe-search', '')
+    page.click('.recipe-chip[data-collection="us-klassiker"]')
+    page.wait_for_timeout(200)
+    us = page.locator('.recipe-card').count()
+    check('Sammlung US-Klassiker = %d' % US, us == US, us)
+
+    page.click('.recipe-chip[data-collection="all"]')
+    page.wait_for_timeout(200)
+    check('Filter zurueckgesetzt', page.locator('.recipe-card').count() == TOTAL)
+
+    # 6) Detail oeffnen
+    first_title = page.locator('.recipe-card__title').first.inner_text()
+    page.locator('.recipe-card').first.click()
+    page.wait_for_selector('#recipe-detail-backdrop.modal-backdrop--open')
+    detail_title = page.inner_text('#recipe-detail-title')
+    check('Detail zeigt Rezept', detail_title.strip() == first_title.strip(), detail_title)
+
+    ing_count = page.locator('.recipe-ingredient').count()
+    step_count = page.locator('.recipe-step').count()
+    check('Zutaten und Schritte vorhanden', ing_count > 0 and step_count > 0,
+          '%d Zutaten, %d Schritte' % (ing_count, step_count))
+
+    detail_img_ok = page.eval_on_selector('.recipe-detail__img', 'i => i.complete && i.naturalWidth > 0')
+    check('Detail-Foto geladen', detail_img_ok)
+
+    ai_badge = page.locator('.recipe-badge--ai').count()
+    check('Foto als KI-generiert gekennzeichnet', ai_badge == 1, ai_badge)
+
+    # 7) Portionen
+    before = page.locator('.recipe-ingredient__amount').first.inner_text()
+    page.click('.recipe-servings__btn >> text=+')
+    page.wait_for_timeout(150)
+    after = page.locator('.recipe-ingredient__amount').first.inner_text()
+    check('Portionen skalieren', after != before or before == '',
+          '%s -> %s (%s)' % (before, after, page.inner_text('.recipe-servings__value')))
+
+    # 8) Schritt abhaken
+    page.locator('.recipe-step__checkbox').first.check()
+    page.wait_for_timeout(150)
+    progress = page.inner_text('.recipe-steps__progress')
+    check('Schritt abgehakt', progress.startswith('1 von'), progress)
+
+    recipe_id = page.eval_on_selector('.recipe-card', 'e => e.dataset.recipeId')
+    shot(page, '02-detail.png')
+
+    # 9) Persistenz nach Reload
+    page.reload()
+    page.wait_for_selector('.recipe-card', timeout=20000)
+    page.goto(BASE + '#rezept/' + recipe_id)
+    page.wait_for_selector('#recipe-detail-backdrop.modal-backdrop--open')
+    page.wait_for_timeout(300)
+    persisted = page.locator('.recipe-step--done').count()
+    check('Abgehakte Schritte ueberleben Reload', persisted >= 1, persisted)
+
+    # 10) Neu wuerfeln
+    page.keyboard.press('Escape')
+    page.wait_for_timeout(200)
+    page.goto(BASE + '#rezepte')
+    page.wait_for_selector('.recipe-daily__title')
+    t1 = page.inner_text('.recipe-daily__title').strip()
+    page.click('text=Neu würfeln')
+    page.wait_for_timeout(300)
+    t2 = page.inner_text('.recipe-daily__title').strip()
+    check('Neu wuerfeln aendert das Tagesrezept', t1 != t2, '%s -> %s' % (t1, t2))
+
+    # 11) Fehler
+    check('Keine Seitenfehler', not page_errors, page_errors[:3])
+    recipe_errors = [e for e in console_errors
+                     if 'recipe' in e.lower() or 'rezept' in e.lower()]
+    check('Keine Konsolenfehler im Rezepte-Bereich', not recipe_errors, recipe_errors[:3])
+
+    browser.close()
+
+failed = [r for r in results if not r['ok']]
+print()
+print('Ergebnis: %d von %d Pruefungen bestanden' % (len(results) - len(failed), len(results)))
+if RESULT:
+    with open(RESULT, 'w', encoding='utf-8') as fh:
+        json.dump(results, fh, ensure_ascii=False, indent=1)
+sys.exit(1 if failed else 0)

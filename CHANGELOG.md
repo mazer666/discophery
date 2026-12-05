@@ -2,6 +2,18 @@
 
 Alle nennenswerten Änderungen an diesem Projekt werden in dieser Datei dokumentiert.
 
+## [Unreleased] - Dezember 2026
+
+### Rezepte-Bereich (neu, Zwischenstand)
+- **Zweiter Bereich:** Umschalter zwischen News-Feed und Rezepten, erreichbar auch über `#rezepte`.
+- **Datensatz:** aktuell 168 Rezepte mit KI-Foto in `public/data/recipes.json` (1344 Zutaten, 395 Zubereitungsschritte). Der vollständige Datensatz umfasst 217 Rezepte (13 Einzelrezepte, 164 Weltküche, 40 US-Klassiker); die restlichen 49 werden ergänzt, sobald das Guthaben für die Bildgenerierung wieder freigeschaltet ist.
+- **Tagesrezept:** deterministischer Vorschlag pro Tag mit „Neu würfeln"-Button.
+- **Liste:** Suche, Sammlungsfilter und Sortierung; Detailansicht mit Portionen-Stepper und abhakbaren Schritten.
+- **Fotos:** jedes Rezept hat ein Foto; alle Fotos sind KI-generiert und werden in der App gekennzeichnet. Die Fotos aus der Quell-PDF werden nicht veröffentlicht.
+- **Zustand:** abgehakte Schritte, Portionen, Tagesrezept und Filter liegen im `localStorage`.
+- **Qualität:** `scripts/validate-recipes.py` prüft Rezeptdaten und Fotos; das Gate läuft in `scripts/local-ci.sh` und im Deploy-Workflow.
+- **Pipeline:** `scripts/recipes/` enthält die Werkzeuge zur Erzeugung von Datensatz und Fotos, inklusive aller Bild-Prompts in `prompts.json`.
+
 ## [Unreleased] - April 2026
 
 ### Architektur-Update

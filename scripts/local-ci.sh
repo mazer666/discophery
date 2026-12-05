@@ -72,7 +72,16 @@ else
     log_warning "Prettier is not configured, skipping formatting check."
 fi
 
-# Step 5: Unit Tests (Critical, if configured)
+# Step 5: Rezeptdaten (Critical)
+log_running "Rezeptdaten und Fotos"
+if python3 scripts/validate-recipes.py; then
+    log_success "Rezeptdaten sind gueltig."
+else
+    log_failure "Rezeptdaten-Pruefung fehlgeschlagen."
+    exit 1
+fi
+
+# Step 6: Unit Tests (Critical, if configured)
 log_running "Unit Tests"
 # Check if a non-placeholder test script is defined
 if grep -q '"test":' package.json && ! grep -q '"test": "echo \\"Error: no test specified\\" && exit 1"' package.json; then
@@ -86,7 +95,7 @@ else
     log_warning "No unit test script configured, skipping unit tests."
 fi
 
-# Step 6: Production Build (Critical)
+# Step 7: Production Build (Critical)
 log_running "Production Build"
 if npm run build; then
     log_success "Production build passed."

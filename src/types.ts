@@ -25,3 +25,76 @@ export interface DiscopheryArticle {
   date: Date;
   dismissed: boolean;
 }
+
+// ── Rezepte ──────────────────────────────────────────────────────────────────
+
+/** Sammlung, aus der ein Rezept stammt. */
+export type RecipeCollection = 'einzelrezepte' | 'weltkueche' | 'us-klassiker';
+
+/** Herkunft des Rezeptfotos. */
+export type RecipeImageSource = 'pdf' | 'ai';
+
+/** Eine Zutat. amount ist null, wenn das Rezept keine Menge nennt. */
+export interface RecipeIngredient {
+  amount: number | null;
+  unit: string;
+  item: string;
+  note: string | null;
+  group: string | null;
+  /** true = Menge wurde geschaetzt, weil die PDF sie verdeckt oder verschweigt. */
+  estimated: boolean;
+}
+
+/** Ein Zubereitungsschritt. group ist optional (z. B. "Bechamelsauce"). */
+export interface RecipeStep {
+  text: string;
+  group: string | null;
+}
+
+/** Zusatzangabe wie Kochzeit oder Backtemperatur. */
+export interface RecipeDetail {
+  label: string;
+  value: string;
+}
+
+export interface Recipe {
+  id: string;
+  title: string;
+  collection: RecipeCollection;
+  region: string;
+  category: string | null;
+  servings: number;
+  /** true = Portionenzahl ist ein Schätzwert. */
+  servingsEstimated: boolean;
+  servingsNote: string | null;
+  image: string;
+  imageSource: RecipeImageSource;
+  description: string | null;
+  tip: string | null;
+  details: RecipeDetail[];
+  /** Hinweise zu Rekonstruktionen und Schätzungen aus der PDF. */
+  dataNotes: string[];
+  sourcePages: number[];
+  ingredients: RecipeIngredient[];
+  steps: RecipeStep[];
+}
+
+/** Antwort von public/data/recipes.json. */
+export interface RecipeData {
+  version: number;
+  generated: string;
+  source: string;
+  counts: Record<string, number>;
+  recipes: Recipe[];
+}
+
+/** Sortierung der Rezeptliste. */
+export type RecipeSort = 'category' | 'title';
+
+/** Aktive Filter der Rezeptliste. */
+export interface RecipeFilter {
+  query: string;
+  collection: RecipeCollection | 'all';
+  region: string | 'all';
+  sort: RecipeSort;
+}

@@ -1,0 +1,770 @@
+/**
+ * @fileoverview Discophery — Rezepte: Oberfläche.
+ *
+ * Zuständig für:
+ *  - Bereichsumschalter News/Rezepte
+ *  - Rezept des Tages mit "Neu würfeln"
+ *  - Suche, Sammlungs- und Regionsfilter, Sortierung
+ *  - Rezeptkarten und das Detail mit Portionen und abhakbaren Schritten
+ *
+ * Es wird bewusst kein innerHTML verwendet — alle Knoten entstehen über
+ * createElement und textContent.
+ */
+
+import { CONFIG } from './config';
+import {
+  COLLECTION_LABELS,
+  COLLECTION_ORDER,
+  MAX_SERVINGS,
+  describeRecipe,
+  filterRecipes,
+  formatAmount,
+  getCheckedSteps,
+  getDailyRecipe,
+  getServings,
+  imageUrl,
+  loadRecipes,
+  regionsFor,
+  rerollDaily,
+  scaleAmount,
+  servingsFactor,
+  setCheckedSteps,
+  setServings,
+  sortRecipes,
+  stepProgress,
+  toggleStep,
+} from './recipes';
+import type { Recipe, RecipeCollection, RecipeFilter, RecipeSort } from './types';
+
+const VIEW_NEWS = 'news';
+const VIEW_RECIPES = 'recipes';
+const HASH_RECIPES = 'rezepte';
+const HASH_RECIPE_PREFIX = 'rezept/';
+
+let recipes: Recipe[] = [];
+let loaded = false;
+let loading = false;
+let filter: RecipeFilter = { query: '', collection: 'all', region: 'all', sort: 'category' };
+let activeView: string = VIEW_NEWS;
+let openRecipe: Recipe | null = null;
+let lastTrigger: HTMLElement | null = null;
+let servingsBox: HTMLElement | null = null;
+let ingredientsBox: HTMLElement | null = null;
+let stepsBox: HTMLElement | null = null;
+let stepsActionsBox: HTMLElement | null = null;
+
+// ── DOM-Helfer ───────────────────────────────────────────────────────────────
+
+function el<K extends keyof HTMLElementTagNameMap>(
+  tag: K,
+  className?: string,
+  text?: string,
+): HTMLElementTagNameMap[K] {
+  const node = document.createElement(tag);
+  if (className) node.className = className;
+  if (text !== undefined) node.textContent = text;
+  return node;
+}
+
+function clear(node: HTMLElement | null): void {
+  if (!node) return;
+  while (node.firstChild) node.removeChild(node.firstChild);
+}
+
+function byId(id: string): HTMLElement | null {
+  return document.getElementById(id);
+}
+
+/** "2 Portionen" bzw. "ca. 2 Portionen" bei geschätzter Basis. */
+function servingsLabel(recipe: Recipe, servings: number): string {
+  const text = servings + (servings === 1 ? ' Portion' : ' Portionen');
+  return recipe.servingsEstimated && servings === recipe.servings ? 'ca. ' + text : text;
+}
+
+/** Kleine Hinweisbox mit Titel und einer oder mehreren Zeilen. */
+function noteBox(title: string, lines: string[]): HTMLElement {
+  const box = el('div', 'recipe-note');
+  box.appendChild(el('p', 'recipe-note__title', title));
+  if (lines.length === 1) {
+    box.appendChild(el('p', '', lines[0]));
+    return box;
+  }
+  const list = el('ul', 'recipe-note__list');
+  for (const line of lines) list.appendChild(el('li', '', line));
+  box.appendChild(list);
+  return box;
+}
+
+// ── Ansicht wechseln ─────────────────────────────────────────────────────────
+
+function setHash(value: string): void {
+  const target = value ? '#' + value : window.location.pathname + window.location.search;
+  try {
+    history.replaceState(null, '', target);
+  } catch {
+    // History nicht verfügbar — die Ansicht funktioniert trotzdem.
+  }
+}
+
+function setView(view: string): void {
+  activeView = view;
+  const isRecipes = view === VIEW_RECIPES;
+  const shell = byId('app-shell');
+  const recipesView = byId('recipes-view');
+  const tabNews = byId('tab-news');
+  const tabRecipes = byId('tab-recipes');
+
+  if (shell) shell.classList.toggle('app-shell--recipes', isRecipes);
+  if (recipesView) recipesView.hidden = !isRecipes;
+  if (tabNews) tabNews.setAttribute('aria-selected', String(!isRecipes));
+  if (tabRecipes) tabRecipes.setAttribute('aria-selected', String(isRecipes));
+
+  if (isRecipes) {
+    ensureLoaded();
+  } else if (openRecipe) {
+    closeDetail();
+  }
+}
+
+/** Liest den URL-Hash und stellt die passende Ansicht her. */
+function applyHash(): void {
+  const raw = window.location.hash;
+  const hash = raw.charAt(0) === '#' ? raw.slice(1) : raw;
+
+  if (hash === HASH_RECIPES) {
+    setView(VIEW_RECIPES);
+    return;
+  }
+  if (hash.indexOf(HASH_RECIPE_PREFIX) === 0) {
+    setView(VIEW_RECIPES);
+    openRecipeFromHash(hash.slice(HASH_RECIPE_PREFIX.length));
+    return;
+  }
+  setView(VIEW_NEWS);
+}
+
+function openRecipeFromHash(id: string): void {
+  if (!loaded) return;
+  const recipe = recipes.find((r) => r.id === id);
+  if (!recipe) return;
+  if (openRecipe && openRecipe.id === recipe.id) return;
+  openDetail(recipe);
+}
+
+// ── Laden ────────────────────────────────────────────────────────────────────
+
+function ensureLoaded(): void {
+  if (loaded || loading) return;
+  loading = true;
+
+  const loadingBox = byId('recipes-loading');
+  const errorBox = byId('recipes-error');
+  const content = byId('recipes-content');
+  if (loadingBox) loadingBox.hidden = false;
+  if (errorBox) errorBox.hidden = true;
+  if (content) content.hidden = true;
+
+  loadRecipes()
+    .then((data) => {
+      recipes = data.recipes;
+      loaded = true;
+      loading = false;
+      if (loadingBox) loadingBox.hidden = true;
+      if (content) content.hidden = false;
+      renderDaily();
+      renderChips();
+      renderRegionOptions();
+      renderGrid();
+      const raw = window.location.hash;
+      const hash = raw.charAt(0) === '#' ? raw.slice(1) : raw;
+      if (hash.indexOf(HASH_RECIPE_PREFIX) === 0) {
+        openRecipeFromHash(hash.slice(HASH_RECIPE_PREFIX.length));
+      }
+    })
+    .catch((err) => {
+      loading = false;
+      if (loadingBox) loadingBox.hidden = true;
+      if (errorBox) errorBox.hidden = false;
+      console.error('Rezepte konnten nicht geladen werden:', err);
+    });
+}
+
+// ── Rezept des Tages ─────────────────────────────────────────────────────────
+
+function renderDaily(): void {
+  const box = byId('recipe-daily');
+  if (!box || recipes.length === 0) return;
+  const recipe = getDailyRecipe(recipes);
+  if (!recipe) return;
+  clear(box);
+
+  const media = el('span', 'recipe-daily__media');
+  const img = el('img', 'recipe-daily__img');
+  img.src = imageUrl(recipe);
+  img.alt = 'Foto zu ' + recipe.title;
+  img.decoding = 'async';
+  media.appendChild(img);
+
+  const body = el('div', 'recipe-daily__body');
+  body.appendChild(el('p', 'recipe-daily__label', 'Rezept des Tages'));
+
+  const heading = el('h2', 'recipe-daily__title', recipe.title);
+  heading.id = 'recipe-daily-heading';
+  body.appendChild(heading);
+
+  body.appendChild(el(
+    'p',
+    'recipe-daily__meta',
+    describeRecipe(recipe) + ' · ' + servingsLabel(recipe, recipe.servings),
+  ));
+
+  const actions = el('div', 'recipe-daily__actions');
+
+  const openBtn = el('button', 'btn btn--primary', 'Rezept öffnen');
+  openBtn.type = 'button';
+  openBtn.addEventListener('click', () => openDetail(recipe, openBtn));
+
+  const rerollBtn = el('button', 'btn btn--ghost', 'Neu würfeln');
+  rerollBtn.type = 'button';
+  rerollBtn.addEventListener('click', () => {
+    rerollDaily(recipes);
+    renderDaily();
+  });
+
+  actions.appendChild(openBtn);
+  actions.appendChild(rerollBtn);
+  body.appendChild(actions);
+
+  box.appendChild(media);
+  box.appendChild(body);
+}
+
+// ── Filterleiste ─────────────────────────────────────────────────────────────
+
+function renderChips(): void {
+  const box = byId('recipe-collection-chips');
+  if (!box) return;
+  clear(box);
+
+  const entries: Array<[string, string]> = [['all', 'Alle']];
+  for (const c of COLLECTION_ORDER) entries.push([c, COLLECTION_LABELS[c]]);
+
+  for (const [value, label] of entries) {
+    const chip = el('button', 'recipe-chip', label);
+    chip.type = 'button';
+    chip.dataset.collection = value;
+    chip.setAttribute('aria-pressed', String(filter.collection === value));
+    chip.addEventListener('click', () => {
+      filter.collection = value as RecipeCollection | 'all';
+      filter.region = 'all';
+      renderChips();
+      renderRegionOptions();
+      renderGrid();
+      persistFilter();
+    });
+    box.appendChild(chip);
+  }
+}
+
+function renderRegionOptions(): void {
+  const select = byId('recipe-region') as HTMLSelectElement | null;
+  if (!select) return;
+  const regions = regionsFor(recipes, filter.collection);
+  if (filter.region !== 'all' && regions.indexOf(filter.region) === -1) {
+    filter.region = 'all';
+  }
+  clear(select);
+
+  const all = el('option', '', 'Alle Regionen');
+  all.value = 'all';
+  select.appendChild(all);
+  for (const region of regions) {
+    const option = el('option', '', region);
+    option.value = region;
+    select.appendChild(option);
+  }
+  select.value = filter.region;
+}
+
+function persistFilter(): void {
+  try {
+    localStorage.setItem(CONFIG.STORAGE_KEYS.RECIPE_FILTER, JSON.stringify({
+      collection: filter.collection,
+      region: filter.region,
+      sort: filter.sort,
+    }));
+  } catch {
+    // Speicher nicht verfügbar — die Auswahl gilt dann nur für diese Sitzung.
+  }
+}
+
+function restoreFilter(): void {
+  try {
+    const raw = localStorage.getItem(CONFIG.STORAGE_KEYS.RECIPE_FILTER);
+    if (!raw) return;
+    const parsed = JSON.parse(raw);
+    if (!parsed) return;
+    if (parsed.collection === 'all' || COLLECTION_ORDER.indexOf(parsed.collection) !== -1) {
+      filter.collection = parsed.collection;
+    }
+    if (typeof parsed.region === 'string') filter.region = parsed.region;
+    if (parsed.sort === 'category' || parsed.sort === 'title') {
+      filter.sort = parsed.sort as RecipeSort;
+    }
+  } catch {
+    // Beschädigter Eintrag — Standardwerte bleiben aktiv.
+  }
+}
+
+// ── Rezeptliste ──────────────────────────────────────────────────────────────
+
+function updateCardProgress(recipe: Recipe, node: HTMLElement): void {
+  const progress = stepProgress(recipe, getCheckedSteps(recipe.id));
+  node.textContent = progress.done > 0
+    ? progress.done + '/' + progress.total + ' erledigt'
+    : '';
+}
+
+function buildCard(recipe: Recipe): HTMLButtonElement {
+  const card = el('button', 'recipe-card');
+  card.type = 'button';
+  card.dataset.recipeId = recipe.id;
+
+  const media = el('span', 'recipe-card__media');
+  const img = el('img', 'recipe-card__img');
+  img.src = imageUrl(recipe);
+  img.alt = '';
+  img.loading = 'lazy';
+  img.decoding = 'async';
+  media.appendChild(img);
+
+  const body = el('span', 'recipe-card__body');
+  body.appendChild(el('span', 'recipe-card__title', recipe.title));
+  body.appendChild(el('span', 'recipe-card__meta', describeRecipe(recipe)));
+
+  const footer = el('span', 'recipe-card__footer');
+  const servings = el('span', 'recipe-card__servings', servingsLabel(recipe, getServings(recipe)));
+  const progress = el('span', 'recipe-card__progress');
+  footer.appendChild(servings);
+  footer.appendChild(progress);
+  body.appendChild(footer);
+
+  card.appendChild(media);
+  card.appendChild(body);
+
+  updateCardProgress(recipe, progress);
+  card.addEventListener('click', () => openDetail(recipe, card));
+  return card;
+}
+
+function renderGrid(): void {
+  const grid = byId('recipe-grid');
+  const count = byId('recipe-count');
+  const empty = byId('recipe-empty');
+  if (!grid || !count || !empty) return;
+
+  const list = sortRecipes(filterRecipes(recipes, filter), filter.sort);
+  clear(grid);
+  const fragment = document.createDocumentFragment();
+  for (const recipe of list) fragment.appendChild(buildCard(recipe));
+  grid.appendChild(fragment);
+
+  grid.hidden = list.length === 0;
+  empty.hidden = list.length > 0;
+  count.textContent = list.length === recipes.length
+    ? recipes.length + ' Rezepte'
+    : list.length + ' von ' + recipes.length + ' Rezepten';
+}
+
+/** Aktualisiert Portionen- und Fortschrittsanzeige aller sichtbaren Karten. */
+function refreshCards(): void {
+  const cards = document.querySelectorAll<HTMLButtonElement>('.recipe-card');
+  cards.forEach((card) => {
+    const id = card.dataset.recipeId;
+    if (!id) return;
+    const recipe = recipes.find((r) => r.id === id);
+    if (!recipe) return;
+    const progress = card.querySelector<HTMLElement>('.recipe-card__progress');
+    const servings = card.querySelector<HTMLElement>('.recipe-card__servings');
+    if (progress) updateCardProgress(recipe, progress);
+    if (servings) servings.textContent = servingsLabel(recipe, getServings(recipe));
+  });
+}
+
+// ── Detailansicht ────────────────────────────────────────────────────────────
+
+function openDetail(recipe: Recipe, trigger?: HTMLElement): void {
+  openRecipe = recipe;
+  lastTrigger = trigger || (document.activeElement as HTMLElement | null);
+
+  const title = byId('recipe-detail-title');
+  if (title) title.textContent = recipe.title;
+
+  renderDetailBody();
+
+  const backdrop = byId('recipe-detail-backdrop');
+  if (backdrop) {
+    backdrop.classList.add('modal-backdrop--open');
+    backdrop.setAttribute('aria-hidden', 'false');
+  }
+  document.body.style.overflow = 'hidden';
+
+  const close = byId('btn-close-recipe');
+  if (close) close.focus();
+
+  setHash(HASH_RECIPE_PREFIX + recipe.id);
+}
+
+function closeDetail(): void {
+  const backdrop = byId('recipe-detail-backdrop');
+  if (backdrop) {
+    backdrop.classList.remove('modal-backdrop--open');
+    backdrop.setAttribute('aria-hidden', 'true');
+  }
+  document.body.style.overflow = '';
+
+  openRecipe = null;
+  servingsBox = null;
+  ingredientsBox = null;
+  stepsBox = null;
+  stepsActionsBox = null;
+
+  if (lastTrigger && typeof lastTrigger.focus === 'function') lastTrigger.focus();
+  lastTrigger = null;
+
+  if (activeView === VIEW_RECIPES) setHash(HASH_RECIPES);
+  refreshCards();
+}
+
+function renderDetailBody(): void {
+  const body = byId('recipe-detail-body');
+  const recipe = openRecipe;
+  if (!body || !recipe) return;
+  clear(body);
+
+  const media = el('span', 'recipe-detail__media');
+  const img = el('img', 'recipe-detail__img');
+  img.src = imageUrl(recipe);
+  img.alt = 'Foto zu ' + recipe.title;
+  img.decoding = 'async';
+  media.appendChild(img);
+  body.appendChild(media);
+
+  const chips = el('div', 'recipe-detail__chips');
+  // Die Sammlung nur zeigen, wenn sie nicht schon in der Region steht.
+  if (recipe.region !== COLLECTION_LABELS[recipe.collection]) {
+    chips.appendChild(el('span', 'recipe-badge', COLLECTION_LABELS[recipe.collection]));
+  }
+  chips.appendChild(el('span', 'recipe-badge', describeRecipe(recipe)));
+  if (recipe.imageSource === 'ai') {
+    chips.appendChild(el('span', 'recipe-badge recipe-badge--ai', 'KI-generiertes Foto'));
+  }
+  body.appendChild(chips);
+
+  if (recipe.description) {
+    body.appendChild(el('p', 'recipe-detail__desc', recipe.description));
+  }
+
+  if (recipe.details.length > 0) {
+    const list = el('dl', 'recipe-detail__details');
+    for (const detail of recipe.details) {
+      list.appendChild(el('dt', '', detail.label));
+      list.appendChild(el('dd', '', detail.value));
+    }
+    body.appendChild(list);
+  }
+
+  if (recipe.tip) body.appendChild(noteBox('Tipp', [recipe.tip]));
+
+  body.appendChild(el('h3', 'recipe-section-title', 'Portionen'));
+  servingsBox = el('div');
+  body.appendChild(servingsBox);
+  renderServingsBox();
+
+  body.appendChild(el('h3', 'recipe-section-title', 'Zutaten'));
+  ingredientsBox = el('div');
+  body.appendChild(ingredientsBox);
+  renderIngredientsBox();
+
+  body.appendChild(el('h3', 'recipe-section-title', 'Zubereitung'));
+  stepsBox = el('div');
+  body.appendChild(stepsBox);
+  renderStepsBox();
+
+  stepsActionsBox = el('div');
+  body.appendChild(stepsActionsBox);
+  renderStepsActionsBox();
+
+  if (recipe.dataNotes.length > 0) {
+    body.appendChild(noteBox('Hinweise zur Datenlage', recipe.dataNotes));
+  }
+
+  body.appendChild(el(
+    'p',
+    'recipe-source',
+    'Quelle: Meine Rezeptsammlung 2026, Seite ' + recipe.sourcePages.join(', '),
+  ));
+}
+
+function changeServings(recipe: Recipe, value: number): void {
+  setServings(recipe.id, value);
+  renderServingsBox();
+  renderIngredientsBox();
+  refreshCards();
+}
+
+function renderServingsBox(): void {
+  const recipe = openRecipe;
+  if (!recipe || !servingsBox) return;
+  clear(servingsBox);
+
+  const servings = getServings(recipe);
+  const row = el('div', 'recipe-servings');
+  const stepper = el('div', 'recipe-servings__stepper');
+
+  const minus = el('button', 'recipe-servings__btn', '−');
+  minus.type = 'button';
+  minus.setAttribute('aria-label', 'Eine Portion weniger');
+  minus.disabled = servings <= 1;
+  minus.addEventListener('click', () => changeServings(recipe, servings - 1));
+
+  const value = el('span', 'recipe-servings__value', servings + (servings === 1 ? ' Portion' : ' Portionen'));
+
+  const plus = el('button', 'recipe-servings__btn', '+');
+  plus.type = 'button';
+  plus.setAttribute('aria-label', 'Eine Portion mehr');
+  plus.disabled = servings >= MAX_SERVINGS;
+  plus.addEventListener('click', () => changeServings(recipe, servings + 1));
+
+  stepper.appendChild(minus);
+  stepper.appendChild(value);
+  stepper.appendChild(plus);
+  row.appendChild(stepper);
+
+  if (servings !== recipe.servings) {
+    const reset = el('button', 'recipe-link-button', 'Standard: ' + recipe.servings + ' Portionen');
+    reset.type = 'button';
+    reset.addEventListener('click', () => changeServings(recipe, 0));
+    row.appendChild(reset);
+  }
+  servingsBox.appendChild(row);
+
+  const notes: string[] = [];
+  if (recipe.servingsEstimated) {
+    notes.push('Portionenzahl geschätzt.' + (recipe.servingsNote ? ' ' + recipe.servingsNote : ''));
+  } else if (recipe.servingsNote) {
+    notes.push(recipe.servingsNote);
+  }
+  if (notes.length > 0) {
+    servingsBox.appendChild(el('p', 'recipe-servings__note', notes.join(' ')));
+  }
+}
+
+function renderIngredientsBox(): void {
+  const recipe = openRecipe;
+  if (!recipe || !ingredientsBox) return;
+  clear(ingredientsBox);
+
+  const factor = servingsFactor(recipe, getServings(recipe));
+  const container = el('div', 'recipe-ingredients');
+  // undefined als Startwert: so legt schon die erste Zutat eine Liste an.
+  let currentGroup: string | null | undefined = undefined;
+  let list: HTMLUListElement | null = null;
+
+  for (const ing of recipe.ingredients) {
+    if (ing.group !== currentGroup) {
+      currentGroup = ing.group;
+      if (currentGroup) container.appendChild(el('h4', 'recipe-ingredients__group', currentGroup));
+      list = el('ul', 'recipe-ingredients__list');
+      container.appendChild(list);
+    }
+
+    const item = el('li', 'recipe-ingredient' + (ing.estimated ? ' recipe-ingredient--estimated' : ''));
+
+    const amount = el('span', 'recipe-ingredient__amount');
+    const scaled = scaleAmount(ing.amount, factor);
+    if (scaled !== null) {
+      const text = (formatAmount(scaled, ing.unit) + (ing.unit ? ' ' + ing.unit : '')).trim();
+      amount.textContent = text;
+    }
+
+    const name = el('span', 'recipe-ingredient__item', ing.item);
+    if (ing.note) name.appendChild(el('span', 'recipe-ingredient__note', ing.note));
+
+    item.appendChild(amount);
+    item.appendChild(name);
+    if (list) list.appendChild(item);
+  }
+
+  ingredientsBox.appendChild(container);
+}
+
+function renderStepsBox(): void {
+  const recipe = openRecipe;
+  if (!recipe || !stepsBox) return;
+  clear(stepsBox);
+
+  const checked = getCheckedSteps(recipe.id);
+  const container = el('div', 'recipe-steps');
+  let currentGroup: string | null | undefined = undefined;
+  let list: HTMLOListElement | null = null;
+
+  recipe.steps.forEach((step, index) => {
+    if (step.group !== currentGroup) {
+      currentGroup = step.group;
+      if (currentGroup) container.appendChild(el('h4', 'recipe-steps__group', currentGroup));
+      list = el('ol', 'recipe-steps__list');
+      container.appendChild(list);
+    }
+
+    const isDone = checked.indexOf(index) !== -1;
+    const item = el('li', 'recipe-step' + (isDone ? ' recipe-step--done' : ''));
+
+    const box = el('input', 'recipe-step__checkbox');
+    box.type = 'checkbox';
+    box.id = 'recipe-step-' + recipe.id + '-' + index;
+    box.checked = isDone;
+    box.addEventListener('change', () => {
+      toggleStep(recipe.id, index);
+      item.classList.toggle('recipe-step--done', box.checked);
+      renderStepsActionsBox();
+      refreshCards();
+    });
+
+    const label = el('label', 'recipe-step__label');
+    label.htmlFor = box.id;
+    label.appendChild(el('span', 'recipe-step__index', String(index + 1)));
+    label.appendChild(el('span', 'recipe-step__text', step.text));
+
+    item.appendChild(box);
+    item.appendChild(label);
+    if (list) list.appendChild(item);
+  });
+
+  stepsBox.appendChild(container);
+}
+
+function renderStepsActionsBox(): void {
+  const recipe = openRecipe;
+  if (!recipe || !stepsActionsBox) return;
+  clear(stepsActionsBox);
+
+  const progress = stepProgress(recipe, getCheckedSteps(recipe.id));
+  const row = el('div', 'recipe-steps__actions');
+  row.appendChild(el(
+    'span',
+    'recipe-steps__progress',
+    progress.done + ' von ' + progress.total + ' Schritten erledigt',
+  ));
+
+  if (progress.done < progress.total) {
+    const all = el('button', 'btn btn--ghost', 'Alle abhaken');
+    all.type = 'button';
+    all.addEventListener('click', () => {
+      setCheckedSteps(recipe.id, recipe.steps.map((_, i) => i));
+      renderStepsBox();
+      renderStepsActionsBox();
+      refreshCards();
+    });
+    row.appendChild(all);
+  }
+
+  if (progress.done > 0) {
+    const reset = el('button', 'btn btn--ghost', 'Zurücksetzen');
+    reset.type = 'button';
+    reset.addEventListener('click', () => {
+      setCheckedSteps(recipe.id, []);
+      renderStepsBox();
+      renderStepsActionsBox();
+      refreshCards();
+    });
+    row.appendChild(reset);
+  }
+
+  stepsActionsBox.appendChild(row);
+}
+
+// ── Verdrahtung ──────────────────────────────────────────────────────────────
+
+/**
+ * Verdrahtet alle Bedienelemente des Rezepte-Bereichs.
+ * Wird einmalig aus main.ts aufgerufen.
+ */
+export function initRecipes(): void {
+  restoreFilter();
+
+  const sortSelect = byId('recipe-sort') as HTMLSelectElement | null;
+  if (sortSelect) sortSelect.value = filter.sort;
+
+  byId('tab-news')?.addEventListener('click', () => {
+    setView(VIEW_NEWS);
+    setHash('');
+  });
+
+  byId('tab-recipes')?.addEventListener('click', () => {
+    setView(VIEW_RECIPES);
+    setHash(HASH_RECIPES);
+  });
+
+  byId('btn-close-recipe')?.addEventListener('click', closeDetail);
+
+  byId('recipe-detail-backdrop')?.addEventListener('click', (e) => {
+    if (e.target === e.currentTarget) closeDetail();
+  });
+
+  const search = byId('recipe-search') as HTMLInputElement | null;
+  search?.addEventListener('input', () => {
+    filter.query = search.value;
+    renderGrid();
+  });
+
+  const regionSelect = byId('recipe-region') as HTMLSelectElement | null;
+  regionSelect?.addEventListener('change', () => {
+    filter.region = regionSelect.value;
+    renderGrid();
+    persistFilter();
+  });
+
+  sortSelect?.addEventListener('change', () => {
+    filter.sort = sortSelect.value === 'title' ? 'title' : 'category';
+    renderGrid();
+    persistFilter();
+  });
+
+  byId('btn-recipe-reset')?.addEventListener('click', () => {
+    filter = { query: '', collection: 'all', region: 'all', sort: filter.sort };
+    if (search) search.value = '';
+    renderChips();
+    renderRegionOptions();
+    renderGrid();
+    persistFilter();
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (!openRecipe) return;
+    if (e.key === 'Escape') {
+      e.preventDefault();
+      closeDetail();
+      return;
+    }
+    if (e.key !== 'Tab') return;
+    const dialog = byId('recipe-detail');
+    if (!dialog) return;
+    const focusable = dialog.querySelectorAll<HTMLElement>(
+      'button, input, select, a[href], [tabindex]:not([tabindex="-1"])',
+    );
+    if (focusable.length === 0) return;
+    const first = focusable[0];
+    const last = focusable[focusable.length - 1];
+    if (e.shiftKey && document.activeElement === first) {
+      e.preventDefault();
+      last.focus();
+    } else if (!e.shiftKey && document.activeElement === last) {
+      e.preventDefault();
+      first.focus();
+    }
+  });
+
+  window.addEventListener('hashchange', applyHash);
+  applyHash();
+}

@@ -25,6 +25,16 @@ Diese Liste definiert den aktuellen Funktionsumfang und die technischen Vorgaben
 - Paywall-Artikel müssen visuell markiert werden.
 - Nutzer können entscheiden, Paywall-Artikel komplett auszublenden.
 
+### 1.5 Rezepte
+- Die App muss einen zweiten Bereich für Rezepte anbieten, der vom News-Feed getrennt ist.
+- Es muss jeden Tag ein Tagesrezept vorgeschlagen werden; ein „Neu würfeln"-Button muss für denselben Tag ein anderes Rezept wählen können.
+- Die Personenzahl muss pro Rezept einstellbar sein; alle Zutatenmengen müssen entsprechend skalieren.
+- Jedes Rezept muss ein Foto haben.
+- Zubereitungsschritte müssen abhakbar sein; der Stand muss einen Neuladen der Seite überstehen.
+- Alle Rezepte müssen durchsuchbar und sortierbar sein; die Zugehörigkeit zu einer Sammlung muss filterbar sein.
+- Schätzwerte (Portionen und Mengen) müssen als solche gekennzeichnet werden.
+- Rekonstruierte Angaben aus der Quell-PDF müssen im Rezept als Hinweis erscheinen.
+
 ---
 
 ## 2. Benutzererfahrung (UX)
@@ -61,6 +71,12 @@ Diese Liste definiert den aktuellen Funktionsumfang und die technischen Vorgaben
 - Schutz vor XSS durch strikte Vermeidung von `innerHTML`.
 - Sicheres Handling von Google OAuth Tokens.
 - Verwendung von `DOMParser` für isoliertes XML-Parsing.
+
+### 3.4 Rezeptdaten und Fotos
+- Die Rezeptdaten müssen als statische Datei vorliegen und zur Laufzeit geladen werden.
+- Alle Rezeptfotos müssen KI-generiert sein; Fotos aus der Quell-PDF dürfen nicht veröffentlicht werden.
+- Ein automatisiertes Gate muss Rezeptdaten und Fotos prüfen (Pflichtfelder, eindeutige IDs, vorhandene und benutzte Bilddateien, gültige WebP-Dateien).
+- Das Gate muss in der lokalen CI und im Deploy-Workflow laufen.
 
 ---
 

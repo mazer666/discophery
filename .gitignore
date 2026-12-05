@@ -28,3 +28,7 @@ dist-ssr
 # TypeScript
 *.tsbuildinfo
 scripts/__pycache__/
+
+# Rezepte-Pipeline (Zwischendateien und Originalfotos)
+scripts/recipes/.work/
+scripts/recipes/gen/

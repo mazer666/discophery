@@ -41,6 +41,9 @@ jobs:
       - name: Install dependencies
         run: npm install
 
+      - name: Rezeptdaten und Fotos prüfen
+        run: python3 scripts/validate-recipes.py
+
       - name: Build
         run: npm run build
 
