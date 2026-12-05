@@ -20,8 +20,16 @@ function serviceWorkerAssetList(): Plugin {
       const swPath = resolve(ROOT, 'dist', 'sw.js');
       if (!existsSync(assetsDir) || !existsSync(swPath)) return;
 
+      // JS, CSS und Schriften: Die PDF-Erzeugung lädt die Noto-Sans-Dateien
+      // nach – offline fehlen sie sonst beim Erzeugen eines PDFs.
       const files = readdirSync(assetsDir)
-        .filter((name) => name.endsWith('.js') || name.endsWith('.css'))
+        .filter(
+          (name) =>
+            name.endsWith('.js') ||
+            name.endsWith('.css') ||
+            name.endsWith('.ttf') ||
+            name.endsWith('.woff2'),
+        )
         .map((name) => `./assets/${name}`);
 
       const sw = readFileSync(swPath, 'utf-8');

@@ -14,6 +14,13 @@ Alle nennenswerten Änderungen an diesem Projekt werden in dieser Datei dokument
 - **Qualität:** `scripts/validate-recipes.py` prüft Rezeptdaten und Fotos; das Gate läuft in `scripts/local-ci.sh` und im Deploy-Workflow.
 - **Pipeline:** `scripts/recipes/` enthält die Werkzeuge zur Erzeugung von Datensatz und Fotos, inklusive aller Bild-Prompts in `prompts.json`.
 
+### Rezept als PDF und Teilen
+- **„Als PDF speichern":** Jedes Rezept lässt sich als gestaltetes A4-PDF herunterladen – Titelblock mit Foto, Beschreibung, Tipp, Zutaten in zwei ausgewogenen Spalten und nummerierte Zubereitungsschritte. Der Text bleibt Vektor (scharf und auswählbar), der Link zur App ist in der Fußzeile klickbar, die Herkunft steht als Zeile im Dokument.
+- **Schriften:** Eingebettete Noto Sans (SIL OFL, alsSubset ~100 KB je Schnitt), damit Umlaute und Sonderzeichen wie ł, ą, ő oder ż korrekt erscheinen. Die Schriftobjekte gehören immer zu genau einem PDF, deshalb werden nur die Schriftbytes zwischengespeichert.
+- **Teilen:** Menü mit System-Freigabe (Web Share API), WhatsApp, E-Mail, Zwischenablage sowie „Foto teilen" und „PDF teilen". Der geteilte Text enthält Titel, Zutaten, Schritte, Tipp, den Link zum Rezept und den Hinweis, dass das Foto KI-generiert ist.
+- **Technik:** pdf-lib und @pdf-lib/fontkit werden erst beim Klick auf „Als PDF speichern" geladen (dynamischer Import), das Haupt-Bundle bleibt klein. Das Service-Worker-Plugin nimmt die Schrifdateien jetzt in die Pre-Cache-Liste auf, damit die PDF-Funktion auch offline funktioniert.
+- **Tests:** Der Browser-Smoke-Test prüft Aktionsleiste, Teilen-Menü und erzeugt ein PDF (Signatur und Dateigröße).
+
 ### Rezeptbestand erweitert
 - **105 neue Rezepte**, Schwerpunkt Europa und Asien: Benelux, Griechenland, Spanien, Großbritannien & Irland, Polen & Osteuropa, Türkei & östliches Mittelmeer, Ungarn, Österreich & Deutschland, Skandinavien sowie China & Hongkong, Indien & Südasien, Korea, Philippinen und Südostasien.
 - **Ziel erreicht:** jede dieser Unterregionen enthält jetzt mindestens zehn Rezepte (Griechenland elf).

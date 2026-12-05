@@ -61,7 +61,7 @@ def shot(page, name):
 
 with sync_playwright() as p:
     browser = p.chromium.launch()
-    page = browser.new_page(viewport={'width': 1280, 'height': 900})
+    page = browser.new_page(viewport={'width': 1280, 'height': 900}, accept_downloads=True)
     page.on('console', lambda m: console_errors.append(m.text) if m.type == 'error' else None)
     page.on('pageerror', lambda e: page_errors.append(str(e)))
 
@@ -190,9 +190,39 @@ with sync_playwright() as p:
               'eigene Rezeptsammlung' in source_text, source_text)
         page.keyboard.press('Escape')
 
+    # 13) PDF und Teilen
+    page.goto(BASE + '#rezept/peking-ente')
+    page.wait_for_selector('#recipe-detail-backdrop.modal-backdrop--open')
+    page.wait_for_timeout(300)
+    pdf_button = page.locator('.recipe-actions button:has-text("Als PDF speichern")')
+    share_button = page.locator('.recipe-actions button:has-text("Teilen")')
+    check('Aktionen fuer PDF und Teilen vorhanden',
+          pdf_button.count() == 1 and share_button.count() == 1)
+
+    share_button.click()
+    page.wait_for_timeout(200)
+    menu_items = page.locator('.recipe-share__item').all_inner_texts()
+    check('Teilen-Menue zeigt Wege',
+          'WhatsApp' in menu_items and 'E-Mail' in menu_items
+          and 'Text kopieren' in menu_items and 'PDF teilen' in menu_items,
+          menu_items)
+    page.keyboard.press('Escape')
+    page.wait_for_timeout(200)
+
+    with page.expect_download(timeout=120000) as download_info:
+        page.locator('.recipe-actions button:has-text("Als PDF speichern")').click()
+    download = download_info.value
+    pdf_path = os.path.join(SHOTS or '/tmp', 'smoke-rezept.pdf')
+    download.save_as(pdf_path)
+    with open(pdf_path, 'rb') as fh:
+        head = fh.read(5)
+    size = os.path.getsize(pdf_path)
+    check('PDF wird erzeugt', head == b'%PDF-' and size > 20000,
+          '%s, %d Bytes' % (head.decode('latin-1'), size))
+
     browser.close()
 
-# 13) Datenebene: Ziel zehn Rezepte je Unterregion
+# 14) Datenebene: Ziel zehn Rezepte je Unterregion
 for name in TARGET_CATEGORIES:
     count = CATEGORY_COUNTS.get(name, 0)
     check('Unterregion %s hat mindestens 10 Rezepte' % name, count >= 10, count)

@@ -718,3 +718,106 @@
   background: var(--color-surface);
   border-bottom: 1px solid var(--color-border);
 }
+
+/* ═══════════════════════════════════════════════════════════════════════════
+   TEILEN UND PDF
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+.recipe-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin: var(--space-4) 0 var(--space-2);
+}
+
+.recipe-action {
+  min-height: 38px;
+  padding: var(--space-2) var(--space-4);
+  border-radius: 999px;
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  color: var(--color-text-primary);
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  cursor: pointer;
+  transition: background var(--transition-fast), border-color var(--transition-fast);
+}
+
+.recipe-action:hover {
+  background: var(--color-surface-2);
+}
+
+.recipe-action--primary {
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+  color: var(--color-on-accent);
+}
+
+.recipe-action--primary:hover {
+  background: var(--color-accent);
+  filter: brightness(1.06);
+}
+
+.recipe-action:focus-visible,
+.recipe-share__item:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+.recipe-share {
+  position: relative;
+}
+
+.recipe-share__menu {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  z-index: 30;
+  min-width: 210px;
+  padding: var(--space-1);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  box-shadow: 0 12px 32px var(--color-shadow-md);
+}
+
+.recipe-share__item {
+  display: block;
+  width: 100%;
+  padding: var(--space-2) var(--space-3);
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--color-text-primary);
+  font-size: var(--font-size-sm);
+  text-align: left;
+  cursor: pointer;
+}
+
+.recipe-share__item:hover {
+  background: var(--color-surface-2);
+}
+
+.recipe-toast {
+  position: fixed;
+  left: 50%;
+  bottom: calc(var(--space-8) + env(safe-area-inset-bottom, 0px));
+  z-index: 200;
+  max-width: min(90vw, 420px);
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-md);
+  background: var(--color-text-primary);
+  color: var(--color-bg);
+  font-size: var(--font-size-sm);
+  box-shadow: 0 12px 32px var(--color-shadow-md);
+  opacity: 0;
+  transform: translate(-50%, 12px);
+  transition: opacity var(--transition-fast), transform var(--transition-fast);
+  pointer-events: none;
+}
+
+.recipe-toast--visible {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+

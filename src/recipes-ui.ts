@@ -38,6 +38,16 @@ import {
   toggleIngredient,
   toggleStep,
 } from './recipes';
+import {
+  buildShareText,
+  copyToClipboard,
+  downloadBytes,
+  recipeUrl,
+  shareFile,
+  shareViaMail,
+  shareViaSystem,
+  shareViaWhatsApp,
+} from './recipe-share';
 import type { Recipe, RecipeCollection, RecipeFilter, RecipeSort } from './types';
 
 const VIEW_NEWS = 'news';
@@ -56,6 +66,8 @@ let servingsBox: HTMLElement | null = null;
 let ingredientsBox: HTMLElement | null = null;
 let stepsBox: HTMLElement | null = null;
 let stepsActionsBox: HTMLElement | null = null;
+let shareMenu: HTMLElement | null = null;
+let shareMenuButton: HTMLElement | null = null;
 
 // ── DOM-Helfer ───────────────────────────────────────────────────────────────
 
@@ -395,6 +407,166 @@ function refreshCards(): void {
   });
 }
 
+
+// ── Teilen und PDF ───────────────────────────────────────────────────────────
+
+/** Kurzer Hinweis unten auf dem Bildschirm. */
+function showRecipeToast(message: string): void {
+  const toast = el('div', 'recipe-toast', message);
+  toast.setAttribute('role', 'status');
+  document.body.appendChild(toast);
+  requestAnimationFrame(() => requestAnimationFrame(() => toast.classList.add('recipe-toast--visible')));
+  setTimeout(() => {
+    toast.classList.remove('recipe-toast--visible');
+    setTimeout(() => toast.remove(), 300);
+  }, 3200);
+}
+
+/** Baut die PDF-Bytes für ein Rezept (lädt pdf-lib erst bei Bedarf). */
+async function buildPdfBytes(recipe: Recipe): Promise<Uint8Array | null> {
+  try {
+    const { buildRecipePdf, loadRecipePhoto } = await import('./recipe-pdf');
+    const photo = await loadRecipePhoto(imageUrl(recipe));
+    return await buildRecipePdf({
+      recipe,
+      servings: getServings(recipe),
+      url: recipeUrl(recipe),
+      photo,
+    });
+  } catch (error) {
+    console.warn('PDF konnte nicht erstellt werden', error);
+    return null;
+  }
+}
+
+/** Lädt das Rezept als PDF-Datei herunter. */
+async function downloadRecipePdf(recipe: Recipe): Promise<void> {
+  showRecipeToast('PDF wird erstellt …');
+  const bytes = await buildPdfBytes(recipe);
+  if (!bytes) {
+    showRecipeToast('PDF konnte nicht erstellt werden.');
+    return;
+  }
+  downloadBytes(bytes, recipe.id + '.pdf', 'application/pdf');
+  showRecipeToast('PDF gespeichert: ' + recipe.title + '.pdf');
+}
+
+/** Lädt das Rezeptfoto als JPEG herunter (für Teilen ohne PDF). */
+async function buildPhotoFile(recipe: Recipe): Promise<File | null> {
+  try {
+    const { loadRecipePhoto } = await import('./recipe-pdf');
+    const bytes = await loadRecipePhoto(imageUrl(recipe));
+    if (!bytes) return null;
+    return new File([bytes as BlobPart], recipe.id + '.jpg', { type: 'image/jpeg' });
+  } catch {
+    return null;
+  }
+}
+
+/** Schließt das Teilen-Menü. */
+function closeShareMenu(): void {
+  if (!shareMenu) return;
+  shareMenu.hidden = true;
+  shareMenu.remove();
+  shareMenu = null;
+  if (shareMenuButton) {
+    shareMenuButton.setAttribute('aria-expanded', 'false');
+    shareMenuButton = null;
+  }
+}
+
+/** Öffnet das Teilen-Menü mit den verfügbaren Wegen. */
+function openShareMenu(recipe: Recipe, anchor: HTMLElement): void {
+  closeShareMenu();
+  const menu = el('div', 'recipe-share__menu');
+  menu.setAttribute('role', 'menu');
+
+  const addItem = (label: string, handler: () => void, hint?: string): void => {
+    const item = el('button', 'recipe-share__item', label);
+    item.type = 'button';
+    item.setAttribute('role', 'menuitem');
+    if (hint) item.title = hint;
+    item.addEventListener('click', () => {
+      closeShareMenu();
+      handler();
+    });
+    menu.appendChild(item);
+  };
+
+  const text = buildShareText(recipe, getServings(recipe), recipeUrl(recipe));
+
+  if (navigator.share) {
+    addItem('Über System teilen', () => {
+      void shareViaSystem(recipe.title, text, recipeUrl(recipe));
+    }, 'Text und Link über die Freigabe des Geräts');
+  }
+  addItem('WhatsApp', () => shareViaWhatsApp(text), 'Text und Link an WhatsApp senden');
+  addItem('E-Mail', () => shareViaMail(recipe, text), 'Text und Link per Mail senden');
+  addItem('Text kopieren', () => {
+    void copyToClipboard(text).then((ok) => {
+      showRecipeToast(ok ? 'Rezepttext kopiert.' : 'Kopieren hat nicht geklappt.');
+    });
+  }, 'Rezepttext mit Zutaten und Schritten');
+  addItem('Foto teilen', () => {
+    void buildPhotoFile(recipe).then(async (file) => {
+      if (!file) {
+        showRecipeToast('Foto konnte nicht geladen werden.');
+        return;
+      }
+      const result = await shareFile(recipe.title, text, file);
+      if (result === 'shared') showRecipeToast('Foto geteilt.');
+      else if (result === 'unsupported') showRecipeToast('Teilen wird hier nicht unterstützt.');
+    });
+  }, 'KI-Foto mit Text und Link teilen');
+  addItem('PDF teilen', () => {
+    void buildPdfBytes(recipe).then(async (bytes) => {
+      if (!bytes) {
+        showRecipeToast('PDF konnte nicht erstellt werden.');
+        return;
+      }
+      const file = new File([bytes as BlobPart], recipe.id + '.pdf', { type: 'application/pdf' });
+      const result = await shareFile(recipe.title, text, file);
+      if (result === 'shared') showRecipeToast('PDF geteilt.');
+      else if (result === 'unsupported') showRecipeToast('Teilen wird hier nicht unterstützt.');
+    });
+  }, 'PDF-Datei mit Text teilen');
+
+  anchor.parentElement?.appendChild(menu);
+  shareMenu = menu;
+  shareMenuButton = anchor;
+  anchor.setAttribute('aria-expanded', 'true');
+}
+
+/** Aktionsleiste im Detail: PDF speichern und teilen. */
+function renderRecipeActions(recipe: Recipe): HTMLElement {
+  const wrap = el('div', 'recipe-actions');
+
+  const pdfButton = el('button', 'recipe-action recipe-action--primary', 'Als PDF speichern');
+  pdfButton.type = 'button';
+  pdfButton.addEventListener('click', () => {
+    void downloadRecipePdf(recipe);
+  });
+  wrap.appendChild(pdfButton);
+
+  const shareWrap = el('div', 'recipe-share');
+  const shareButton = el('button', 'recipe-action', 'Teilen');
+  shareButton.type = 'button';
+  shareButton.setAttribute('aria-haspopup', 'menu');
+  shareButton.setAttribute('aria-expanded', 'false');
+  shareButton.addEventListener('click', (event) => {
+    event.stopPropagation();
+    if (shareMenu) {
+      closeShareMenu();
+      return;
+    }
+    openShareMenu(recipe, shareButton);
+  });
+  shareWrap.appendChild(shareButton);
+  wrap.appendChild(shareWrap);
+
+  return wrap;
+}
+
 // ── Detailansicht ────────────────────────────────────────────────────────────
 
 function openDetail(recipe: Recipe, trigger?: HTMLElement): void {
@@ -420,6 +592,7 @@ function openDetail(recipe: Recipe, trigger?: HTMLElement): void {
 }
 
 function closeDetail(): void {
+  closeShareMenu();
   const backdrop = byId('recipe-detail-backdrop');
   if (backdrop) {
     backdrop.classList.remove('modal-backdrop--open');
@@ -468,6 +641,8 @@ function renderDetailBody(): void {
   if (recipe.description) {
     body.appendChild(el('p', 'recipe-detail__desc', recipe.description));
   }
+
+  body.appendChild(renderRecipeActions(recipe));
 
   if (recipe.details.length > 0) {
     const list = el('dl', 'recipe-detail__details');
@@ -803,10 +978,21 @@ export function initRecipes(): void {
     persistFilter();
   });
 
+  document.addEventListener('click', (e) => {
+    // Klick außerhalb schließt das Teilen-Menü.
+    if (shareMenu && e.target instanceof Node && !shareMenu.contains(e.target)) {
+      closeShareMenu();
+    }
+  });
+
   document.addEventListener('keydown', (e) => {
     if (!openRecipe) return;
     if (e.key === 'Escape') {
       e.preventDefault();
+      if (shareMenu) {
+        closeShareMenu();
+        return;
+      }
       closeDetail();
       return;
     }

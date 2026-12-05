@@ -28,6 +28,8 @@ Neben dem News-Feed gibt es einen zweiten Bereich mit einer privaten Rezeptsamml
 - **Portionen** — Die Personenzahl ist pro Rezept einstellbar; alle Mengen skalieren mit.
 - **Kochmodus** — Zubereitungsschritte lassen sich abhaken; der Stand bleibt im Browser gespeichert.
 - **Fotos** — Jedes Rezept hat ein Foto. Alle Fotos sind KI-generiert; die App kennzeichnet das im Detail.
+- **Als PDF speichern** — Jedes Rezept lässt sich als sauber gesetztes PDF (A4) herunterladen: Titel, Foto, Zutaten in zwei Spalten, nummerierte Schritte. Text bleibt Vektor, Umlaute und Sonderzeichen stimmen.
+- **Teilen** — Rezepttext, Link und Foto per WhatsApp, E-Mail, Zwischenablage, System-Freigabe oder als PDF-Datei teilen. Alles läuft im Browser, es wird nichts hochgeladen.
 - **Datenschutz** — Wie beim Feed bleibt alles lokal: abgehakte Schritte, Portionen und Filter liegen im `localStorage`.
 
 Die Rezeptdaten liegen in `public/data/recipes.json`, die Fotos in `public/recipes/`.
@@ -48,6 +50,7 @@ python3 scripts/smoke-recipes.py
 - **Sprache**: [TypeScript](https://www.typescriptlang.org/) für Typsicherheit und Wartbarkeit.
 - **Styling**: CSS Custom Properties (Variables) mit Support für Dark/Light Mode.
 - **Datenquelle**: Rein clientseitig. Alle Feeds (RSS/Atom-Feeds sowie Streaming-Inhalte) werden direkt und parallel über einen CORS-Proxy (`allorigins.win` oder Fallback) geladen und im Browser geparst. Keine serverseitigen Updates erforderlich.
+- **PDF-Erzeugung**: [pdf-lib](https://pdf-lib.js.org/) mit eingebetteter Noto-Sans-Schrift (SIL OFL). Wird erst beim Klick auf „Als PDF speichern" geladen (dynamischer Import), bleibt das Haupt-Bundle der App klein.
 
 ---
 
@@ -84,7 +87,10 @@ discophery/
 │   ├── feed.ts         ← Feed-Loader & Parser
 │   ├── ui.ts           ← UI-Logik & Event-Handling
 │   ├── recipes.ts      ← Rezeptdaten, Filter, Sortierung, Mengen, Zustand
-│   ├── recipes-ui.ts   ← Rezept-Bereich (Tagesrezept, Liste, Detail)
+│   ├── recipes-ui.ts   ← Rezept-Bereich (Tagesrezept, Liste, Detail, Teilen-Menue)
+│   ├── recipe-pdf.ts   ← PDF-Erzeugung (pdf-lib, dynamisch geladen)
+│   ├── recipe-share.ts ← Teilen: Text, WhatsApp, E-Mail, Kopieren, System-Freigabe
+│   ├── assets/fonts/   ← Noto Sans (SIL OFL) für das PDF
 │   └── ...
 ├── public/             ← Statische Assets (Icons, Manifest, leere feeds.json)
 │   ├── data/           ← recipes.json (Rezeptdatensatz)
