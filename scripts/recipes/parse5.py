@@ -151,6 +151,9 @@ def parse_zone_b():
                 continue
             if state == 'meta':
                 state = 'ingredients'
+            if P.CHAPTER_LINE_RE.match(t) or P.SOURCE_LINE_RE.match(t):
+                # Kapitelueberschrift oder Quellenangabe — gehoert nicht zum Rezept.
+                continue
             if state == 'ingredients':
                 ingredients.append(t)
             elif state == 'steps':

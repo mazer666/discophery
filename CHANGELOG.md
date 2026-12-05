@@ -15,6 +15,9 @@ Alle nennenswerten Änderungen an diesem Projekt werden in dieser Datei dokument
 - **Pipeline:** `scripts/recipes/` enthält die Werkzeuge zur Erzeugung von Datensatz und Fotos, inklusive aller Bild-Prompts in `prompts.json`.
 
 ### Behoben
+- **Zubereitungsschritte:** Die PDF schreibt die Zubereitung als Fließtext. Bisher wurde jeder Absatz als **ein** Schritt übernommen — 29 Rezepte hatten dadurch nur einen Schritt. Der Parser teilt die Absätze jetzt an den Satzgrenzen (610 → 707 Schritte).
+- **Kapitel- und Quellenzeilen:** Überschriften wie „1.8 Balkan" und die Quellenlinks am Rezeptende wurden als Schritte missverstanden; dadurch fehlte beim Ungarischen Gulasch die gesamte Zubereitung. Beides wird jetzt beim Einsammeln der Zeilen gefiltert.
+- **Verdeckter Text:** Bei sechs Rezepten fehlt im PDF ein Textstück, weil es hinter einem Bild liegt. Diese Schritte wurden aus den Fragmenten rekonstruiert und als Datenhinweis gekennzeichnet.
 - **Service Worker:** Die Pre-Cache-Liste nannte Build-Dateien ohne Hash, die es nicht gibt — das Install schlug still fehl, die App war nie offlinefähig. Die gehashten Assets werden jetzt beim Build in den Worker eingesetzt, HTML und Rezeptdaten werden netz-vor-cache geladen, damit keine alten Rezepte hängen bleiben.
 - **Pages-Deploy:** `actions/deploy-pages` von v4 auf v5 gehoben — v4 fand das hochgeladene Artifact nicht mehr und ließ jedes Deployment scheitern.
 

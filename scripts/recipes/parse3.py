@@ -23,6 +23,10 @@ CHAPTER_RE = re.compile(r'^(?:(\d+(?:\.\d+)+)\s+|(\d+)\.\s+)([A-ZÄÖÜ][^\d]{2,
 IMG_PLACEHOLDER_RE = re.compile(r'^\[\[IMG_\d+\]\]$')
 PERSONS_RE = re.compile(r'^Für (?:ca\. )?(\d+)(?:[–-](\d+))? (?:Personen|Portionen)$', re.I)
 ZUTATEN_RE = re.compile(r'^Zutaten:?$', re.I)
+# Kapitelzeilen der PDF (z. B. "1.8 Balkan") sehen wie nummerierte Schritte aus.
+CHAPTER_LINE_RE = re.compile(r'^\d+\.\d+\s+[A-ZÄÖÜ]')
+# Quellenangaben der PDF (Link am Ende eines Rezepts).
+SOURCE_LINE_RE = re.compile(r'^(https?://|www\.|Quelle)')
 ZUBEREITUNG_RE = re.compile(r'^Zubereitung:?$', re.I)
 
 TITLE_OVERRIDES = {
@@ -277,6 +281,9 @@ def parse_zone_b():
                 continue
             if ZUBEREITUNG_RE.match(t):
                 state = 'steps'
+                continue
+            if CHAPTER_LINE_RE.match(t) or SOURCE_LINE_RE.match(t):
+                # Kapitelueberschrift oder Quellenangabe — gehoert nicht zum Rezept.
                 continue
             if state == 'ingredients':
                 ingredients.append(t)

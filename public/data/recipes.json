@@ -190,11 +190,15 @@
    ],
    "steps": [
     {
-     "text": "Kalbfleisch sehr dünn klopfen und salzen. In Mehl, Ei und Bröseln locker panieren und in reichlich heißem Fett schwimmend goldbraun ausbacken. Mit Zitrone servieren.",
+     "text": "Kalbfleisch sehr dünn klopfen und salzen.",
      "group": null
     },
     {
-     "text": "2 Schweiz Weitere ausgewählte Rezepte aus deinen Links sind für dieses Kapitel vorgemerkt.",
+     "text": "In Mehl, Ei und Bröseln locker panieren und in reichlich heißem Fett schwimmend goldbraun ausbacken.",
+     "group": null
+    },
+    {
+     "text": "Mit Zitrone servieren.",
      "group": null
     }
    ]
@@ -360,7 +364,11 @@
    ],
    "steps": [
     {
-     "text": "Huhn und Pilze anbraten. Butter und Mehl kurz rösten, mit Suppe und Obers aufgießen und cremig kochen, Huhn und Pilze einlegen.",
+     "text": "Huhn und Pilze anbraten.",
+     "group": null
+    },
+    {
+     "text": "Butter und Mehl kurz rösten, mit Suppe und Obers aufgießen und cremig kochen, Huhn und Pilze einlegen.",
      "group": null
     },
     {
@@ -478,7 +486,11 @@
    ],
    "steps": [
     {
-     "text": "Obers mit Vanille erhitzen. Eigelb und Zucker verrühren, heißen Obers langsam einarbeiten und in zwei Förmchen gießen.",
+     "text": "Obers mit Vanille erhitzen.",
+     "group": null
+    },
+    {
+     "text": "Eigelb und Zucker verrühren, heißen Obers langsam einarbeiten und in zwei Förmchen gießen.",
      "group": null
     },
     {
@@ -1028,7 +1040,15 @@
    ],
    "steps": [
     {
-     "text": "Wasser und Butter aufkochen, Mehl einrühren und abbrennen, Eier nach und nach einarbeiten. Streifen aufspritzen und bei 200 °C 20–25 Minuten backen. Mit Vanillecreme füllen und mit Schokoglasur überziehen.",
+     "text": "Wasser und Butter aufkochen, Mehl einrühren und abbrennen, Eier nach und nach einarbeiten.",
+     "group": null
+    },
+    {
+     "text": "Streifen aufspritzen und bei 200 °C 20–25 Minuten backen.",
+     "group": null
+    },
+    {
+     "text": "Mit Vanillecreme füllen und mit Schokoglasur überziehen.",
      "group": null
     }
    ]
@@ -1095,7 +1115,11 @@
    ],
    "steps": [
     {
-     "text": "Pasta al dente kochen. Butter in einer warmen Schüssel schmelzen, Pasta und Parmesan zugeben und mit Kochwasser kräftig schwenken, bis eine cremige Emulsion entsteht.",
+     "text": "Pasta al dente kochen.",
+     "group": null
+    },
+    {
+     "text": "Butter in einer warmen Schüssel schmelzen, Pasta und Parmesan zugeben und mit Kochwasser kräftig schwenken, bis eine cremige Emulsion entsteht.",
      "group": null
     },
     {
@@ -1827,7 +1851,11 @@
    ],
    "steps": [
     {
-     "text": "Pasta al dente kochen. Speck knusprig auslassen.",
+     "text": "Pasta al dente kochen.",
+     "group": null
+    },
+    {
+     "text": "Speck knusprig auslassen.",
      "group": null
     },
     {
@@ -2088,7 +2116,11 @@
    ],
    "steps": [
     {
-     "text": "Pasta knapp al dente kochen. Mit Tomatensauce und Ricotta mischen, in Form geben, Mozzarella und Parmesan darüber verteilen und bei 200 °C 20 Minuten überbacken.",
+     "text": "Pasta knapp al dente kochen.",
+     "group": null
+    },
+    {
+     "text": "Mit Tomatensauce und Ricotta mischen, in Form geben, Mozzarella und Parmesan darüber verteilen und bei 200 °C 20 Minuten überbacken.",
      "group": null
     }
    ]
@@ -2290,7 +2322,15 @@
    ],
    "steps": [
     {
-     "text": "Huhn anbraten, Paprika und Tomate zugeben. Reis und Gewürze einrühren, heiße Suppe angießen und ohne viel Rühren 15 Minuten garen. Garnelen und Erbsen auflegen und weitere 5–7 Minuten garen.",
+     "text": "Huhn anbraten, Paprika und Tomate zugeben.",
+     "group": null
+    },
+    {
+     "text": "Reis und Gewürze einrühren, heiße Suppe angießen und ohne viel Rühren 15 Minuten garen.",
+     "group": null
+    },
+    {
+     "text": "Garnelen und Erbsen auflegen und weitere 5–7 Minuten garen.",
      "group": null
     }
    ]
@@ -2727,7 +2767,31 @@
    ],
    "steps": [
     {
-     "text": "8 Balkan Weitere ausgewählte Rezepte aus deinen Links sind für dieses Kapitel vorgemerkt.",
+     "text": "Fleisch in etwa 3 cm große Würfel schneiden.",
+     "group": null
+    },
+    {
+     "text": "Zwiebel im Schmalz glasig anschwitzen und Knoblauch kurz mitdünsten.",
+     "group": null
+    },
+    {
+     "text": "Beide Paprikapulver einrühren, Fleisch zugeben und einige Minuten anbraten.",
+     "group": null
+    },
+    {
+     "text": "Mit Salz und Kümmel würzen.",
+     "group": null
+    },
+    {
+     "text": "Tomatenmark mit heißem Wasser und Rotwein verrühren, zum Fleisch geben und zugedeckt bei milder Hitze etwa 2–2 1/2 Stunden schmoren.",
+     "group": null
+    },
+    {
+     "text": "Paprika in Stücke schneiden und in den letzten 30 Minuten mitgaren.",
+     "group": null
+    },
+    {
+     "text": "Mit Salz und einer Prise Zucker abschmecken.",
      "group": null
     }
    ]
@@ -2810,11 +2874,11 @@
    ],
    "steps": [
     {
-     "text": "Erdäpfel in Stifte schneiden und zweimal frittieren: zuerst bei 150 °C weich, dann bei 190 °C knusprig. Fisch durch Teig aus Mehl, Backpulver, Salz und kaltem Bier ziehen und bei 180 °C goldbraun ausbacken.",
+     "text": "Erdäpfel in Stifte schneiden und zweimal frittieren: zuerst bei 150 °C weich, dann bei 190 °C knusprig.",
      "group": null
     },
     {
-     "text": "10 Skandinavien Weitere ausgewählte Rezepte aus deinen Links sind für dieses Kapitel vorgemerkt.",
+     "text": "Fisch durch Teig aus Mehl, Backpulver, Salz und kaltem Bier ziehen und bei 180 °C goldbraun ausbacken.",
      "group": null
     }
    ]
@@ -2913,11 +2977,15 @@
    ],
    "steps": [
     {
-     "text": "Mehl, Wasser, Öl und Salz zu glattem Teig kneten. Erdäpfel stampfen, mit Topfen und gebratener Zwiebel mischen. Teig ausrollen, Kreise füllen, schließen und in Salzwasser gar ziehen lassen; in Butter schwenken.",
+     "text": "Mehl, Wasser, Öl und Salz zu glattem Teig kneten.",
      "group": null
     },
     {
-     "text": "12 Russland Weitere ausgewählte Rezepte aus deinen Links sind für dieses Kapitel vorgemerkt.",
+     "text": "Erdäpfel stampfen, mit Topfen und gebratener Zwiebel mischen.",
+     "group": null
+    },
+    {
+     "text": "Teig ausrollen, Kreise füllen, schließen und in Salzwasser gar ziehen lassen; in Butter schwenken.",
      "group": null
     }
    ]
@@ -3140,8 +3208,7 @@
    "details": [],
    "dataNotes": [],
    "sourcePages": [
-    52,
-    53
+    52
    ],
    "ingredients": [
     {
@@ -3203,7 +3270,15 @@
    ],
    "steps": [
     {
-     "text": "Fleisch sehr heiß anbraten. Brot würfeln und rösten, mit heißer Tomatensauce befeuchten, Fleisch daraufgeben und Joghurt daneben setzen. Butter bräunen, mit Paprika würzen und darüberträufeln.",
+     "text": "Fleisch sehr heiß anbraten.",
+     "group": null
+    },
+    {
+     "text": "Brot würfeln und rösten, mit heißer Tomatensauce befeuchten, Fleisch daraufgeben und Joghurt daneben setzen.",
+     "group": null
+    },
+    {
+     "text": "Butter bräunen, mit Paprika würzen und darüberträufeln.",
      "group": null
     }
    ]
@@ -3286,7 +3361,15 @@
    ],
    "steps": [
     {
-     "text": "Mehl, Backpulver, Zucker und Salz mischen, Ei, Milch und geschmolzene Butter einrühren. Im gut vorgeheizten Waffeleisen goldbraun backen. Mit Staubzucker, Früchten oder Ahornsirup servieren.",
+     "text": "Mehl, Backpulver, Zucker und Salz mischen, Ei, Milch und geschmolzene Butter einrühren.",
+     "group": null
+    },
+    {
+     "text": "Im gut vorgeheizten Waffeleisen goldbraun backen.",
+     "group": null
+    },
+    {
+     "text": "Mit Staubzucker, Früchten oder Ahornsirup servieren.",
      "group": null
     }
    ]
@@ -3377,7 +3460,11 @@
    ],
    "steps": [
     {
-     "text": "Teig dünn ausziehen. Öl mit Knoblauch mischen, aufstreichen, Muscheln und Käse darauf verteilen.",
+     "text": "Teig dünn ausziehen.",
+     "group": null
+    },
+    {
+     "text": "Öl mit Knoblauch mischen, aufstreichen, Muscheln und Käse darauf verteilen.",
      "group": null
     },
     {
@@ -4074,7 +4161,9 @@
    "description": null,
    "tip": null,
    "details": [],
-   "dataNotes": [],
+   "dataNotes": [
+    "In der PDF verdeckt: der Schritt wurde aus den Fragmenten „je Seite\" und „n kochen,\" zu „je Seite in Wasser kochen\" ergänzt."
+   ],
    "sourcePages": [
     60,
     61
@@ -4143,7 +4232,7 @@
      "group": null
     },
     {
-     "text": "Zwei große oder vier kleine Ringe formen, kurz in Wasser mit Honig je Seite n kochen, bestreuen und bei 220 °C 18–22 Minuten backen.",
+     "text": "Zwei große oder vier kleine Ringe formen, kurz in Wasser mit Honig je Seite in Wasser kochen, bestreuen und bei 220 °C 18–22 Minuten backen.",
      "group": null
     }
    ]
@@ -4162,7 +4251,9 @@
    "description": null,
    "tip": null,
    "details": [],
-   "dataNotes": [],
+   "dataNotes": [
+    "In der PDF verdeckt: die Backzeit wurde aus dem Fragment „etwa 40 M\" zu „etwa 40 Minuten backen\" ergänzt."
+   ],
    "sourcePages": [
     61,
     62
@@ -4239,7 +4330,7 @@
      "group": null
     },
     {
-     "text": "Frischkäse mit Zucker, Ei, Sauerrahm, Vanille und Zitrone glatt rühren, einfüllen und bei 160 °C etwa 40 M en.",
+     "text": "Frischkäse mit Zucker, Ei, Sauerrahm, Vanille und Zitrone glatt rühren, einfüllen und bei 160 °C etwa 40 Minuten backen.",
      "group": null
     },
     {
@@ -4448,7 +4539,9 @@
    "description": null,
    "tip": null,
    "details": [],
-   "dataNotes": [],
+   "dataNotes": [
+    "In der PDF verdeckt: die Backzeit wurde aus dem Fragment „B 8–22 Minuten backen.\" zu „Bei 180 °C 18–22 Minuten backen.\" ergänzt."
+   ],
    "sourcePages": [
     64,
     65
@@ -4513,7 +4606,15 @@
    ],
    "steps": [
     {
-     "text": "Hefeteig kneten und 45 Minuten gehen lassen. In vier Stücke teilen, mit Salami und optional Käse füllen, verschließen und 15 Minuten ruhen lassen. B 8–22 Minuten backen. US-„pepperoni“ bedeutet würzige Salami.",
+     "text": "Hefeteig kneten und 45 Minuten gehen lassen.",
+     "group": null
+    },
+    {
+     "text": "In vier Stücke teilen, mit Salami und optional Käse füllen, verschließen und 15 Minuten ruhen lassen.",
+     "group": null
+    },
+    {
+     "text": "Bei 180 °C 18–22 Minuten backen.",
      "group": null
     }
    ]
@@ -4532,7 +4633,9 @@
    "description": null,
    "tip": null,
    "details": [],
-   "dataNotes": [],
+   "dataNotes": [
+    "In der PDF verdeckt: das Ende des Schritts wurde aus dem Fragment „und Pudding in\" zu „und Pudding in Gläsern schichten\" ergänzt."
+   ],
    "sourcePages": [
     65,
     66
@@ -4593,7 +4696,7 @@
      "group": null
     },
     {
-     "text": "Kekse, Bananenscheiben und Pudding in chten.",
+     "text": "Kekse, Bananenscheiben und Pudding in Gläsern schichten.",
      "group": null
     },
     {
@@ -4688,7 +4791,11 @@
    ],
    "steps": [
     {
-     "text": "Trockene Zutaten mischen. Ei, Buttermilch und geschmolzene Butter verrühren und nur kurz unterheben.",
+     "text": "Trockene Zutaten mischen.",
+     "group": null
+    },
+    {
+     "text": "Ei, Buttermilch und geschmolzene Butter verrühren und nur kurz unterheben.",
      "group": null
     },
     {
@@ -5490,7 +5597,9 @@
    "description": null,
    "tip": null,
    "details": [],
-   "dataNotes": [],
+   "dataNotes": [
+    "In der PDF verdeckt: der letzte Schritt wurde aus dem Fragment „Auf de\" zu „Auf dem Teller anrichten und servieren.\" ergänzt."
+   ],
    "sourcePages": [
     73
    ],
@@ -5586,7 +5695,7 @@
      "group": null
     },
     {
-     "text": "Auf de ervieren.",
+     "text": "Auf dem Teller anrichten und servieren.",
      "group": null
     }
    ]
@@ -5899,7 +6008,15 @@
    ],
    "steps": [
     {
-     "text": "Fleisch würzen und in eine kleine Bratform legen. Bei 135 °C mit Suppe gut abgedeckt etwa 3 Stunden garen, dann offen weitere 60–90 Minuten sehr weich werden lassen. 20 Minuten ruhen lassen und quer zur Faser schneiden.",
+     "text": "Fleisch würzen und in eine kleine Bratform legen.",
+     "group": null
+    },
+    {
+     "text": "Bei 135 °C mit Suppe gut abgedeckt etwa 3 Stunden garen, dann offen weitere 60–90 Minuten sehr weich werden lassen.",
+     "group": null
+    },
+    {
+     "text": "20 Minuten ruhen lassen und quer zur Faser schneiden.",
      "group": null
     }
    ]
@@ -6091,7 +6208,15 @@
    ],
    "steps": [
     {
-     "text": "Käse gut kühlen. In Mehl, Ei und gewürzten Bröseln doppelt panieren und bei 175 °C nur 1–2 Minuten frittieren, bis die Panier goldbraun ist. Sofort servieren.",
+     "text": "Käse gut kühlen.",
+     "group": null
+    },
+    {
+     "text": "In Mehl, Ei und gewürzten Bröseln doppelt panieren und bei 175 °C nur 1–2 Minuten frittieren, bis die Panier goldbraun ist.",
+     "group": null
+    },
+    {
+     "text": "Sofort servieren.",
      "group": null
     }
    ]
@@ -6344,8 +6469,7 @@
    "details": [],
    "dataNotes": [],
    "sourcePages": [
-    79,
-    80
+    79
    ],
    "ingredients": [
     {
@@ -6407,7 +6531,11 @@
    ],
    "steps": [
     {
-     "text": "Fleisch würzen und bei 140 °C abgedeckt etwa 3 Stunden weich garen. In 3-cm-Würfel schneiden, mit BBQ-Sauce, Zucker und etwas Suppe mischen und offen bei 220 °C 20–25 Minuten karamellisieren.",
+     "text": "Fleisch würzen und bei 140 °C abgedeckt etwa 3 Stunden weich garen.",
+     "group": null
+    },
+    {
+     "text": "In 3-cm-Würfel schneiden, mit BBQ-Sauce, Zucker und etwas Suppe mischen und offen bei 220 °C 20–25 Minuten karamellisieren.",
      "group": null
     }
    ]
@@ -6818,7 +6946,9 @@
    "description": null,
    "tip": null,
    "details": [],
-   "dataNotes": [],
+   "dataNotes": [
+    "In der PDF verdeckt: das Ende des letzten Schritts wurde aus dem Fragment „Für Rohver\" zu „Für Rohverzehr geeigneten Fisch verwenden.\" ergänzt."
+   ],
    "sourcePages": [
     83,
     84
@@ -6919,7 +7049,7 @@
      "group": null
     },
     {
-     "text": "Für Rohver sdrücklich geeigneten Fisch verwenden.",
+     "text": "Für Rohverzehr geeigneten Fisch verwenden.",
      "group": null
     }
    ]
@@ -7010,7 +7140,11 @@
    ],
    "steps": [
     {
-     "text": "Brot rösten. Avocado mit Zitronensaft, Salz und Pfeffer zerdrücken und aufstreichen.",
+     "text": "Brot rösten.",
+     "group": null
+    },
+    {
+     "text": "Avocado mit Zitronensaft, Salz und Pfeffer zerdrücken und aufstreichen.",
      "group": null
     },
     {
@@ -7316,8 +7450,7 @@
    "details": [],
    "dataNotes": [],
    "sourcePages": [
-    87,
-    88
+    87
    ],
    "ingredients": [
     {
@@ -7395,7 +7528,15 @@
    ],
    "steps": [
     {
-     "text": "Erdäpfel grob reiben oder würfeln und mit Sauerrahm, Obers, Zwiebel und Käse mischen. In eine Form geben, Cornflakes mit Butter vermengen und darauf verteilen. Bei 190 °C 30–35 Minuten backen.",
+     "text": "Erdäpfel grob reiben oder würfeln und mit Sauerrahm, Obers, Zwiebel und Käse mischen.",
+     "group": null
+    },
+    {
+     "text": "In eine Form geben, Cornflakes mit Butter vermengen und darauf verteilen.",
+     "group": null
+    },
+    {
+     "text": "Bei 190 °C 30–35 Minuten backen.",
      "group": null
     }
    ]
@@ -7775,7 +7916,11 @@
      "group": null
     },
     {
-     "text": "Eier 3–4 Minuten pochieren. Geröstetes Brot mit Schinken, Ei und Hollandaise belegen.",
+     "text": "Eier 3–4 Minuten pochieren.",
+     "group": null
+    },
+    {
+     "text": "Geröstetes Brot mit Schinken, Ei und Hollandaise belegen.",
      "group": null
     }
    ]
@@ -8955,7 +9100,11 @@
    ],
    "steps": [
     {
-     "text": "Zwiebeln in dicke Ringe schneiden und leicht mehlieren. Aus Mehl, Backpulver, Salz und kalter Flüssigkeit Teig rühren, Ringe durchziehen und bei 180 °C goldbraun frittieren.",
+     "text": "Zwiebeln in dicke Ringe schneiden und leicht mehlieren.",
+     "group": null
+    },
+    {
+     "text": "Aus Mehl, Backpulver, Salz und kalter Flüssigkeit Teig rühren, Ringe durchziehen und bei 180 °C goldbraun frittieren.",
      "group": null
     }
    ]
@@ -9153,7 +9302,15 @@
    ],
    "steps": [
     {
-     "text": "Pommes zweimal frittieren. Aus Butter und Mehl eine Roux machen, mit Suppe aufgießen und mit Worcestersauce zu kräftiger Sauce einkochen. Pommes mit Käse bestreuen und heiße Sauce darübergeben.",
+     "text": "Pommes zweimal frittieren.",
+     "group": null
+    },
+    {
+     "text": "Aus Butter und Mehl eine Roux machen, mit Suppe aufgießen und mit Worcestersauce zu kräftiger Sauce einkochen.",
+     "group": null
+    },
+    {
+     "text": "Pommes mit Käse bestreuen und heiße Sauce darübergeben.",
      "group": null
     }
    ]
@@ -9418,7 +9575,11 @@
    ],
    "steps": [
     {
-     "text": "Tomatensauce würzen. Tortillas mit Huhn, Zwiebel, etwas Sauce und Käse füllen, einrollen, restliche Sauce und Käse darübergeben und bei 200 °C 20 Minuten backen.",
+     "text": "Tomatensauce würzen.",
+     "group": null
+    },
+    {
+     "text": "Tortillas mit Huhn, Zwiebel, etwas Sauce und Käse füllen, einrollen, restliche Sauce und Käse darübergeben und bei 200 °C 20 Minuten backen.",
      "group": null
     }
    ]
@@ -9794,7 +9955,11 @@
      "group": null
     },
     {
-     "text": "Ananas kurz mitrösten. Auf Tortillas mit Zwiebel und Koriander servieren.",
+     "text": "Ananas kurz mitrösten.",
+     "group": null
+    },
+    {
+     "text": "Auf Tortillas mit Zwiebel und Koriander servieren.",
      "group": null
     }
    ]
@@ -10095,7 +10260,11 @@
    ],
    "steps": [
     {
-     "text": "Chips mit Käse, Bohnen, Mais und Jalapeño belegen und bei 220 °C 6–8 Minuten überbacken. Mit Salsa, Sauerrahm und Avocado servieren.",
+     "text": "Chips mit Käse, Bohnen, Mais und Jalapeño belegen und bei 220 °C 6–8 Minuten überbacken.",
+     "group": null
+    },
+    {
+     "text": "Mit Salsa, Sauerrahm und Avocado servieren.",
      "group": null
     }
    ]
@@ -10202,7 +10371,11 @@
    ],
    "steps": [
     {
-     "text": "Gewürze, Zwiebel, Knoblauch, Sojasauce, Limette und Zucker zu Marinade mixen, Huhn mindestens 1 Stunde marinieren. Bei 220 °C 20–25 Minuten braten oder grillen, bis es kräftig gebräunt und durch ist.",
+     "text": "Gewürze, Zwiebel, Knoblauch, Sojasauce, Limette und Zucker zu Marinade mixen, Huhn mindestens 1 Stunde marinieren.",
+     "group": null
+    },
+    {
+     "text": "Bei 220 °C 20–25 Minuten braten oder grillen, bis es kräftig gebräunt und durch ist.",
      "group": null
     }
    ]
@@ -10986,7 +11159,15 @@
    ],
    "steps": [
     {
-     "text": "Fleisch sehr dünn klopfen und salzen. Ei mit Knoblauch und Petersilie verrühren, Fleisch in Mehl, Ei und Bröseln panieren und in Öl goldbraun braten. Mit Zitrone servieren.",
+     "text": "Fleisch sehr dünn klopfen und salzen.",
+     "group": null
+    },
+    {
+     "text": "Ei mit Knoblauch und Petersilie verrühren, Fleisch in Mehl, Ei und Bröseln panieren und in Öl goldbraun braten.",
+     "group": null
+    },
+    {
+     "text": "Mit Zitrone servieren.",
      "group": null
     }
    ]
@@ -11544,7 +11725,15 @@
    ],
    "steps": [
     {
-     "text": "Faschiertes mit Zwiebel, Ingwer und Sojasauce mischen, kalte Suppengelee-Würfel unterheben. In Teigblätter füllen und oben falten. In Bambus- oder Dämpfeinsatz 8–10 Minuten dämpfen und vorsichtig essen, da die Suppe sehr heiß ist.",
+     "text": "Faschiertes mit Zwiebel, Ingwer und Sojasauce mischen, kalte Suppengelee-Würfel unterheben.",
+     "group": null
+    },
+    {
+     "text": "In Teigblätter füllen und oben falten.",
+     "group": null
+    },
+    {
+     "text": "In Bambus- oder Dämpfeinsatz 8–10 Minuten dämpfen und vorsichtig essen, da die Suppe sehr heiß ist.",
      "group": null
     }
    ]
@@ -11904,7 +12093,11 @@
      "group": null
     },
     {
-     "text": "In Öl knusprig braten. Ketchup, Worcestersauce und Sojasauce als schnelle Tonkatsu-Sauce verrühren.",
+     "text": "In Öl knusprig braten.",
+     "group": null
+    },
+    {
+     "text": "Ketchup, Worcestersauce und Sojasauce als schnelle Tonkatsu-Sauce verrühren.",
      "group": null
     }
    ]
@@ -12086,7 +12279,11 @@
    ],
    "steps": [
     {
-     "text": "Eier 6 1/2 Minuten kochen. Suppe mit Sojasauce und Miso würzen, Huhn und Pak Choi darin garen.",
+     "text": "Eier 6 1/2 Minuten kochen.",
+     "group": null
+    },
+    {
+     "text": "Suppe mit Sojasauce und Miso würzen, Huhn und Pak Choi darin garen.",
      "group": null
     },
     {
@@ -12434,7 +12631,11 @@
    ],
    "steps": [
     {
-     "text": "Milch und Obers erhitzen, Eigelb mit Zucker verrühren und zur Rose abziehen. Vollständig kühlen, Yuzu-Saft und Schale einrühren und in der Eismaschine gefrieren.",
+     "text": "Milch und Obers erhitzen, Eigelb mit Zucker verrühren und zur Rose abziehen.",
+     "group": null
+    },
+    {
+     "text": "Vollständig kühlen, Yuzu-Saft und Schale einrühren und in der Eismaschine gefrieren.",
      "group": null
     }
    ]
@@ -12644,7 +12845,11 @@
    ],
    "steps": [
     {
-     "text": "Reis garen. Gemüse einzeln kurz braten oder blanchieren, Fleisch würzen und braten, Eier als Spiegeleier zubereiten.",
+     "text": "Reis garen.",
+     "group": null
+    },
+    {
+     "text": "Gemüse einzeln kurz braten oder blanchieren, Fleisch würzen und braten, Eier als Spiegeleier zubereiten.",
      "group": null
     },
     {
@@ -12747,7 +12952,11 @@
    ],
    "steps": [
     {
-     "text": "Nudeln nach Packungsangabe kochen. Fleisch und Gemüse einzeln kurz braten, alles mit Nudeln, Sojasauce, Zucker und Sesamöl vermengen und mit Sesam bestreuen.",
+     "text": "Nudeln nach Packungsangabe kochen.",
+     "group": null
+    },
+    {
+     "text": "Fleisch und Gemüse einzeln kurz braten, alles mit Nudeln, Sojasauce, Zucker und Sesamöl vermengen und mit Sesam bestreuen.",
      "group": null
     }
    ]
@@ -13111,7 +13320,15 @@
    ],
    "steps": [
     {
-     "text": "Karotte in Streifen mit Reisessig und Zucker 15 Minuten marinieren. Fleisch mit Sojasauce, Fischsauce und Honig braten. Baguette mit Mayo, Fleisch, Gurke, Karotte und Koriander füllen.",
+     "text": "Karotte in Streifen mit Reisessig und Zucker 15 Minuten marinieren.",
+     "group": null
+    },
+    {
+     "text": "Fleisch mit Sojasauce, Fischsauce und Honig braten.",
+     "group": null
+    },
+    {
+     "text": "Baguette mit Mayo, Fleisch, Gurke, Karotte und Koriander füllen.",
      "group": null
     }
    ]
@@ -13785,7 +14002,15 @@
    ],
    "steps": [
     {
-     "text": "Zwiebel langsam goldbraun braten, Knoblauch, Ingwer und Gewürze kurz mitrösten. Huhn anbraten, Joghurt, Kokosmilch und Mandeln einrühren und 15 Minuten sanft garen. Mit Reis servieren.",
+     "text": "Zwiebel langsam goldbraun braten, Knoblauch, Ingwer und Gewürze kurz mitrösten.",
+     "group": null
+    },
+    {
+     "text": "Huhn anbraten, Joghurt, Kokosmilch und Mandeln einrühren und 15 Minuten sanft garen.",
+     "group": null
+    },
+    {
+     "text": "Mit Reis servieren.",
      "group": null
     }
    ]
@@ -14051,7 +14276,11 @@
    ],
    "steps": [
     {
-     "text": "Fleisch anbraten, Knoblauch kurz mitrösten. Sojasauce, Essig, Wasser, Lorbeer, Pfeffer und Zucker zugeben und zugedeckt 35–45 Minuten weich schmoren; zuletzt offen leicht einkochen.",
+     "text": "Fleisch anbraten, Knoblauch kurz mitrösten.",
+     "group": null
+    },
+    {
+     "text": "Sojasauce, Essig, Wasser, Lorbeer, Pfeffer und Zucker zugeben und zugedeckt 35–45 Minuten weich schmoren; zuletzt offen leicht einkochen.",
      "group": null
     }
    ]
@@ -14542,7 +14771,11 @@
    ],
    "steps": [
     {
-     "text": "Zwiebel und Paprika in Öl weich braten, Knoblauch und Gewürze zugeben, Tomaten 10–15 Minuten einkochen. Mulden machen, Eier hineinschlagen, zudecken und bis zum gewünschten Gargrad stocken lassen.",
+     "text": "Zwiebel und Paprika in Öl weich braten, Knoblauch und Gewürze zugeben, Tomaten 10–15 Minuten einkochen.",
+     "group": null
+    },
+    {
+     "text": "Mulden machen, Eier hineinschlagen, zudecken und bis zum gewünschten Gargrad stocken lassen.",
      "group": null
     }
    ]
@@ -14815,7 +15048,15 @@
    ],
    "steps": [
     {
-     "text": "Tomaten, Paprika und halbe Zwiebel pürieren. Restliche Zwiebel anbraten, Tomatenmark und Püree 10 Minuten einkochen, Gewürze und Suppe zugeben. Reis einrühren und zugedeckt 20 Minuten garen.",
+     "text": "Tomaten, Paprika und halbe Zwiebel pürieren.",
+     "group": null
+    },
+    {
+     "text": "Restliche Zwiebel anbraten, Tomatenmark und Püree 10 Minuten einkochen, Gewürze und Suppe zugeben.",
+     "group": null
+    },
+    {
+     "text": "Reis einrühren und zugedeckt 20 Minuten garen.",
      "group": null
     }
    ]
@@ -14882,7 +15123,11 @@
    ],
    "steps": [
     {
-     "text": "Mehle, Wasser und Germ verrühren und zugedeckt mindestens über Nacht leicht säuern lassen. Salz einrühren und dünn in beschichteter Pfanne nur von einer Seite backen, bis die Oberfläche viele Löcher hat und trocken wirkt.",
+     "text": "Mehle, Wasser und Germ verrühren und zugedeckt mindestens über Nacht leicht säuern lassen.",
+     "group": null
+    },
+    {
+     "text": "Salz einrühren und dünn in beschichteter Pfanne nur von einer Seite backen, bis die Oberfläche viele Löcher hat und trocken wirkt.",
      "group": null
     }
    ]
@@ -15408,7 +15653,15 @@
    ],
    "steps": [
     {
-     "text": "Toast goldbraun rösten und großzügig buttern. Vegemite nur hauchdünn aufstreichen – die Paste ist sehr salzig und kräftig. Für mildere Variante mit Käse belegen.",
+     "text": "Toast goldbraun rösten und großzügig buttern.",
+     "group": null
+    },
+    {
+     "text": "Vegemite nur hauchdünn aufstreichen – die Paste ist sehr salzig und kräftig.",
+     "group": null
+    },
+    {
+     "text": "Für mildere Variante mit Käse belegen.",
      "group": null
     }
    ]
@@ -15736,7 +15989,11 @@
    ],
    "steps": [
     {
-     "text": "Zucchini spiralisieren. Knoblauch und Tomaten in Öl 5 Minuten braten, Zucchini nur 1–2 Minuten mitschwenken.",
+     "text": "Zucchini spiralisieren.",
+     "group": null
+    },
+    {
+     "text": "Knoblauch und Tomaten in Öl 5 Minuten braten, Zucchini nur 1–2 Minuten mitschwenken.",
      "group": null
     },
     {
@@ -15848,7 +16105,11 @@
    ],
    "steps": [
     {
-     "text": "Speckwürfel in einem Topf ohne zusätzliches Fett knusprig auslassen. Herausnehmen und beiseitestellen.",
+     "text": "Speckwürfel in einem Topf ohne zusätzliches Fett knusprig auslassen.",
+     "group": null
+    },
+    {
+     "text": "Herausnehmen und beiseitestellen.",
      "group": null
     },
     {
@@ -15864,7 +16125,11 @@
      "group": null
     },
     {
-     "text": "Die gewürfelten Erdäpfel sowie das Lorbeerblatt beigeben. Bei mittlerer Hitze ca. 15 Minuten köcheln lassen, bis die Erdäpfel weich sind.",
+     "text": "Die gewürfelten Erdäpfel sowie das Lorbeerblatt beigeben.",
+     "group": null
+    },
+    {
+     "text": "Bei mittlerer Hitze ca. 15 Minuten köcheln lassen, bis die Erdäpfel weich sind.",
      "group": null
     },
     {
@@ -15964,11 +16229,27 @@
    ],
    "steps": [
     {
-     "text": "Homemade Fries: Erdäpfel in gleichmäßige Stifte schneiden und ca. 30 Minuten in kaltem Wasser wässern. Danach gründlich abtrocknen. In Pflanzenöl bei ca. 140 °C etwa 5 bis 6 Minuten vorgaren, herausheben und abtropfen lassen. Vor dem Servieren bei 180 °C in 2 bis 3 Minuten goldbraun und knusprig ausbacken, anschließend sofort salzen.",
+     "text": "Homemade Fries: Erdäpfel in gleichmäßige Stifte schneiden und ca. 30 Minuten in kaltem Wasser wässern.",
      "group": null
     },
     {
-     "text": "Burger: Das Faschierte in 4 gleich große Kugeln formen. Eine schwere Gusspfanne stark erhitzen.",
+     "text": "Danach gründlich abtrocknen.",
+     "group": null
+    },
+    {
+     "text": "In Pflanzenöl bei ca. 140 °C etwa 5 bis 6 Minuten vorgaren, herausheben und abtropfen lassen.",
+     "group": null
+    },
+    {
+     "text": "Vor dem Servieren bei 180 °C in 2 bis 3 Minuten goldbraun und knusprig ausbacken, anschließend sofort salzen.",
+     "group": null
+    },
+    {
+     "text": "Burger: Das Faschierte in 4 gleich große Kugeln formen.",
+     "group": null
+    },
+    {
+     "text": "Eine schwere Gusspfanne stark erhitzen.",
      "group": null
     },
     {
@@ -15976,7 +16257,11 @@
      "group": null
     },
     {
-     "text": "Fleischkugeln in die rauchend heiße Pfanne legen und sofort mit einem stabilen Spatel hauchdünn flachdrücken. Kräftig salzen und pfeffern.",
+     "text": "Fleischkugeln in die rauchend heiße Pfanne legen und sofort mit einem stabilen Spatel hauchdünn flachdrücken.",
+     "group": null
+    },
+    {
+     "text": "Kräftig salzen und pfeffern.",
      "group": null
     },
     {
@@ -16104,7 +16389,11 @@
      "group": null
     },
     {
-     "text": "Milch und Schlagobers langsam unter ständigem Schlagen mit der Schneerute zugießen. Einmal aufkochen und leicht eindicken lassen.",
+     "text": "Milch und Schlagobers langsam unter ständigem Schlagen mit der Schneerute zugießen.",
+     "group": null
+    },
+    {
+     "text": "Einmal aufkochen und leicht eindicken lassen.",
      "group": null
     },
     {
@@ -16208,7 +16497,27 @@
    ],
    "steps": [
     {
-     "text": "Buttermilch-Biscuits: Backrohr auf 210 °C vorheizen. 150 g Mehl mit Backpulver, Natron und 1/2 TL Salz vermengen. Die kalte Butter rasch abbröseln. 90 ml kalte Buttermilch kurz unterkneten. Den Teig 2 cm dick ausrollen, 4 runde Teigstücke ausstechen und auf ein Backblech legen. Im Rohr ca. 12 bis 15 Minuten backen, bis sie schön aufgegangen sind.",
+     "text": "Buttermilch-Biscuits: Backrohr auf 210 °C vorheizen.",
+     "group": null
+    },
+    {
+     "text": "150 g Mehl mit Backpulver, Natron und 1/2 TL Salz vermengen.",
+     "group": null
+    },
+    {
+     "text": "Die kalte Butter rasch abbröseln.",
+     "group": null
+    },
+    {
+     "text": "90 ml kalte Buttermilch kurz unterkneten.",
+     "group": null
+    },
+    {
+     "text": "Den Teig 2 cm dick ausrollen, 4 runde Teigstücke ausstechen und auf ein Backblech legen.",
+     "group": null
+    },
+    {
+     "text": "Im Rohr ca. 12 bis 15 Minuten backen, bis sie schön aufgegangen sind.",
      "group": null
     },
     {
@@ -16224,7 +16533,11 @@
      "group": null
     },
     {
-     "text": "In heißem Öl bei mittlerer Hitze ca. 6 bis 8 Minuten pro Seite goldbraun und knusprig ausbacken. Auf Küchenrolle abtropfen lassen.",
+     "text": "In heißem Öl bei mittlerer Hitze ca. 6 bis 8 Minuten pro Seite goldbraun und knusprig ausbacken.",
+     "group": null
+    },
+    {
+     "text": "Auf Küchenrolle abtropfen lassen.",
      "group": null
     }
    ]
@@ -16440,11 +16753,19 @@
    ],
    "steps": [
     {
-     "text": "Mehl, Polenta, Germ, 1/2 TL Salz und eine Prise Zucker mit 90 ml Wasser und 2 EL Olivenöl verkneten. Zugedeckt 45 Minuten an einem warmen Ort rasten lassen.",
+     "text": "Mehl, Polenta, Germ, 1/2 TL Salz und eine Prise Zucker mit 90 ml Wasser und 2 EL Olivenöl verkneten.",
      "group": null
     },
     {
-     "text": "Backrohr auf 220 °C Ober-/Unterhitze vorheizen. Zwei kleine runde ofenfeste Formen oder Pfannen (ca. 16–18 cm) mit Öl einreiben.",
+     "text": "Zugedeckt 45 Minuten an einem warmen Ort rasten lassen.",
+     "group": null
+    },
+    {
+     "text": "Backrohr auf 220 °C Ober-/Unterhitze vorheizen.",
+     "group": null
+    },
+    {
+     "text": "Zwei kleine runde ofenfeste Formen oder Pfannen (ca. 16–18 cm) mit Öl einreiben.",
      "group": null
     },
     {
@@ -16456,11 +16777,19 @@
      "group": null
     },
     {
-     "text": "Umgekehrte Schichtung: Zuerst die Mozzarellascheiben auf den Teigboden legen, darauf kleine Flocken des Bratwurstbräts verteilen. Die dicke Paradeisersauce gleichmäßig darübergeben und abschließend mit geriebenem Parmesan bestreuen.",
+     "text": "Umgekehrte Schichtung: Zuerst die Mozzarellascheiben auf den Teigboden legen, darauf kleine Flocken des Bratwurstbräts verteilen.",
      "group": null
     },
     {
-     "text": "Im vorgeheizten Rohr ca. 25 bis 30 Minuten backen, bis der Rand tiefgoldbraun gebacken ist. Vor dem Aufschneiden 5 Minuten rasten lassen.",
+     "text": "Die dicke Paradeisersauce gleichmäßig darübergeben und abschließend mit geriebenem Parmesan bestreuen.",
+     "group": null
+    },
+    {
+     "text": "Im vorgeheizten Rohr ca. 25 bis 30 Minuten backen, bis der Rand tiefgoldbraun gebacken ist.",
+     "group": null
+    },
+    {
+     "text": "Vor dem Aufschneiden 5 Minuten rasten lassen.",
      "group": null
     }
    ]
@@ -16587,7 +16916,11 @@
      "group": null
     },
     {
-     "text": "Garnelen hinzufügen und weitere 5 Minuten mitgaren. Mit Petersilie bestreut servieren.",
+     "text": "Garnelen hinzufügen und weitere 5 Minuten mitgaren.",
+     "group": null
+    },
+    {
+     "text": "Mit Petersilie bestreut servieren.",
      "group": null
     }
    ]
@@ -16678,7 +17011,11 @@
    ],
    "steps": [
     {
-     "text": "Backrohr auf 180 °C Ober-/Unterhitze vorheizen. Pfirsiche mit Zitronensaft und 50 g Kristallzucker in einer kleinen Auflaufform mischen.",
+     "text": "Backrohr auf 180 °C Ober-/Unterhitze vorheizen.",
+     "group": null
+    },
+    {
+     "text": "Pfirsiche mit Zitronensaft und 50 g Kristallzucker in einer kleinen Auflaufform mischen.",
      "group": null
     },
     {
@@ -16866,7 +17203,11 @@
      "group": null
     },
     {
-     "text": "Käse darauflegen, bis er schmilzt. In die aufgeschnittenen Stangerl füllen.",
+     "text": "Käse darauflegen, bis er schmilzt.",
+     "group": null
+    },
+    {
+     "text": "In die aufgeschnittenen Stangerl füllen.",
      "group": null
     }
    ]
@@ -16941,7 +17282,11 @@
    ],
    "steps": [
     {
-     "text": "Hummerfleisch mit Mayonnaise, Zitronensaft, Sellerie und Schnittlauch vermengen. Mit Salz und Pfeffer abschmecken.",
+     "text": "Hummerfleisch mit Mayonnaise, Zitronensaft, Sellerie und Schnittlauch vermengen.",
+     "group": null
+    },
+    {
+     "text": "Mit Salz und Pfeffer abschmecken.",
      "group": null
     },
     {
@@ -17024,11 +17369,19 @@
      "group": null
     },
     {
-     "text": "Kondensmilch mit Limettensaft und Abrieb glatt rühren. Die Creme auf die Böden verteilen.",
+     "text": "Kondensmilch mit Limettensaft und Abrieb glatt rühren.",
      "group": null
     },
     {
-     "text": "Mindestens 3 Stunden kühlen. Vor dem Servieren mit Schlagobers garnieren.",
+     "text": "Die Creme auf die Böden verteilen.",
+     "group": null
+    },
+    {
+     "text": "Mindestens 3 Stunden kühlen.",
+     "group": null
+    },
+    {
+     "text": "Vor dem Servieren mit Schlagobers garnieren.",
      "group": null
     }
    ]
@@ -17461,7 +17814,11 @@
      "group": null
     },
     {
-     "text": "In heißem Öl ca. 3–4 Minuten pro Seite goldbraun und knusprig ausbacken. Auf Küchenrolle abtropfen lassen und mit Zitrone servieren.",
+     "text": "In heißem Öl ca. 3–4 Minuten pro Seite goldbraun und knusprig ausbacken.",
+     "group": null
+    },
+    {
+     "text": "Auf Küchenrolle abtropfen lassen und mit Zitrone servieren.",
      "group": null
     }
    ]
@@ -18101,7 +18458,11 @@
      "group": null
     },
     {
-     "text": "Restlichen Schlagobers steif schlagen, daraufgeben und mit Kakao bestreuen. Kühl servieren.",
+     "text": "Restlichen Schlagobers steif schlagen, daraufgeben und mit Kakao bestreuen.",
+     "group": null
+    },
+    {
+     "text": "Kühl servieren.",
      "group": null
     }
    ]
@@ -18176,15 +18537,27 @@
    ],
    "steps": [
     {
-     "text": "Ofen auf 220 °C Ober-/Unterhitze vorheizen. Teig ausrollen.",
+     "text": "Ofen auf 220 °C Ober-/Unterhitze vorheizen.",
      "group": null
     },
     {
-     "text": "Mit Olivenöl bestreichen und Knoblauch darauf verteilen. Muscheln und Mozzarella daraufgeben.",
+     "text": "Teig ausrollen.",
      "group": null
     },
     {
-     "text": "Ca. 10–12 Minuten goldbraun backen. Mit Petersilie bestreuen.",
+     "text": "Mit Olivenöl bestreichen und Knoblauch darauf verteilen.",
+     "group": null
+    },
+    {
+     "text": "Muscheln und Mozzarella daraufgeben.",
+     "group": null
+    },
+    {
+     "text": "Ca. 10–12 Minuten goldbraun backen.",
+     "group": null
+    },
+    {
+     "text": "Mit Petersilie bestreuen.",
      "group": null
     }
    ]
@@ -18276,7 +18649,11 @@
      "group": null
     },
     {
-     "text": "Reis in zwei Schüsseln füllen, darauf Fisch/Tofu, Avocado und Karotten anrichten. Mit Sesam bestreuen.",
+     "text": "Reis in zwei Schüsseln füllen, darauf Fisch/Tofu, Avocado und Karotten anrichten.",
+     "group": null
+    },
+    {
+     "text": "Mit Sesam bestreuen.",
      "group": null
     }
    ]
@@ -18625,7 +19002,11 @@
    ],
    "steps": [
     {
-     "text": "Erdäpfel, Sauerrahm, Zwiebel und Käse gut vermengen und würzen. In eine gebutterte Auflaufform füllen, mit Butter und Bröseln bestreuen.",
+     "text": "Erdäpfel, Sauerrahm, Zwiebel und Käse gut vermengen und würzen.",
+     "group": null
+    },
+    {
+     "text": "In eine gebutterte Auflaufform füllen, mit Butter und Bröseln bestreuen.",
      "group": null
     },
     {
@@ -18705,7 +19086,11 @@
      "group": null
     },
     {
-     "text": "Eier pochieren oder als Spiegeleier braten und auf die Avocado setzen. Mit Kresse und Chiliflocken garnieren.",
+     "text": "Eier pochieren oder als Spiegeleier braten und auf die Avocado setzen.",
+     "group": null
+    },
+    {
+     "text": "Mit Kresse und Chiliflocken garnieren.",
      "group": null
     }
    ]
@@ -18772,7 +19157,11 @@
      "group": null
     },
     {
-     "text": "Teig ausrollen, in eine Form füllen, die Beerenmasse daraufgeben und mit Teigstreifen belegen. Bei 190 °C ca. 40 Minuten backen.",
+     "text": "Teig ausrollen, in eine Form füllen, die Beerenmasse daraufgeben und mit Teigstreifen belegen.",
+     "group": null
+    },
+    {
+     "text": "Bei 190 °C ca. 40 Minuten backen.",
      "group": null
     }
    ]
@@ -18907,7 +19296,11 @@
      "group": null
     },
     {
-     "text": "Milch unter Rühren aufgießen und einköcheln lassen, bis eine dickflüssige Sauce entsteht. Mit Salz und Pfeffer kräftig würzen.",
+     "text": "Milch unter Rühren aufgießen und einköcheln lassen, bis eine dickflüssige Sauce entsteht.",
+     "group": null
+    },
+    {
+     "text": "Mit Salz und Pfeffer kräftig würzen.",
      "group": null
     },
     {
@@ -19186,7 +19579,11 @@
      "group": null
     },
     {
-     "text": "Waffeln im Waffeleisen backen. Hendl auf den Waffeln anrichten und mit Ahornsirup beträufeln.",
+     "text": "Waffeln im Waffeleisen backen.",
+     "group": null
+    },
+    {
+     "text": "Hendl auf den Waffeln anrichten und mit Ahornsirup beträufeln.",
      "group": null
     }
    ]

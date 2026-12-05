@@ -16,6 +16,8 @@ _os.makedirs(WORK, exist_ok=True)
 
 OUT = os.path.join(WORK, 'recipes_v6.json')
 
+# Fuelltext der PDF (Hinweiszeilen zwischen den Kapiteln) gehoeren nicht zu den Schritten.
+FILLER_RE = re.compile(r'Weitere ausgewählte Rezepte|für dieses Kapitel vorgemerkt')
 URL_RE = re.compile(r'(https?://|www\.|\.html?$|\.de/|\.com/|goo\.gl|youtu\.be|youtube\.com)')
 MARKER_ITEMS = {'en', 'aten', 'taten', 'für', 'f', 'zutaten', ']]', 'zubereitung', 'zubereitung:'}
 BARE_TOP = {'Nordamerika', 'Asien', 'Lateinamerika & Karibik', 'Naher Osten & Nordafrika',
@@ -91,6 +93,10 @@ def parse_zone_c():
             continue
         if cur is not None:
             cur['pages'].add(it['page'])
+            if P.CHAPTER_LINE_RE.match(text) or P.SOURCE_LINE_RE.match(text):
+                # Kapitelueberschrift oder Quellenangabe — gehoert nicht zum Rezept.
+                i += 1
+                continue
             if state == 'ingredients':
                 cur['ingredients'].append(it)
             elif state == 'steps':
@@ -120,14 +126,60 @@ def is_footer(step, footers):
     return any(len(s) >= 10 and f.startswith(s) for f in footers)
 
 
+
+# Abkuerzungen, nach deren Punkt NICHT getrennt wird.
+ABBREV = {'z', 'b', 'ca', 'bzgl', 'ggf', 'inkl', 'exkl', 'usw', 'bzw', 'evtl',
+          'vgl', 'nr', 'u', 'a', 'm', 's', 'st', 'tl', 'el', 'g', 'kg', 'ml',
+          'min', 'std', 'dr', 'prof', 'sog', 'max', 'bspw', 'etc', 'abs'}
+
+MIN_STEP = 15
+
+
+def split_sentences(text):
+    """Teilt einen Fliesstext in Saetze.
+
+    Die PDF schreibt die Zubereitung als fortlaufenden Absatz. Ohne diese
+    Aufteilung bekommt jedes Rezept nur einen einzigen Schritt.
+    """
+    parts = []
+    buf = ''
+    i = 0
+    n = len(text)
+    while i < n:
+        ch = text[i]
+        buf += ch
+        if ch in '.!?':
+            j = i + 1
+            while j < n and text[j] == ' ':
+                j += 1
+            if j < n and (text[j].isupper() or text[j].isdigit()):
+                word = re.split(r'[\s(]', buf.strip())[-1].rstrip('.!?')
+                short = bool(re.fullmatch(r'[A-Za-zÄÖÜäöü]', word))
+                dotted = '.' in word
+                if word.lower() not in ABBREV and not short and not dotted:
+                    parts.append(buf.strip())
+                    buf = ''
+        i += 1
+    if buf.strip():
+        parts.append(buf.strip())
+
+    merged = []
+    for part in parts:
+        if len(part) < MIN_STEP and merged:
+            merged[-1] = merged[-1] + ' ' + part
+        else:
+            merged.append(part)
+    return merged
+
 def clean_recipe(r, footers):
     steps = []
     for s in r['steps']:
         st = s.strip()
-        if not st or URL_RE.search(st) or is_footer(st, footers):
+        if not st or URL_RE.search(st) or FILLER_RE.search(st) or is_footer(st, footers):
             continue
         steps.append(st)
     r['steps'] = steps
+    r['steps'] = [s for part in steps for s in split_sentences(part)]
     r['ingredients'] = [i for i in r['ingredients']
                         if (i.get('item') or '').strip().lower() not in MARKER_ITEMS]
     return r

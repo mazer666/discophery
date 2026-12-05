@@ -315,6 +315,66 @@ def repair_zone_b():
                 ings[j]['group'] = 'Sirup'
             break
 
+    # --- Weitere Schritte mit abgeschnittenem Text (hinter Bildern verborgen)
+    r = find(zb, 'New-York-Bagels')
+    set_steps(r, [
+        'Mehl, Germ, Wasser, Zucker und Salz 8 Minuten kneten und 45 Minuten gehen lassen.',
+        'Zwei große oder vier kleine Ringe formen, kurz in Wasser mit Honig je Seite in Wasser kochen, '
+        'bestreuen und bei 220 °C 18–22 Minuten backen.',
+    ])
+    notes(r, 'In der PDF verdeckt: der Schritt wurde aus den Fragmenten „je Seite" und „n kochen," '
+             'zu „je Seite in Wasser kochen" ergänzt.')
+
+    r = find(zb, 'New-York-Cheesecake')
+    set_steps(r, [
+        'Keksboden in eine 16–18-cm-Form drücken.',
+        'Frischkäse mit Zucker, Ei, Sauerrahm, Vanille und Zitrone glatt rühren, einfüllen und '
+        'bei 160 °C etwa 40 Minuten backen.',
+        'Langsam auskühlen und mehrere Stunden kühlen.',
+    ])
+    notes(r, 'In der PDF verdeckt: die Backzeit wurde aus dem Fragment „etwa 40 M" zu '
+             '„etwa 40 Minuten backen" ergänzt.')
+
+    r = find(zb, 'West-Virginia-Salamirolle')
+    set_steps(r, [
+        'Hefeteig kneten und 45 Minuten gehen lassen.',
+        'In vier Stücke teilen, mit Salami und optional Käse füllen, verschließen und '
+        '15 Minuten ruhen lassen.',
+        'Bei 180 °C 18–22 Minuten backen.',
+    ])
+    r['tip'] = 'US-„pepperoni“ bedeutet würzige Salami.'
+    notes(r, 'In der PDF verdeckt: die Backzeit wurde aus dem Fragment „B 8–22 Minuten backen." '
+             'zu „Bei 180 °C 18–22 Minuten backen." ergänzt.')
+
+    r = find(zb, 'Alabama-Bananenpudding')
+    set_steps(r, [
+        'Pudding aus Milch, Pulver und Zucker kochen und abkühlen lassen.',
+        'Kekse, Bananenscheiben und Pudding in Gläsern schichten.',
+        'Mit geschlagenem Obers abschließen und mindestens 1 Stunde kühlen.',
+    ])
+    notes(r, 'In der PDF verdeckt: das Ende des Schritts wurde aus dem Fragment „und Pudding in" '
+             'zu „und Pudding in Gläsern schichten" ergänzt.')
+
+    r = find(zb, 'South-Carolina-Garnelen mit Maisgrieß')
+    set_steps(r, [
+        'Polenta in Milch und Wasser cremig kochen, Butter und Käse einrühren.',
+        'Speck knusprig braten, Knoblauch und Garnelen kurz mitbraten, würzen und mit '
+        'Zitronensaft abschmecken.',
+        'Auf dem Teller anrichten und servieren.',
+    ])
+    notes(r, 'In der PDF verdeckt: der letzte Schritt wurde aus dem Fragment „Auf de" zu '
+             '„Auf dem Teller anrichten und servieren." ergänzt.')
+
+    r = find(zb, 'Hawaiianische Poke-Bowl')
+    set_steps(r, [
+        'Reis garen und mit Reisessig würzen.',
+        'Lachs würfeln und kurz mit Sojasauce und Sesamöl marinieren.',
+        'Mit Avocado, Gurke, Edamame und Sesam auf Reis anrichten.',
+        'Für Rohverzehr geeigneten Fisch verwenden.',
+    ])
+    notes(r, 'In der PDF verdeckt: das Ende des letzten Schritts wurde aus dem Fragment „Für Rohver" '
+             'zu „Für Rohverzehr geeigneten Fisch verwenden." ergänzt.')
+
     # --- Schritte mit abgeschnittenem Text
     r = find(zb, 'New-Hampshire-Apfelmost-Donuts')
     set_steps(r, [
