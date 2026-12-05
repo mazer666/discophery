@@ -66,6 +66,10 @@ Der Rezepte-Bereich ist ein eigenständiges Modul neben dem Feed.
 
 ### Besonderheiten
 - Alle Fotos sind KI-generiert; `imageSource` ist daher immer `ai`. Der Validator erzwingt das.
+- `origin` unterscheidet die Herkunft: `pdf` = aus „Meine Rezeptsammlung 2026" (mit `sourcePages`),
+  `eigen` = eigene Komposition (ohne Seitenangabe, Quellenzeile „Quelle: eigene Rezeptsammlung (Discophery)").
+- Die eigenen Rezepte liegen in `scripts/recipes/zone_e1.py`, `zone_e2.py` (Europa) und `zone_e3.py` (Asien)
+  und werden in `build_dataset.py` zur Sammlung `weltkueche` hinzugefügt.
 - Der Service Worker (`public/sw.js`) wird beim Build über das Plugin `serviceWorkerAssetList` in
   `vite.config.ts` mit den gehashten Assets versorgt. **Bei Änderungen an der App-Shell die
   Cache-Version in `public/sw.js` hochzählen**, sonst liefern Rückkehrer alte Dateien aus.

@@ -24,7 +24,7 @@ Diese App aggregiert RSS-Feeds deiner Lieblingsseiten und präsentiert sie in ei
 Neben dem News-Feed gibt es einen zweiten Bereich mit einer privaten Rezeptsammlung.
 
 - **Tagesrezept** — Jeden Tag ein anderer Vorschlag, per „Neu würfeln" lässt sich für heute ein anderes Rezept ziehen.
-- **Alle Rezepte** — 217 Rezepte in drei Sammlungen (Einzelrezepte, Weltküche, US-Klassiker), sortierbar und durchsuchbar.
+- **Alle Rezepte** — 322 Rezepte in drei Sammlungen (Einzelrezepte, Weltküche, US-Klassiker), sortierbar und durchsuchbar.
 - **Portionen** — Die Personenzahl ist pro Rezept einstellbar; alle Mengen skalieren mit.
 - **Kochmodus** — Zubereitungsschritte lassen sich abhaken; der Stand bleibt im Browser gespeichert.
 - **Fotos** — Jedes Rezept hat ein Foto. Alle Fotos sind KI-generiert; die App kennzeichnet das im Detail.

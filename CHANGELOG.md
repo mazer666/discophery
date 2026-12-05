@@ -6,13 +6,23 @@ Alle nennenswerten Änderungen an diesem Projekt werden in dieser Datei dokument
 
 ### Rezepte-Bereich (neu)
 - **Zweiter Bereich:** Umschalter zwischen News-Feed und Rezepten, erreichbar auch über `#rezepte`.
-- **Datensatz:** 217 Rezepte (13 Einzelrezepte, 164 Weltküche, 40 US-Klassiker) mit 1711 Zutaten und 707 Zubereitungsschritten in `public/data/recipes.json`.
+- **Datensatz:** 322 Rezepte (13 Einzelrezepte, 269 Weltküche, 40 US-Klassiker) mit 2587 Zutaten und 1243 Zubereitungsschritten in `public/data/recipes.json`.
 - **Tagesrezept:** deterministischer Vorschlag pro Tag mit „Neu würfeln"-Button.
 - **Liste:** Suche, Sammlungsfilter und Sortierung; Detailansicht mit Portionen-Stepper sowie abhakbaren Zutaten und Schritten.
 - **Fotos:** jedes Rezept hat ein Foto; alle Fotos sind KI-generiert und werden in der App gekennzeichnet. Die Fotos aus der Quell-PDF werden nicht veröffentlicht.
 - **Zustand:** abgehakte Zutaten und Schritte, Portionen, Tagesrezept und Filter liegen im `localStorage`.
 - **Qualität:** `scripts/validate-recipes.py` prüft Rezeptdaten und Fotos; das Gate läuft in `scripts/local-ci.sh` und im Deploy-Workflow.
 - **Pipeline:** `scripts/recipes/` enthält die Werkzeuge zur Erzeugung von Datensatz und Fotos, inklusive aller Bild-Prompts in `prompts.json`.
+
+### Rezeptbestand erweitert
+- **105 neue Rezepte**, Schwerpunkt Europa und Asien: Benelux, Griechenland, Spanien, Großbritannien & Irland, Polen & Osteuropa, Türkei & östliches Mittelmeer, Ungarn, Österreich & Deutschland, Skandinavien sowie China & Hongkong, Indien & Südasien, Korea, Philippinen und Südostasien.
+- **Ziel erreicht:** jede dieser Unterregionen enthält jetzt mindestens zehn Rezepte (Griechenland elf).
+- **Eigene Kompositionen:** Die Rezepte sind neu erstellt, nicht aus der PDF übernommen. Sie sind im Detailansicht als „Quelle: eigene Rezeptsammlung (Discophery)" gekennzeichnet und als Datenhinweis vermerkt; Portionsangaben sind als Richtwert markiert.
+- **Neue Unterregion Skandinavien** in der Sammlung Weltküche.
+- **Neue Fotos:** Für jedes der 105 Rezepte wurde ein eigenes KI-Foto erzeugt; alle 322 Fotos der App sind KI-generiert.
+- **Datenmodell:** Neues Feld `origin` (`pdf` | `eigen`) im Rezeptdatensatz; `scripts/validate-recipes.py` prüft, dass eigene Rezepte keine PDF-Seitenangabe tragen und PDF-Rezepte immer eine Seitenangabe haben.
+- **Pipeline:** Die neuen Rezepte liegen in `scripts/recipes/zone_e1.py`, `zone_e2.py` und `zone_e3.py` und werden in `build_dataset.py` zur Sammlung Weltküche hinzugefügt; `prompts.json` enthält jetzt alle 322 Bild-Prompts.
+- **Tests:** Der Browser-Smoke-Test prüft zusätzlich, dass die 14 aufgefüllten Unterregionen mindestens zehn Rezepte haben und die Quellenzeile eigener Rezepte stimmt (37 von 37 Prüfungen bestanden).
 
 ### Behoben
 - **Zubereitungsschritte:** Die PDF schreibt die Zubereitung als Fließtext. Bisher wurde jeder Absatz als **ein** Schritt übernommen — 29 Rezepte hatten dadurch nur einen Schritt. Der Parser teilt die Absätze jetzt an den Satzgrenzen (610 → 707 Schritte).

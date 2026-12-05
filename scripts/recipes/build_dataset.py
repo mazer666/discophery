@@ -7,6 +7,9 @@ import sys
 import unicodedata
 
 from zone_a import ZONE_A
+from zone_e1 import ZONE_E1
+from zone_e2 import ZONE_E2
+from zone_e3 import ZONE_E3
 import os as _os
 HERE = _os.path.dirname(_os.path.abspath(__file__))
 ROOT = _os.path.dirname(_os.path.dirname(HERE))
@@ -500,6 +503,7 @@ def build():
             'tip': None,
             'details': [],
             'dataNotes': r.get('dataNotes', []),
+            'origin': 'pdf',
             'sourcePages': r['pages'],
             'ingredients': [clean_ingredient(i) for i in r['ingredients']],
             'steps': [{'text': s, 'group': None} for s in r['steps']],
@@ -532,6 +536,7 @@ def build():
             'tip': None,
             'details': [],
             'dataNotes': note_list,
+            'origin': 'pdf',
             'sourcePages': r['pages'],
             'ingredients': [clean_ingredient(i) for i in r['ingredients']],
             'steps': [{'text': s, 'group': None} for s in r['steps']],
@@ -561,7 +566,40 @@ def build():
             'tip': r.get('tip'),
             'details': r.get('details', []),
             'dataNotes': r.get('dataNotes', []),
+            'origin': 'pdf',
             'sourcePages': r['pages'],
+            'ingredients': [clean_ingredient(i) for i in r['ingredients']],
+            'steps': [{'text': s['text'], 'group': s.get('group')} for s in r['steps']],
+        })
+
+    # --- Zone E (eigene Ergaenzungen): schliessen die Unterregionen auf je zehn Rezepte
+    for r in ZONE_E1 + ZONE_E2 + ZONE_E3:
+        rid = add_id(slugify(r['id']))
+        path = os.path.join(GEN_DIR, rid + '.jpg')
+        if not os.path.exists(path):
+            missing_photos.append((rid, r['title']))
+            continue
+        image = {'type': 'ai', 'slug': rid, 'file': rid + '.webp', 'source': 'ai'}
+        plan[rid] = image
+        recipes.append({
+            'id': rid,
+            'title': r['title'],
+            'collection': 'weltkueche',
+            'region': r['region'],
+            'category': r['category'],
+            'servings': r['servings'],
+            'servingsEstimated': bool(r.get('servingsEstimated', True)),
+            'servingsNote': r.get('servingsNote'),
+            'image': image['file'],
+            'imageSource': image['source'],
+            'description': r.get('description'),
+            'tip': r.get('tip'),
+            'details': r.get('details', []),
+            'dataNotes': r.get('dataNotes', []) + [
+                'Eigenes Rezept fuer Discophery, nicht in der PDF enthalten.'
+            ],
+            'origin': 'eigen',
+            'sourcePages': [],
             'ingredients': [clean_ingredient(i) for i in r['ingredients']],
             'steps': [{'text': s['text'], 'group': s.get('group')} for s in r['steps']],
         })

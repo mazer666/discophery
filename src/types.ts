@@ -34,6 +34,9 @@ export type RecipeCollection = 'einzelrezepte' | 'weltkueche' | 'us-klassiker';
 /** Herkunft des Rezeptfotos. */
 export type RecipeImageSource = 'pdf' | 'ai';
 
+/** Herkunft des Rezepts: 'pdf' = aus der PDF, 'eigen' = eigene Komposition. */
+export type RecipeOrigin = 'pdf' | 'eigen';
+
 /** Eine Zutat. amount ist null, wenn das Rezept keine Menge nennt. */
 export interface RecipeIngredient {
   amount: number | null;
@@ -74,6 +77,8 @@ export interface Recipe {
   details: RecipeDetail[];
   /** Hinweise zu Rekonstruktionen und Schätzungen aus der PDF. */
   dataNotes: string[];
+  /** Herkunft: 'pdf' aus der PDF, 'eigen' als eigene Komposition. */
+  origin: RecipeOrigin;
   sourcePages: number[];
   ingredients: RecipeIngredient[];
   steps: RecipeStep[];

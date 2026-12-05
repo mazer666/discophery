@@ -503,11 +503,10 @@ function renderDetailBody(): void {
     body.appendChild(noteBox('Hinweise zur Datenlage', recipe.dataNotes));
   }
 
-  body.appendChild(el(
-    'p',
-    'recipe-source',
-    'Quelle: Meine Rezeptsammlung 2026, Seite ' + recipe.sourcePages.join(', '),
-  ));
+  const sourceText = recipe.origin === 'eigen'
+    ? 'Quelle: eigene Rezeptsammlung (Discophery)'
+    : 'Quelle: Meine Rezeptsammlung 2026, Seite ' + recipe.sourcePages.join(', ');
+  body.appendChild(el('p', 'recipe-source', sourceText));
 }
 
 function changeServings(recipe: Recipe, value: number): void {

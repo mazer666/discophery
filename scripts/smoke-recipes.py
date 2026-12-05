@@ -31,6 +31,18 @@ with open(os.path.join(ROOT, 'public', 'data', 'recipes.json'), encoding='utf-8'
 TOTAL = len(DATA['recipes'])
 US = sum(1 for r in DATA['recipes'] if r['collection'] == 'us-klassiker')
 
+# Unterregionen, die auf je zehn Rezepte gebracht wurden.
+TARGET_CATEGORIES = [
+    'Benelux', 'Griechenland', 'Spanien', 'Großbritannien & Irland',
+    'Polen & Osteuropa', 'Türkei & östliches Mittelmeer', 'Ungarn',
+    'Österreich & Deutschland', 'Skandinavien', 'China & Hongkong',
+    'Indien & Südasien', 'Korea', 'Philippinen', 'Südostasien',
+]
+CATEGORY_COUNTS = {}
+for _r in DATA['recipes']:
+    if _r.get('category'):
+        CATEGORY_COUNTS[_r['category']] = CATEGORY_COUNTS.get(_r['category'], 0) + 1
+
 results = []
 console_errors = []
 page_errors = []
@@ -165,7 +177,25 @@ with sync_playwright() as p:
                      if 'recipe' in e.lower() or 'rezept' in e.lower()]
     check('Keine Konsolenfehler im Rezepte-Bereich', not recipe_errors, recipe_errors[:3])
 
+    # 12) Eigene Rezepte: Herkunft und Quellenzeile
+    own = [r for r in DATA['recipes'] if r.get('origin') == 'eigen']
+    check('Eigene Rezepte vorhanden', len(own) >= 100, len(own))
+    check('Eigene Rezepte ohne PDF-Seiten', all(not r['sourcePages'] for r in own))
+    if own:
+        page.goto(BASE + '#rezept/' + own[0]['id'])
+        page.wait_for_selector('#recipe-detail-backdrop.modal-backdrop--open')
+        page.wait_for_timeout(200)
+        source_text = page.inner_text('.recipe-source')
+        check('Quellenzeile eigener Rezepte',
+              'eigene Rezeptsammlung' in source_text, source_text)
+        page.keyboard.press('Escape')
+
     browser.close()
+
+# 13) Datenebene: Ziel zehn Rezepte je Unterregion
+for name in TARGET_CATEGORIES:
+    count = CATEGORY_COUNTS.get(name, 0)
+    check('Unterregion %s hat mindestens 10 Rezepte' % name, count >= 10, count)
 
 failed = [r for r in results if not r['ok']]
 print()
