@@ -433,25 +433,17 @@ export async function buildRecipePdf(options: RecipePdfOptions): Promise<Uint8Ar
     layout.move(blockHeight);
   });
 
-  // ── Herkunft und Hinweise zur Datenlage
+  // ── Herkunft
+  // Bewusst ohne die internen "Hinweise zur Datenlage": Die sind nur für die
+  // eigene Sammlung bestimmt und gehören nicht in ein PDF, das andere lesen.
   const sourceText =
     recipe.origin === 'eigen'
       ? 'Quelle: eigene Rezeptsammlung (Discophery)'
       : 'Quelle: Meine Rezeptsammlung 2026, Seite ' + recipe.sourcePages.join(', ');
-  const notes = recipe.dataNotes || [];
-  const noteLines: string[] = [];
-  for (const note of notes) {
-    for (const line of wrapText(note, fonts.regular, 8.5, CONTENT_W)) noteLines.push(line);
-  }
 
   layout.move(6);
-  layout.need(14 + noteLines.length * 11);
+  layout.need(14);
   drawText(layout.page, sourceText, MARGIN, layout.y, fonts.regular, 8.5, COLOR_FAINT);
-  layout.move(12);
-  for (const line of noteLines) {
-    drawText(layout.page, line, MARGIN, layout.y, fonts.regular, 8.5, COLOR_FAINT);
-    layout.move(11);
-  }
 
   // ── Fußzeile auf allen Seiten
   const total = layout.pages.length;
