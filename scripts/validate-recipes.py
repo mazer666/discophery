@@ -20,7 +20,10 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, 'public', 'data', 'recipes.json')
 IMAGES = os.path.join(ROOT, 'public', 'recipes')
 
-COLLECTIONS = {'einzelrezepte', 'weltkueche', 'us-klassiker'}
+COLLECTIONS = {
+    'einzelrezepte', 'europa', 'asien', 'afrika', 'naher-osten',
+    'lateinamerika', 'nordamerika', 'australien', 'klassiker', 'us-klassiker',
+}
 # Alle Fotos der App sind KI-generiert; PDF-Fotos sind bewusst ausgeschlossen.
 IMAGE_SOURCES = {'ai'}
 ORIGINS = {'pdf', 'eigen'}

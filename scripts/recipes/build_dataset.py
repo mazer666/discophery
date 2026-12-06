@@ -460,6 +460,26 @@ def strip_number(text):
     return re.sub(r'^\d+(?:\.\d+)*\.?\s*', '', text or '').strip()
 
 
+# Die Sammlung "Weltkueche" ist nach Regionen aufgeteilt, damit die Auswahl
+# in der App kleinteiliger ist.
+REGION_COLLECTIONS = {
+    'Europa': 'europa',
+    'Asien': 'asien',
+    'Afrika südlich der Sahara': 'afrika',
+    'Naher Osten & Nordafrika': 'naher-osten',
+    'Lateinamerika & Karibik': 'lateinamerika',
+    'Nordamerika': 'nordamerika',
+    'Australien & Ozeanien': 'australien',
+    'Internationale Klassiker': 'klassiker',
+}
+
+
+def collection_for(region):
+    """Leitet die Sammlung aus der Region ab."""
+    return REGION_COLLECTIONS.get(strip_number(region), 'klassiker')
+
+
+
 def build():
     repair_zone_b()
 
@@ -493,7 +513,7 @@ def build():
         recipes.append({
             'id': rid,
             'title': r['title'],
-            'collection': 'weltkueche',
+            'collection': collection_for(r['chapter']['top']),
             'region': strip_number(r['chapter']['top']),
             'category': strip_number(r['chapter']['sub']) or None,
             'servings': r['servings'],
@@ -586,7 +606,7 @@ def build():
         recipes.append({
             'id': rid,
             'title': r['title'],
-            'collection': 'weltkueche',
+            'collection': collection_for(r['region']),
             'region': r['region'],
             'category': r['category'],
             'servings': r['servings'],
@@ -638,12 +658,11 @@ def build():
         'version': 1,
         'generated': '2026-12-05',
         'source': 'Meine_Rezeptsammlung_2026.pdf',
-        'counts': {
-            'total': len(recipes),
-            'einzelrezepte': sum(1 for r in recipes if r['collection'] == 'einzelrezepte'),
-            'weltkueche': sum(1 for r in recipes if r['collection'] == 'weltkueche'),
-            'us-klassiker': sum(1 for r in recipes if r['collection'] == 'us-klassiker'),
-        },
+        'counts': dict(
+            [('total', len(recipes))]
+            + [(name, sum(1 for r in recipes if r['collection'] == name))
+               for name in sorted({r['collection'] for r in recipes})]
+        ),
         'recipes': recipes,
     }
     json.dump(out, open(OUT, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

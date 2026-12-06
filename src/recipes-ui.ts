@@ -660,9 +660,10 @@ function renderDetailBody(): void {
   body.appendChild(media);
 
   const chips = el('div', 'recipe-detail__chips');
-  // Die Sammlung nur zeigen, wenn sie nicht schon in der Region steht.
-  if (recipe.region !== COLLECTION_LABELS[recipe.collection]) {
-    chips.appendChild(el('span', 'recipe-badge', COLLECTION_LABELS[recipe.collection]));
+  // Die Sammlung nur zeigen, wenn sie nicht schon in Region oder Kategorie steht.
+  const collectionLabel = COLLECTION_LABELS[recipe.collection];
+  if (describeRecipe(recipe).indexOf(collectionLabel) === -1) {
+    chips.appendChild(el('span', 'recipe-badge', collectionLabel));
   }
   chips.appendChild(el('span', 'recipe-badge', describeRecipe(recipe)));
   if (recipe.imageSource === 'ai') {

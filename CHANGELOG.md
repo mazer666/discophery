@@ -22,6 +22,10 @@ Alle nennenswerten Änderungen an diesem Projekt werden in dieser Datei dokument
 - **Technik:** pdf-lib und @pdf-lib/fontkit werden erst beim Klick auf „Als PDF speichern" geladen (dynamischer Import), das Haupt-Bundle bleibt klein. Das Service-Worker-Plugin nimmt die Schrifdateien jetzt in die Pre-Cache-Liste auf, damit die PDF-Funktion auch offline funktioniert.
 - **Tests:** Der Browser-Smoke-Test prüft Aktionsleiste, Teilen-Menü und erzeugt ein PDF (Signatur und Dateigröße).
 
+### Auswahl der Rezepte verfeinert
+- **„Weltküche" ist aufgeteilt:** Statt einer Sammlung gibt es jetzt Europa (113), Asien (60), Nordamerika (63), Lateinamerika (29), Australien (16), Afrika (14), Naher Osten (5) und Klassiker (4). Einzelrezepte und US-Klassiker bleiben unverändert.
+- **Im Detailansicht** entfällt das überflüssige Sammlungs-Abzeichen, wenn die Region die Sammlung bereits benennt.
+
 ### Rezepte erweitert und umformuliert
 - **+35 Rezepte:** 10 aus Mittel- und Südamerika, 10 aus Afrika (5 West-, 5 Ostafrika), 10 aus Australien und Neuseeland, 5 aus Hawaii. Damit: Südamerika 18, Australien & Neuseeland 16, Hawaii 15, Westafrika 8, Ostafrika 6.
 - **Alle 140 eigenen Rezepte umformuliert** — nach dem Vorbild „Süß-saures Schweinefleisch“: jeder Schritt beginnt mit einem kurzen Thema („Saucenmischung vorbereiten: …“), danach fließender Text mit Mengen im Satz und Begründungen; 731 Schritte, einheitlicher Stil.

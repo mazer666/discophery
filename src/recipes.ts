@@ -20,12 +20,30 @@ import type {
 /** Anzeigenamen der Sammlungen. */
 export const COLLECTION_LABELS: Record<RecipeCollection, string> = {
   einzelrezepte: 'Einzelrezepte',
-  weltkueche: 'Weltküche',
+  europa: 'Europa',
+  asien: 'Asien',
+  afrika: 'Afrika',
+  'naher-osten': 'Naher Osten',
+  lateinamerika: 'Lateinamerika',
+  nordamerika: 'Nordamerika',
+  australien: 'Australien',
+  klassiker: 'Klassiker',
   'us-klassiker': 'US-Klassiker',
 };
 
 /** Reihenfolge der Sammlungen in der Liste. */
-export const COLLECTION_ORDER: RecipeCollection[] = ['einzelrezepte', 'weltkueche', 'us-klassiker'];
+export const COLLECTION_ORDER: RecipeCollection[] = [
+  'einzelrezepte',
+  'europa',
+  'asien',
+  'afrika',
+  'naher-osten',
+  'lateinamerika',
+  'nordamerika',
+  'australien',
+  'klassiker',
+  'us-klassiker',
+];
 
 /** Einheiten, die als Gewicht oder Volumen gerundet werden. */
 const MEASURE_UNITS = ['g', 'kg', 'ml', 'l', 'cm', 'mm'];

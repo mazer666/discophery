@@ -29,7 +29,17 @@ export interface DiscopheryArticle {
 // ── Rezepte ──────────────────────────────────────────────────────────────────
 
 /** Sammlung, aus der ein Rezept stammt. */
-export type RecipeCollection = 'einzelrezepte' | 'weltkueche' | 'us-klassiker';
+export type RecipeCollection =
+  | 'einzelrezepte'
+  | 'europa'
+  | 'asien'
+  | 'afrika'
+  | 'naher-osten'
+  | 'lateinamerika'
+  | 'nordamerika'
+  | 'australien'
+  | 'klassiker'
+  | 'us-klassiker';
 
 /** Herkunft des Rezeptfotos. */
 export type RecipeImageSource = 'pdf' | 'ai';

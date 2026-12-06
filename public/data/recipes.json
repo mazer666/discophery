@@ -4,15 +4,22 @@
  "source": "Meine_Rezeptsammlung_2026.pdf",
  "counts": {
   "total": 357,
+  "afrika": 14,
+  "asien": 60,
+  "australien": 16,
   "einzelrezepte": 13,
-  "weltkueche": 304,
+  "europa": 113,
+  "klassiker": 4,
+  "lateinamerika": 29,
+  "naher-osten": 5,
+  "nordamerika": 63,
   "us-klassiker": 40
  },
  "recipes": [
   {
    "id": "schwarzwaelder-kirschtorte",
    "title": "Schwarzwälder Kirschtorte",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Österreich & Deutschland",
    "servings": 2,
@@ -116,7 +123,7 @@
   {
    "id": "wiener-schnitzel",
    "title": "Wiener Schnitzel",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Österreich & Deutschland",
    "servings": 2,
@@ -208,7 +215,7 @@
   {
    "id": "austern-mit-schalottenvinaigrette",
    "title": "Austern mit Schalottenvinaigrette",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Frankreich",
    "servings": 2,
@@ -284,7 +291,7 @@
   {
    "id": "blaetterteigpastetchen",
    "title": "Blätterteigpastetchen",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Frankreich",
    "servings": 2,
@@ -384,7 +391,7 @@
   {
    "id": "buttercroissants",
    "title": "Buttercroissants",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Frankreich",
    "servings": 2,
@@ -432,7 +439,7 @@
   {
    "id": "creme-brulee",
    "title": "Crème Brûlée",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Frankreich",
    "servings": 2,
@@ -508,7 +515,7 @@
   {
    "id": "entenconfit",
    "title": "Entenconfit",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Frankreich",
    "servings": 2,
@@ -584,7 +591,7 @@
   {
    "id": "franzoesische-macarons",
    "title": "Französische Macarons",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Frankreich",
    "servings": 2,
@@ -668,7 +675,7 @@
   {
    "id": "franzoesische-zwiebelsuppe",
    "title": "Französische Zwiebelsuppe",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Frankreich",
    "servings": 2,
@@ -768,7 +775,7 @@
   {
    "id": "nussnougat",
    "title": "Nussnougat",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Frankreich",
    "servings": 2,
@@ -852,7 +859,7 @@
   {
    "id": "quiche-lorraine",
    "title": "Quiche Lorraine",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Frankreich",
    "servings": 2,
@@ -960,7 +967,7 @@
   {
    "id": "schoko-eclairs",
    "title": "Schoko-Eclairs",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Frankreich",
    "servings": 2,
@@ -1068,7 +1075,7 @@
   {
    "id": "fettuccine-alfredo",
    "title": "Fettuccine Alfredo",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Italien",
    "servings": 2,
@@ -1144,7 +1151,7 @@
   {
    "id": "fleischbaellchen",
    "title": "Fleischbällchen",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Italien",
    "servings": 2,
@@ -1248,7 +1255,7 @@
   {
    "id": "kartoffel-gnocchi",
    "title": "Kartoffel-Gnocchi",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Italien",
    "servings": 2,
@@ -1332,7 +1339,7 @@
   {
    "id": "knoblauchbrot",
    "title": "Knoblauchbrot",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Italien",
    "servings": 2,
@@ -1404,7 +1411,7 @@
   {
    "id": "lasagne",
    "title": "Lasagne",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Italien",
    "servings": 2,
@@ -1512,7 +1519,7 @@
   {
    "id": "pasta-mit-basilikumpesto",
    "title": "Pasta mit Basilikumpesto",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Italien",
    "servings": 2,
@@ -1604,7 +1611,7 @@
   {
    "id": "pizza-margherita",
    "title": "Pizza Margherita",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Italien",
    "servings": 2,
@@ -1688,7 +1695,7 @@
   {
    "id": "spaghetti-bolognese",
    "title": "Spaghetti Bolognese",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Italien",
    "servings": 2,
@@ -1796,7 +1803,7 @@
   {
    "id": "spaghetti-carbonara",
    "title": "Spaghetti Carbonara",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Italien",
    "servings": 2,
@@ -1892,7 +1899,7 @@
   {
    "id": "tiramisu",
    "title": "Tiramisu",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Italien",
    "servings": 2,
@@ -1984,7 +1991,7 @@
   {
    "id": "tomaten-bruschetta",
    "title": "Tomaten-Bruschetta",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Italien",
    "servings": 2,
@@ -2072,7 +2079,7 @@
   {
    "id": "ueberbackene-ziti",
    "title": "Überbackene Ziti",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Italien",
    "servings": 2,
@@ -2152,7 +2159,7 @@
   {
    "id": "churros",
    "title": "Churros",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Spanien",
    "servings": 2,
@@ -2248,7 +2255,7 @@
   {
    "id": "paella-mit-huhn-und-garnelen",
    "title": "Paella mit Huhn und Garnelen",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Spanien",
    "servings": 2,
@@ -2364,7 +2371,7 @@
   {
    "id": "griechische-kritharaki-mit-calamaretti-in-tomaten-weisswein-sauce",
    "title": "Griechische Kritharaki mit Calamaretti in Tomaten-Weißwein-Sauce",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Griechenland",
    "servings": 2,
@@ -2496,7 +2503,7 @@
   {
    "id": "griechische-moussaka",
    "title": "Griechische Moussaka",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Griechenland",
    "servings": 2,
@@ -2604,7 +2611,7 @@
   {
    "id": "joghurt-mit-honig-und-nuessen",
    "title": "Joghurt mit Honig und Nüssen",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Griechenland",
    "servings": 2,
@@ -2672,7 +2679,7 @@
   {
    "id": "ungarisches-gulasch",
    "title": "Ungarisches Gulasch",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Ungarn",
    "servings": 2,
@@ -2829,7 +2836,7 @@
   {
    "id": "fish-and-chips",
    "title": "Fish and Chips",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Großbritannien & Irland",
    "servings": 2,
@@ -2917,7 +2924,7 @@
   {
    "id": "pierogi-mit-erdaepfeln-und-topfen",
    "title": "Pierogi mit Erdäpfeln und Topfen",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Polen & Osteuropa",
    "servings": 2,
@@ -3025,7 +3032,7 @@
   {
    "id": "baklava",
    "title": "Baklava",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Türkei & östliches Mittelmeer",
    "servings": 2,
@@ -3117,7 +3124,7 @@
   {
    "id": "doener-kebab",
    "title": "Döner-Kebab",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Türkei & östliches Mittelmeer",
    "servings": 2,
@@ -3229,7 +3236,7 @@
   {
    "id": "iskender-kebab",
    "title": "İskender-Kebab",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Türkei & östliches Mittelmeer",
    "servings": 2,
@@ -3321,7 +3328,7 @@
   {
    "id": "waffeln",
    "title": "Waffeln",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Benelux",
    "servings": 2,
@@ -3413,7 +3420,7 @@
   {
    "id": "connecticut-pizza-mit-muscheln",
    "title": "Connecticut-Pizza mit Muscheln",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "USA – Nordosten",
    "servings": 2,
@@ -3513,7 +3520,7 @@
   {
    "id": "florida-limettentort",
    "title": "Florida-Limettentort",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "USA – Nordosten",
    "servings": 2,
@@ -3605,7 +3612,7 @@
   {
    "id": "las-vegas-shrimp-cocktail",
    "title": "Las-Vegas-Shrimp-Cocktail",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "USA – Nordosten",
    "servings": 2,
@@ -3719,7 +3726,7 @@
   {
    "id": "maine-hummerweckerl",
    "title": "Maine-Hummerweckerl",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "USA – Nordosten",
    "servings": 2,
@@ -3827,7 +3834,7 @@
   {
    "id": "maryland-krabbenlaibchen",
    "title": "Maryland-Krabbenlaibchen",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "USA – Nordosten",
    "servings": 2,
@@ -3949,7 +3956,7 @@
   {
    "id": "massachusetts-muschelsuppe",
    "title": "Massachusetts-Muschelsuppe",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "USA – Nordosten",
    "servings": 2,
@@ -4083,7 +4090,7 @@
   {
    "id": "new-hampshire-apfelmost-donuts",
    "title": "New-Hampshire-Apfelmost-Donuts",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "USA – Nordosten",
    "servings": 2,
@@ -4193,7 +4200,7 @@
   {
    "id": "new-york-bagels",
    "title": "New-York-Bagels",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "USA – Nordosten",
    "servings": 2,
@@ -4284,7 +4291,7 @@
   {
    "id": "new-york-cheesecake",
    "title": "New-York-Cheesecake",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "USA – Nordosten",
    "servings": 2,
@@ -4387,7 +4394,7 @@
   {
    "id": "new-york-pizza",
    "title": "New-York-Pizza",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "USA – Nordosten",
    "servings": 2,
@@ -4477,7 +4484,7 @@
   {
    "id": "philadelphia-cheesesteak",
    "title": "Philadelphia-Cheesesteak",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "USA – Nordosten",
    "servings": 2,
@@ -4575,7 +4582,7 @@
   {
    "id": "west-virginia-salamirolle",
    "title": "West-Virginia-Salamirolle",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "USA – Nordosten",
    "servings": 2,
@@ -4670,7 +4677,7 @@
   {
    "id": "alabama-bananenpudding",
    "title": "Alabama-Bananenpudding",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "USA – Süden",
    "servings": 2,
@@ -4757,7 +4764,7 @@
   {
    "id": "amerikanisches-maisbrot",
    "title": "Amerikanisches Maisbrot",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "USA – Süden",
    "servings": 2,
@@ -4857,7 +4864,7 @@
   {
    "id": "arkansas-wels-nach-suedstaatenart",
    "title": "Arkansas-Wels nach Südstaatenart",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "USA – Süden",
    "servings": 2,
@@ -4965,7 +4972,7 @@
   {
    "id": "buttermilch-biscuits-mit-wurstgravy",
    "title": "Buttermilch-Biscuits mit Wurstgravy",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "USA – Süden",
    "servings": 2,
@@ -5071,7 +5078,7 @@
   {
    "id": "georgia-pfirsich-cobbler",
    "title": "Georgia-Pfirsich-Cobbler",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "USA – Süden",
    "servings": 2,
@@ -5179,7 +5186,7 @@
   {
    "id": "huhn-mit-waffeln",
    "title": "Huhn mit Waffeln",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "USA – Süden",
    "servings": 2,
@@ -5313,7 +5320,7 @@
   {
    "id": "kentucky-fried-chicken",
    "title": "Kentucky Fried Chicken",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "USA – Süden",
    "servings": 2,
@@ -5417,7 +5424,7 @@
   {
    "id": "louisiana-gumbo",
    "title": "Louisiana-Gumbo",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "USA – Süden",
    "servings": 2,
@@ -5549,7 +5556,7 @@
   {
    "id": "mississippi-mud-pie",
    "title": "Mississippi-Mud-Pie",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "USA – Süden",
    "servings": 2,
@@ -5643,7 +5650,7 @@
   {
    "id": "south-carolina-garnelen-mit-maisgriess",
    "title": "South-Carolina-Garnelen mit Maisgrieß",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "USA – Süden",
    "servings": 2,
@@ -5761,7 +5768,7 @@
   {
    "id": "suesskartoffel-pie",
    "title": "Süßkartoffel-Pie",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "USA – Süden",
    "servings": 2,
@@ -5877,7 +5884,7 @@
   {
    "id": "tennessee-nashville-hot-chicken",
    "title": "Tennessee-Nashville-Hot-Chicken",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "USA – Süden",
    "servings": 2,
@@ -5993,7 +6000,7 @@
   {
    "id": "texas-rinderbrust",
    "title": "Texas-Rinderbrust",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "USA – Süden",
    "servings": 2,
@@ -6085,7 +6092,7 @@
   {
    "id": "chicagoer-deep-dish-pizza",
    "title": "Chicagoer Deep-Dish-Pizza",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "USA – Midwest",
    "servings": 2,
@@ -6203,7 +6210,7 @@
   {
    "id": "frittierte-kaesewuerfel",
    "title": "Frittierte Käsewürfel",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "USA – Midwest",
    "servings": 2,
@@ -6287,7 +6294,7 @@
   {
    "id": "indiana-schweinefleisch-sandwich",
    "title": "Indiana-Schweinefleisch-Sandwich",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "USA – Midwest",
    "servings": 2,
@@ -6409,7 +6416,7 @@
   {
    "id": "michigan-coney-dogs",
    "title": "Michigan-Coney-Dogs",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "USA – Midwest",
    "servings": 2,
@@ -6521,7 +6528,7 @@
   {
    "id": "missouri-burnt-ends",
    "title": "Missouri-Burnt-Ends",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "USA – Midwest",
    "servings": 2,
@@ -6609,7 +6616,7 @@
   {
    "id": "hawaiianischer-thunfisch-mit-sesam",
    "title": "Hawaiianischer Thunfisch mit Sesam",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "USA – Westen & Hawaii",
    "servings": 2,
@@ -6691,7 +6698,7 @@
   {
    "id": "alaska-koenigslachs",
    "title": "Alaska-Königslachs",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "USA – Westen & Hawaii",
    "servings": 2,
@@ -6793,7 +6800,7 @@
   {
    "id": "arizona-chimichangas",
    "title": "Arizona-Chimichangas",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "USA – Westen & Hawaii",
    "servings": 2,
@@ -6901,7 +6908,7 @@
   {
    "id": "colorado-palisade-pfirsich-pie",
    "title": "Colorado-Palisade-Pfirsich-Pie",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "USA – Westen & Hawaii",
    "servings": 2,
@@ -7005,7 +7012,7 @@
   {
    "id": "hawaiianische-poke-bowl",
    "title": "Hawaiianische Poke-Bowl",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "USA – Westen & Hawaii",
    "servings": 2,
@@ -7128,7 +7135,7 @@
   {
    "id": "kalifornischer-avocado-toast",
    "title": "Kalifornischer Avocado-Toast",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "USA – Westen & Hawaii",
    "servings": 2,
@@ -7228,7 +7235,7 @@
   {
    "id": "montana-huckleberry-pie",
    "title": "Montana-Huckleberry-Pie",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "USA – Westen & Hawaii",
    "servings": 2,
@@ -7328,7 +7335,7 @@
   {
    "id": "new-mexico-enchiladas-mit-gruener-chili",
    "title": "New-Mexico-Enchiladas mit grüner Chili",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "USA – Westen & Hawaii",
    "servings": 2,
@@ -7416,7 +7423,7 @@
   {
    "id": "oregon-marionberry-pie",
    "title": "Oregon-Marionberry-Pie",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "USA – Westen & Hawaii",
    "servings": 2,
@@ -7512,7 +7519,7 @@
   {
    "id": "utah-funeral-potatoes",
    "title": "Utah-Funeral-Potatoes",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "USA – Westen & Hawaii",
    "servings": 2,
@@ -7620,7 +7627,7 @@
   {
    "id": "amerikanische-pancakes",
    "title": "Amerikanische Pancakes",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "USA – Klassiker",
    "servings": 2,
@@ -7720,7 +7727,7 @@
   {
    "id": "amerikanischer-eisbecher",
    "title": "Amerikanischer Eisbecher",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "USA – Klassiker",
    "servings": 2,
@@ -7788,7 +7795,7 @@
   {
    "id": "cheeseburger",
    "title": "Cheeseburger",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "USA – Klassiker",
    "servings": 2,
@@ -7908,7 +7915,7 @@
   {
    "id": "eier-benedict",
    "title": "Eier Benedict",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "USA – Klassiker",
    "servings": 2,
@@ -8008,7 +8015,7 @@
   {
    "id": "erdbeer-shortcake",
    "title": "Erdbeer-Shortcake",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "USA – Klassiker",
    "servings": 2,
@@ -8108,7 +8115,7 @@
   {
    "id": "gestuerzter-ananaskuchen",
    "title": "Gestürzter Ananaskuchen",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "USA – Klassiker",
    "servings": 2,
@@ -8216,7 +8223,7 @@
   {
    "id": "huehnernuggets",
    "title": "Hühnernuggets",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "USA – Klassiker",
    "servings": 2,
@@ -8312,7 +8319,7 @@
   {
    "id": "klassischer-hamburger",
    "title": "Klassischer Hamburger",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "USA – Klassiker",
    "servings": 2,
@@ -8424,7 +8431,7 @@
   {
    "id": "macaroni-and-cheese",
    "title": "Macaroni and Cheese",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "USA – Klassiker",
    "servings": 2,
@@ -8524,7 +8531,7 @@
   {
    "id": "mozzarella-sticks",
    "title": "Mozzarella-Sticks",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "USA – Klassiker",
    "servings": 2,
@@ -8616,7 +8623,7 @@
   {
    "id": "red-velvet-kuchen",
    "title": "Red-Velvet-Kuchen",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "USA – Klassiker",
    "servings": 2,
@@ -8736,7 +8743,7 @@
   {
    "id": "ribeye-steak",
    "title": "Ribeye-Steak",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "USA – Klassiker",
    "servings": 2,
@@ -8828,7 +8835,7 @@
   {
    "id": "schoko-cookies",
    "title": "Schoko-Cookies",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "USA – Klassiker",
    "servings": 2,
@@ -8928,7 +8935,7 @@
   {
    "id": "schweinskoteletts",
    "title": "Schweinskoteletts",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "USA – Klassiker",
    "servings": 2,
@@ -9020,7 +9027,7 @@
   {
    "id": "thunfischsalat-sandwich",
    "title": "Thunfischsalat-Sandwich",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "USA – Klassiker",
    "servings": 2,
@@ -9116,7 +9123,7 @@
   {
    "id": "zwiebelringe",
    "title": "Zwiebelringe",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "USA – Klassiker",
    "servings": 2,
@@ -9204,7 +9211,7 @@
   {
    "id": "kanadische-fleischpastete",
    "title": "Kanadische Fleischpastete",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "Kanada",
    "servings": 2,
@@ -9320,7 +9327,7 @@
   {
    "id": "kanadische-poutine",
    "title": "Kanadische Poutine",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "Kanada",
    "servings": 2,
@@ -9412,7 +9419,7 @@
   {
    "id": "burrito-mit-rind-und-bohnen",
    "title": "Burrito mit Rind und Bohnen",
-   "collection": "weltkueche",
+   "collection": "lateinamerika",
    "region": "Lateinamerika & Karibik",
    "category": "Mexiko",
    "servings": 2,
@@ -9508,7 +9515,7 @@
   {
    "id": "chilaquiles",
    "title": "Chilaquiles",
-   "collection": "weltkueche",
+   "collection": "lateinamerika",
    "region": "Lateinamerika & Karibik",
    "category": "Mexiko",
    "servings": 2,
@@ -9596,7 +9603,7 @@
   {
    "id": "enchiladas-mit-huhn",
    "title": "Enchiladas mit Huhn",
-   "collection": "weltkueche",
+   "collection": "lateinamerika",
    "region": "Lateinamerika & Karibik",
    "category": "Mexiko",
    "servings": 2,
@@ -9684,7 +9691,7 @@
   {
    "id": "huevos-rancheros",
    "title": "Huevos Rancheros",
-   "collection": "weltkueche",
+   "collection": "lateinamerika",
    "region": "Lateinamerika & Karibik",
    "category": "Mexiko",
    "servings": 2,
@@ -9780,7 +9787,7 @@
   {
    "id": "huhn-mit-mole-poblano",
    "title": "Huhn mit Mole Poblano",
-   "collection": "weltkueche",
+   "collection": "lateinamerika",
    "region": "Lateinamerika & Karibik",
    "category": "Mexiko",
    "servings": 2,
@@ -9896,7 +9903,7 @@
   {
    "id": "kaese-quesadillas",
    "title": "Käse-Quesadillas",
-   "collection": "weltkueche",
+   "collection": "lateinamerika",
    "region": "Lateinamerika & Karibik",
    "category": "Mexiko",
    "servings": 2,
@@ -9976,7 +9983,7 @@
   {
    "id": "tacos-al-pastor",
    "title": "Tacos al Pastor",
-   "collection": "weltkueche",
+   "collection": "lateinamerika",
    "region": "Lateinamerika & Karibik",
    "category": "Mexiko",
    "servings": 2,
@@ -10068,7 +10075,7 @@
   {
    "id": "tacos-mit-rind",
    "title": "Tacos mit Rind",
-   "collection": "weltkueche",
+   "collection": "lateinamerika",
    "region": "Lateinamerika & Karibik",
    "category": "Mexiko",
    "servings": 2,
@@ -10176,7 +10183,7 @@
   {
    "id": "tres-leches-kuchen",
    "title": "Tres-Leches-Kuchen",
-   "collection": "weltkueche",
+   "collection": "lateinamerika",
    "region": "Lateinamerika & Karibik",
    "category": "Mexiko",
    "servings": 2,
@@ -10280,7 +10287,7 @@
   {
    "id": "ueberbackene-nachos",
    "title": "Überbackene Nachos",
-   "collection": "weltkueche",
+   "collection": "lateinamerika",
    "region": "Lateinamerika & Karibik",
    "category": "Mexiko",
    "servings": 2,
@@ -10376,7 +10383,7 @@
   {
    "id": "jamaikanisches-jerk-huhn",
    "title": "Jamaikanisches Jerk-Huhn",
-   "collection": "weltkueche",
+   "collection": "lateinamerika",
    "region": "Lateinamerika & Karibik",
    "category": "Karibik",
    "servings": 2,
@@ -10488,7 +10495,7 @@
   {
    "id": "alfajores-mit-dulce-de-leche",
    "title": "Alfajores mit Dulce de Leche",
-   "collection": "weltkueche",
+   "collection": "lateinamerika",
    "region": "Lateinamerika & Karibik",
    "category": "Mittel- & Südamerika",
    "servings": 2,
@@ -10596,7 +10603,7 @@
   {
    "id": "acai-bowl",
    "title": "Açaí-Bowl",
-   "collection": "weltkueche",
+   "collection": "lateinamerika",
    "region": "Lateinamerika & Karibik",
    "category": "Mittel- & Südamerika",
    "servings": 2,
@@ -10684,7 +10691,7 @@
   {
    "id": "arepas-mit-huhn-und-avocado",
    "title": "Arepas mit Huhn und Avocado",
-   "collection": "weltkueche",
+   "collection": "lateinamerika",
    "region": "Lateinamerika & Karibik",
    "category": "Mittel- & Südamerika",
    "servings": 2,
@@ -10782,7 +10789,7 @@
   {
    "id": "argentinisches-asado",
    "title": "Argentinisches Asado",
-   "collection": "weltkueche",
+   "collection": "lateinamerika",
    "region": "Lateinamerika & Karibik",
    "category": "Mittel- & Südamerika",
    "servings": 2,
@@ -10880,7 +10887,7 @@
   {
    "id": "brasilianische-feijoada",
    "title": "Brasilianische Feijoada",
-   "collection": "weltkueche",
+   "collection": "lateinamerika",
    "region": "Lateinamerika & Karibik",
    "category": "Mittel- & Südamerika",
    "servings": 2,
@@ -10980,7 +10987,7 @@
   {
    "id": "ceviche",
    "title": "Ceviche",
-   "collection": "weltkueche",
+   "collection": "lateinamerika",
    "region": "Lateinamerika & Karibik",
    "category": "Mittel- & Südamerika",
    "servings": 2,
@@ -11072,7 +11079,7 @@
   {
    "id": "empanadas-mit-rind",
    "title": "Empanadas mit Rind",
-   "collection": "weltkueche",
+   "collection": "lateinamerika",
    "region": "Lateinamerika & Karibik",
    "category": "Mittel- & Südamerika",
    "servings": 2,
@@ -11180,7 +11187,7 @@
   {
    "id": "milanesa",
    "title": "Milanesa",
-   "collection": "weltkueche",
+   "collection": "lateinamerika",
    "region": "Lateinamerika & Karibik",
    "category": "Mittel- & Südamerika",
    "servings": 2,
@@ -11288,7 +11295,7 @@
   {
    "id": "asiatischer-feuertopf",
    "title": "Asiatischer Feuertopf",
-   "collection": "weltkueche",
+   "collection": "asien",
    "region": "Asien",
    "category": "China & Hongkong",
    "servings": 2,
@@ -11388,7 +11395,7 @@
   {
    "id": "chinesische-jiaozi-teigtaschen",
    "title": "Chinesische Jiaozi-Teigtaschen",
-   "collection": "weltkueche",
+   "collection": "asien",
    "region": "Asien",
    "category": "China & Hongkong",
    "servings": 2,
@@ -11480,7 +11487,7 @@
   {
    "id": "garnelen-mit-xo-sauce",
    "title": "Garnelen mit XO-Sauce",
-   "collection": "weltkueche",
+   "collection": "asien",
    "region": "Asien",
    "category": "China & Hongkong",
    "servings": 2,
@@ -11576,7 +11583,7 @@
   {
    "id": "mapo-tofu",
    "title": "Mapo Tofu",
-   "collection": "weltkueche",
+   "collection": "asien",
    "region": "Asien",
    "category": "China & Hongkong",
    "servings": 2,
@@ -11684,7 +11691,7 @@
   {
    "id": "wontons-in-bruehe",
    "title": "Wontons in Brühe",
-   "collection": "weltkueche",
+   "collection": "asien",
    "region": "Asien",
    "category": "China & Hongkong",
    "servings": 2,
@@ -11776,7 +11783,7 @@
   {
    "id": "xiaolongbao-suppenteigtaschen",
    "title": "Xiaolongbao-Suppenteigtaschen",
-   "collection": "weltkueche",
+   "collection": "asien",
    "region": "Asien",
    "category": "China & Hongkong",
    "servings": 2,
@@ -11860,7 +11867,7 @@
   {
    "id": "daifuku-mochi",
    "title": "Daifuku-Mochi",
-   "collection": "weltkueche",
+   "collection": "asien",
    "region": "Asien",
    "category": "Japan",
    "servings": 2,
@@ -11932,7 +11939,7 @@
   {
    "id": "gebratene-yakisoba-nudeln",
    "title": "Gebratene Yakisoba-Nudeln",
-   "collection": "weltkueche",
+   "collection": "asien",
    "region": "Asien",
    "category": "Japan",
    "servings": 2,
@@ -12036,7 +12043,7 @@
   {
    "id": "gegrillter-aal-mit-suesser-sojasauce",
    "title": "Gegrillter Aal mit süßer Sojasauce",
-   "collection": "weltkueche",
+   "collection": "asien",
    "region": "Asien",
    "category": "Japan",
    "servings": 2,
@@ -12120,7 +12127,7 @@
   {
    "id": "japanisches-katsu-schnitzel",
    "title": "Japanisches Katsu-Schnitzel",
-   "collection": "weltkueche",
+   "collection": "asien",
    "region": "Asien",
    "category": "Japan",
    "servings": 2,
@@ -12228,7 +12235,7 @@
   {
    "id": "kalte-zaru-soba",
    "title": "Kalte Zaru-Soba",
-   "collection": "weltkueche",
+   "collection": "asien",
    "region": "Asien",
    "category": "Japan",
    "servings": 2,
@@ -12320,7 +12327,7 @@
   {
    "id": "ramen-nudelsuppe",
    "title": "Ramen-Nudelsuppe",
-   "collection": "weltkueche",
+   "collection": "asien",
    "region": "Asien",
    "category": "Japan",
    "servings": 2,
@@ -12420,7 +12427,7 @@
   {
    "id": "sashimi-auswahl",
    "title": "Sashimi-Auswahl",
-   "collection": "weltkueche",
+   "collection": "asien",
    "region": "Asien",
    "category": "Japan",
    "servings": 2,
@@ -12496,7 +12503,7 @@
   {
    "id": "sushi-maki",
    "title": "Sushi-Maki",
-   "collection": "weltkueche",
+   "collection": "asien",
    "region": "Asien",
    "category": "Japan",
    "servings": 2,
@@ -12604,7 +12611,7 @@
   {
    "id": "udon-nudelsuppe",
    "title": "Udon-Nudelsuppe",
-   "collection": "weltkueche",
+   "collection": "asien",
    "region": "Asien",
    "category": "Japan",
    "servings": 2,
@@ -12692,7 +12699,7 @@
   {
    "id": "yuzu-eis",
    "title": "Yuzu-Eis",
-   "collection": "weltkueche",
+   "collection": "asien",
    "region": "Asien",
    "category": "Japan",
    "servings": 2,
@@ -12772,7 +12779,7 @@
   {
    "id": "einfaches-chinakohl-kimchi",
    "title": "Einfaches Chinakohl-Kimchi",
-   "collection": "weltkueche",
+   "collection": "asien",
    "region": "Asien",
    "category": "Korea",
    "servings": 2,
@@ -12876,7 +12883,7 @@
   {
    "id": "koreanische-bibimbap-schuessel",
    "title": "Koreanische Bibimbap-Schüssel",
-   "collection": "weltkueche",
+   "collection": "asien",
    "region": "Asien",
    "category": "Korea",
    "servings": 2,
@@ -12992,7 +12999,7 @@
   {
    "id": "koreanische-glasnudeln-japchae",
    "title": "Koreanische Glasnudeln Japchae",
-   "collection": "weltkueche",
+   "collection": "asien",
    "region": "Asien",
    "category": "Korea",
    "servings": 2,
@@ -13096,7 +13103,7 @@
   {
    "id": "drachenfrucht-mit-limette",
    "title": "Drachenfrucht mit Limette",
-   "collection": "weltkueche",
+   "collection": "asien",
    "region": "Asien",
    "category": "Südostasien",
    "servings": 2,
@@ -13168,7 +13175,7 @@
   {
    "id": "mango-klebreis",
    "title": "Mango-Klebreis",
-   "collection": "weltkueche",
+   "collection": "asien",
    "region": "Asien",
    "category": "Südostasien",
    "servings": 2,
@@ -13252,7 +13259,7 @@
   {
    "id": "pad-see-ew",
    "title": "Pad See Ew",
-   "collection": "weltkueche",
+   "collection": "asien",
    "region": "Asien",
    "category": "Südostasien",
    "servings": 2,
@@ -13348,7 +13355,7 @@
   {
    "id": "vietnamesisches-banh-mi",
    "title": "Vietnamesisches Bánh Mì",
-   "collection": "weltkueche",
+   "collection": "asien",
    "region": "Asien",
    "category": "Südostasien",
    "servings": 2,
@@ -13472,7 +13479,7 @@
   {
    "id": "goanesisches-huehner-xacuti",
    "title": "Goanesisches Hühner-Xacuti",
-   "collection": "weltkueche",
+   "collection": "asien",
    "region": "Asien",
    "category": "Indien & Südasien",
    "servings": 2,
@@ -13592,7 +13599,7 @@
   {
    "id": "gulab-jamun",
    "title": "Gulab Jamun",
-   "collection": "weltkueche",
+   "collection": "asien",
    "region": "Asien",
    "category": "Indien & Südasien",
    "servings": 2,
@@ -13704,7 +13711,7 @@
   {
    "id": "huehner-vindaloo",
    "title": "Hühner-Vindaloo",
-   "collection": "weltkueche",
+   "collection": "asien",
    "region": "Asien",
    "category": "Indien & Südasien",
    "servings": 2,
@@ -13828,7 +13835,7 @@
   {
    "id": "mildes-butter-chicken",
    "title": "Mildes Butter Chicken",
-   "collection": "weltkueche",
+   "collection": "asien",
    "region": "Asien",
    "category": "Indien & Südasien",
    "servings": 2,
@@ -13932,7 +13939,7 @@
   {
    "id": "mildes-huehner-biryani",
    "title": "Mildes Hühner-Biryani",
-   "collection": "weltkueche",
+   "collection": "asien",
    "region": "Asien",
    "category": "Indien & Südasien",
    "servings": 2,
@@ -14044,7 +14051,7 @@
   {
    "id": "mildes-huehner-korma",
    "title": "Mildes Hühner-Korma",
-   "collection": "weltkueche",
+   "collection": "asien",
    "region": "Asien",
    "category": "Indien & Südasien",
    "servings": 2,
@@ -14160,7 +14167,7 @@
   {
    "id": "philippinische-lumpia",
    "title": "Philippinische Lumpia",
-   "collection": "weltkueche",
+   "collection": "asien",
    "region": "Asien",
    "category": "Philippinen",
    "servings": 2,
@@ -14252,7 +14259,7 @@
   {
    "id": "philippinisches-halo-halo",
    "title": "Philippinisches Halo-Halo",
-   "collection": "weltkueche",
+   "collection": "asien",
    "region": "Asien",
    "category": "Philippinen",
    "servings": 2,
@@ -14336,7 +14343,7 @@
   {
    "id": "philippinisches-schweins-adobo",
    "title": "Philippinisches Schweins-Adobo",
-   "collection": "weltkueche",
+   "collection": "asien",
    "region": "Asien",
    "category": "Philippinen",
    "servings": 2,
@@ -14433,7 +14440,7 @@
   {
    "id": "falafel",
    "title": "Falafel",
-   "collection": "weltkueche",
+   "collection": "naher-osten",
    "region": "Naher Osten & Nordafrika",
    "category": "Levant & Nordafrika",
    "servings": 2,
@@ -14529,7 +14536,7 @@
   {
    "id": "gemuese-couscous",
    "title": "Gemüse-Couscous",
-   "collection": "weltkueche",
+   "collection": "naher-osten",
    "region": "Naher Osten & Nordafrika",
    "category": "Levant & Nordafrika",
    "servings": 2,
@@ -14637,7 +14644,7 @@
   {
    "id": "huehner-shawarma",
    "title": "Hühner-Shawarma",
-   "collection": "weltkueche",
+   "collection": "naher-osten",
    "region": "Naher Osten & Nordafrika",
    "category": "Levant & Nordafrika",
    "servings": 2,
@@ -14757,7 +14764,7 @@
   {
    "id": "orangen-mit-zimt-und-honig",
    "title": "Orangen mit Zimt und Honig",
-   "collection": "weltkueche",
+   "collection": "naher-osten",
    "region": "Naher Osten & Nordafrika",
    "category": "Levant & Nordafrika",
    "servings": 2,
@@ -14829,7 +14836,7 @@
   {
    "id": "shakshuka",
    "title": "Shakshuka",
-   "collection": "weltkueche",
+   "collection": "naher-osten",
    "region": "Naher Osten & Nordafrika",
    "category": "Levant & Nordafrika",
    "servings": 2,
@@ -14933,7 +14940,7 @@
   {
    "id": "fufu",
    "title": "Fufu",
-   "collection": "weltkueche",
+   "collection": "afrika",
    "region": "Afrika südlich der Sahara",
    "category": "Westafrika",
    "servings": 2,
@@ -15001,7 +15008,7 @@
   {
    "id": "westafrikanische-egusi-suppe",
    "title": "Westafrikanische Egusi-Suppe",
-   "collection": "weltkueche",
+   "collection": "afrika",
    "region": "Afrika südlich der Sahara",
    "category": "Westafrika",
    "servings": 2,
@@ -15101,7 +15108,7 @@
   {
    "id": "westafrikanischer-jollof-reis",
    "title": "Westafrikanischer Jollof-Reis",
-   "collection": "weltkueche",
+   "collection": "afrika",
    "region": "Afrika südlich der Sahara",
    "category": "Westafrika",
    "servings": 2,
@@ -15217,7 +15224,7 @@
   {
    "id": "injera",
    "title": "Injera",
-   "collection": "weltkueche",
+   "collection": "afrika",
    "region": "Afrika südlich der Sahara",
    "category": "Ostafrika",
    "servings": 2,
@@ -15289,7 +15296,7 @@
   {
    "id": "australische-fleischpasteten",
    "title": "Australische Fleischpasteten",
-   "collection": "weltkueche",
+   "collection": "australien",
    "region": "Australien & Ozeanien",
    "category": "Australien & Neuseeland",
    "servings": 2,
@@ -15385,7 +15392,7 @@
   {
    "id": "australische-lamingtons",
    "title": "Australische Lamingtons",
-   "collection": "weltkueche",
+   "collection": "australien",
    "region": "Australien & Ozeanien",
    "category": "Australien & Neuseeland",
    "servings": 2,
@@ -15497,7 +15504,7 @@
   {
    "id": "australisches-chicken-parmigiana",
    "title": "Australisches Chicken Parmigiana",
-   "collection": "weltkueche",
+   "collection": "australien",
    "region": "Australien & Ozeanien",
    "category": "Australien & Neuseeland",
    "servings": 2,
@@ -15593,7 +15600,7 @@
   {
    "id": "barramundi-mit-zitrone",
    "title": "Barramundi mit Zitrone",
-   "collection": "weltkueche",
+   "collection": "australien",
    "region": "Australien & Ozeanien",
    "category": "Australien & Neuseeland",
    "servings": 2,
@@ -15685,7 +15692,7 @@
   {
    "id": "pavlova-mit-beeren",
    "title": "Pavlova mit Beeren",
-   "collection": "weltkueche",
+   "collection": "australien",
    "region": "Australien & Ozeanien",
    "category": "Australien & Neuseeland",
    "servings": 2,
@@ -15769,7 +15776,7 @@
   {
    "id": "vegemite-toast",
    "title": "Vegemite-Toast",
-   "collection": "weltkueche",
+   "collection": "australien",
    "region": "Australien & Ozeanien",
    "category": "Australien & Neuseeland",
    "servings": 2,
@@ -15829,7 +15836,7 @@
   {
    "id": "aufgewertete-instantnudeln",
    "title": "Aufgewertete Instantnudeln",
-   "collection": "weltkueche",
+   "collection": "klassiker",
    "region": "Internationale Klassiker",
    "category": "Frühstück, Snacks & moderne Klassiker",
    "servings": 2,
@@ -15921,7 +15928,7 @@
   {
    "id": "grapefruit-mit-honig-und-joghurt",
    "title": "Grapefruit mit Honig und Joghurt",
-   "collection": "weltkueche",
+   "collection": "klassiker",
    "region": "Internationale Klassiker",
    "category": "Frühstück, Snacks & moderne Klassiker",
    "servings": 2,
@@ -15993,7 +16000,7 @@
   {
    "id": "vanilleeis",
    "title": "Vanilleeis",
-   "collection": "weltkueche",
+   "collection": "klassiker",
    "region": "Internationale Klassiker",
    "category": "Frühstück, Snacks & moderne Klassiker",
    "servings": 2,
@@ -16069,7 +16076,7 @@
   {
    "id": "zucchini-nudeln-mit-tomatensauce",
    "title": "Zucchini-Nudeln mit Tomatensauce",
-   "collection": "weltkueche",
+   "collection": "klassiker",
    "region": "Internationale Klassiker",
    "category": "Frühstück, Snacks & moderne Klassiker",
    "servings": 2,
@@ -21867,7 +21874,7 @@
   {
    "id": "luetticher-waffeln",
    "title": "Lütticher Waffeln",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Benelux",
    "servings": 4,
@@ -21969,7 +21976,7 @@
   {
    "id": "belgische-pommes",
    "title": "Belgische Pommes",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Benelux",
    "servings": 4,
@@ -22071,7 +22078,7 @@
   {
    "id": "moules-frites",
    "title": "Moules-frites",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Benelux",
    "servings": 4,
@@ -22173,7 +22180,7 @@
   {
    "id": "stoofvlees",
    "title": "Stoofvlees",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Benelux",
    "servings": 6,
@@ -22275,7 +22282,7 @@
   {
    "id": "waterzooi",
    "title": "Waterzooi",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Benelux",
    "servings": 4,
@@ -22377,7 +22384,7 @@
   {
    "id": "speculoos-bonbons",
    "title": "Speculoos-Bonbons",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Benelux",
    "servings": 6,
@@ -22471,7 +22478,7 @@
   {
    "id": "belgische-zot",
    "title": "Belgische Zot",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Benelux",
    "servings": 4,
@@ -22569,7 +22576,7 @@
   {
    "id": "hollendische-poffertjes",
    "title": "Holländische Poffertjes",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Benelux",
    "servings": 4,
@@ -22659,7 +22666,7 @@
   {
    "id": "kaesefondue-mit-weisswein",
    "title": "Käsefondue mit Weißwein",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Benelux",
    "servings": 4,
@@ -22761,7 +22768,7 @@
   {
    "id": "griechischer-salat",
    "title": "Griechischer Salat",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Griechenland",
    "servings": 4,
@@ -22859,7 +22866,7 @@
   {
    "id": "souvlaki",
    "title": "Souvlaki",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Griechenland",
    "servings": 4,
@@ -22961,7 +22968,7 @@
   {
    "id": "tsatsiki",
    "title": "Tsatsiki",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Griechenland",
    "servings": 4,
@@ -23043,7 +23050,7 @@
   {
    "id": "gefuellte-paprika",
    "title": "Gefüllte Paprika",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Griechenland",
    "servings": 4,
@@ -23141,7 +23148,7 @@
   {
    "id": "gyros-mit-pommes",
    "title": "Gyros mit Pommes",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Griechenland",
    "servings": 4,
@@ -23243,7 +23250,7 @@
   {
    "id": "lammfrikadellen",
    "title": "Lammfrikadellen",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Griechenland",
    "servings": 4,
@@ -23341,7 +23348,7 @@
   {
    "id": "kalamarakata",
    "title": "Kalamarakata",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Griechenland",
    "servings": 4,
@@ -23423,7 +23430,7 @@
   {
    "id": "loukoumades",
    "title": "Loukoumades",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Griechenland",
    "servings": 4,
@@ -23521,7 +23528,7 @@
   {
    "id": "tortilla-espanola",
    "title": "Tortilla Española",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Spanien",
    "servings": 4,
@@ -23599,7 +23606,7 @@
   {
    "id": "pulpo-a-la-gallega",
    "title": "Pulpo a la Gallega",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Spanien",
    "servings": 4,
@@ -23693,7 +23700,7 @@
   {
    "id": "patatas-bravas",
    "title": "Patatas Bravas",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Spanien",
    "servings": 4,
@@ -23791,7 +23798,7 @@
   {
    "id": "gazpacho",
    "title": "Gazpacho",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Spanien",
    "servings": 4,
@@ -23889,7 +23896,7 @@
   {
    "id": "huevos-flamencos",
    "title": "Huevos Flamencos",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Spanien",
    "servings": 4,
@@ -23983,7 +23990,7 @@
   {
    "id": "croquetas-de-jamon",
    "title": "Croquetas de Jamón",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Spanien",
    "servings": 4,
@@ -24081,7 +24088,7 @@
   {
    "id": "tostada-espanola",
    "title": "Tostada Española",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Spanien",
    "servings": 4,
@@ -24171,7 +24178,7 @@
   {
    "id": "crema-catalana",
    "title": "Crema Catalana",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Spanien",
    "servings": 4,
@@ -24253,7 +24260,7 @@
   {
    "id": "shepherds-pie",
    "title": "Shepherd's Pie",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Großbritannien & Irland",
    "servings": 4,
@@ -24379,7 +24386,7 @@
   {
    "id": "roastbeef-mit-yorkshire-pudding",
    "title": "Roastbeef mit Yorkshire Pudding",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Großbritannien & Irland",
    "servings": 6,
@@ -24493,7 +24500,7 @@
   {
    "id": "banoffee-pie",
    "title": "Banoffee Pie",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Großbritannien & Irland",
    "servings": 8,
@@ -24591,7 +24598,7 @@
   {
    "id": "scones-mit-clotted-cream",
    "title": "Scones mit Clotted Cream",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Großbritannien & Irland",
    "servings": 8,
@@ -24701,7 +24708,7 @@
   {
    "id": "fish-pie",
    "title": "Fish Pie",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Großbritannien & Irland",
    "servings": 4,
@@ -24811,7 +24818,7 @@
   {
    "id": "irisches-soda-bread",
    "title": "Irisches Soda Bread",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Großbritannien & Irland",
    "servings": 8,
@@ -24905,7 +24912,7 @@
   {
    "id": "steak-and-ale-pie",
    "title": "Steak-and-Ale Pie",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Großbritannien & Irland",
    "servings": 6,
@@ -25015,7 +25022,7 @@
   {
    "id": "shortbread",
    "title": "Shortbread",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Großbritannien & Irland",
    "servings": 16,
@@ -25101,7 +25108,7 @@
   {
    "id": "cullen-skink",
    "title": "Cullen Skink",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Großbritannien & Irland",
    "servings": 4,
@@ -25211,7 +25218,7 @@
   {
    "id": "zurek",
    "title": "Żurek",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Polen & Osteuropa",
    "servings": 4,
@@ -25329,7 +25336,7 @@
   {
    "id": "bigos",
    "title": "Bigos",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Polen & Osteuropa",
    "servings": 6,
@@ -25447,7 +25454,7 @@
   {
    "id": "golabki",
    "title": "Gołąbki",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Polen & Osteuropa",
    "servings": 6,
@@ -25553,7 +25560,7 @@
   {
    "id": "kotlet-schabowy",
    "title": "Kotlet schabowy",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Polen & Osteuropa",
    "servings": 4,
@@ -25663,7 +25670,7 @@
   {
    "id": "paczki",
    "title": "Pączki",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Polen & Osteuropa",
    "servings": 12,
@@ -25781,7 +25788,7 @@
   {
    "id": "pierogi-mit-sauerkraut",
    "title": "Pierogi mit Sauerkraut",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Polen & Osteuropa",
    "servings": 4,
@@ -25891,7 +25898,7 @@
   {
    "id": "rosol-z-kury",
    "title": "Rosół z kury",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Polen & Osteuropa",
    "servings": 6,
@@ -26001,7 +26008,7 @@
   {
    "id": "nalesniki",
    "title": "Naleśniki",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Polen & Osteuropa",
    "servings": 6,
@@ -26107,7 +26114,7 @@
   {
    "id": "cepelinai",
    "title": "Cepelinai",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Polen & Osteuropa",
    "servings": 4,
@@ -26221,7 +26228,7 @@
   {
    "id": "mercimek-corbasi",
    "title": "Mercimek Çorbası",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Türkei & östliches Mittelmeer",
    "servings": 4,
@@ -26339,7 +26346,7 @@
   {
    "id": "serpme-kahvalti",
    "title": "Serpme Kahvaltı",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Türkei & östliches Mittelmeer",
    "servings": 4,
@@ -26453,7 +26460,7 @@
   {
    "id": "imam-bayildi",
    "title": "İmam Bayıldı",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Türkei & östliches Mittelmeer",
    "servings": 4,
@@ -26559,7 +26566,7 @@
   {
    "id": "lahmacun",
    "title": "Lahmacun",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Türkei & östliches Mittelmeer",
    "servings": 4,
@@ -26673,7 +26680,7 @@
   {
    "id": "kisir",
    "title": "Kısır",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Türkei & östliches Mittelmeer",
    "servings": 4,
@@ -26787,7 +26794,7 @@
   {
    "id": "saksuka",
    "title": "Şakşuka",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Türkei & östliches Mittelmeer",
    "servings": 4,
@@ -26893,7 +26900,7 @@
   {
    "id": "kunefe",
    "title": "Kunefe",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Türkei & östliches Mittelmeer",
    "servings": 6,
@@ -26987,7 +26994,7 @@
   {
    "id": "paprikas-csirke",
    "title": "Paprikás Csirke",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Ungarn",
    "servings": 4,
@@ -27105,7 +27112,7 @@
   {
    "id": "langos",
    "title": "Lángos",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Ungarn",
    "servings": 4,
@@ -27215,7 +27222,7 @@
   {
    "id": "kurtoskalacs",
    "title": "Kürtőskalács",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Ungarn",
    "servings": 8,
@@ -27321,7 +27328,7 @@
   {
    "id": "halaszle",
    "title": "Halászlé",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Ungarn",
    "servings": 4,
@@ -27427,7 +27434,7 @@
   {
    "id": "gomboc",
    "title": "Gombóc",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Ungarn",
    "servings": 6,
@@ -27533,7 +27540,7 @@
   {
    "id": "dobos-torte",
    "title": "Dobos-Torte",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Ungarn",
    "servings": 12,
@@ -27643,7 +27650,7 @@
   {
    "id": "toltott-kaposzta",
    "title": "Töltött káposzta",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Ungarn",
    "servings": 6,
@@ -27753,7 +27760,7 @@
   {
    "id": "turos-csusza",
    "title": "Túrós csusza",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Ungarn",
    "servings": 4,
@@ -27859,7 +27866,7 @@
   {
    "id": "rakott-krumpli",
    "title": "Rakott krumpli",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Ungarn",
    "servings": 6,
@@ -27965,7 +27972,7 @@
   {
    "id": "weisswurstcurry",
    "title": "Weißwurstcurry",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Österreich & Deutschland",
    "servings": 4,
@@ -28071,7 +28078,7 @@
   {
    "id": "spaetzle-mit-bergkaese",
    "title": "Spätzle mit Bergkäse",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Österreich & Deutschland",
    "servings": 4,
@@ -28169,7 +28176,7 @@
   {
    "id": "rinderroulada",
    "title": "Rinderroulada",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Österreich & Deutschland",
    "servings": 4,
@@ -28283,7 +28290,7 @@
   {
    "id": "apfelstrudel",
    "title": "Apfelstrudel",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Österreich & Deutschland",
    "servings": 8,
@@ -28393,7 +28400,7 @@
   {
    "id": "deutscher-kaesekuchen",
    "title": "Deutscher Käsekuchen",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Österreich & Deutschland",
    "servings": 12,
@@ -28507,7 +28514,7 @@
   {
    "id": "kartoffelsalat-mit-speck",
    "title": "Kartoffelsalat mit Speck",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Österreich & Deutschland",
    "servings": 4,
@@ -28613,7 +28620,7 @@
   {
    "id": "zwiebelrostbraten-mit-spaetzle",
    "title": "Zwiebelrostbraten mit Spätzle",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Österreich & Deutschland",
    "servings": 4,
@@ -28711,7 +28718,7 @@
   {
    "id": "maultaschen",
    "title": "Maultaschen",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Österreich & Deutschland",
    "servings": 4,
@@ -28809,7 +28816,7 @@
   {
    "id": "fischersuppe",
    "title": "Fischersuppe",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Skandinavien",
    "servings": 4,
@@ -28915,7 +28922,7 @@
   {
    "id": "semla",
    "title": "Semla",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Skandinavien",
    "servings": 4,
@@ -28997,7 +29004,7 @@
   {
    "id": "karbonader-a-la-rydberg",
    "title": "Karbonader à la Rydberg",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Skandinavien",
    "servings": 4,
@@ -29103,7 +29110,7 @@
   {
    "id": "daenisches-smorrebrod",
    "title": "Dänisches Smørrebrød",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Skandinavien",
    "servings": 4,
@@ -29205,7 +29212,7 @@
   {
    "id": "flaeskesteg",
    "title": "Flæskesteg",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Skandinavien",
    "servings": 6,
@@ -29295,7 +29302,7 @@
   {
    "id": "roedkaal",
    "title": "Rødkål",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Skandinavien",
    "servings": 4,
@@ -29401,7 +29408,7 @@
   {
    "id": "frikadeller",
    "title": "Frikadeller",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Skandinavien",
    "servings": 4,
@@ -29507,7 +29514,7 @@
   {
    "id": "finnisches-rentiergulasch",
    "title": "Finnisches Rentiergulasch",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Skandinavien",
    "servings": 6,
@@ -29621,7 +29628,7 @@
   {
    "id": "schwedische-zimtschnecken",
    "title": "Schwedische Zimtschnecken",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Skandinavien",
    "servings": 12,
@@ -29731,7 +29738,7 @@
   {
    "id": "finnische-mohnkuechlein",
    "title": "Finnische Mohnküchlein",
-   "collection": "weltkueche",
+   "collection": "europa",
    "region": "Europa",
    "category": "Skandinavien",
    "servings": 16,
@@ -29825,7 +29832,7 @@
   {
    "id": "peking-ente",
    "title": "Peking-Ente",
-   "collection": "weltkueche",
+   "collection": "asien",
    "region": "Asien",
    "category": "China & Hongkong",
    "servings": 4,
@@ -29955,7 +29962,7 @@
   {
    "id": "dandan-nudeln",
    "title": "Dandan-Nudeln",
-   "collection": "weltkueche",
+   "collection": "asien",
    "region": "Asien",
    "category": "China & Hongkong",
    "servings": 4,
@@ -30081,7 +30088,7 @@
   {
    "id": "zhajiangmian",
    "title": "Zhajiangmian",
-   "collection": "weltkueche",
+   "collection": "asien",
    "region": "Asien",
    "category": "China & Hongkong",
    "servings": 4,
@@ -30207,7 +30214,7 @@
   {
    "id": "fruehlingsrollen",
    "title": "Frühlingsrollen",
-   "collection": "weltkueche",
+   "collection": "asien",
    "region": "Asien",
    "category": "China & Hongkong",
    "servings": 4,
@@ -30333,7 +30340,7 @@
   {
    "id": "chana-masala",
    "title": "Chana Masala",
-   "collection": "weltkueche",
+   "collection": "asien",
    "region": "Asien",
    "category": "Indien & Südasien",
    "servings": 4,
@@ -30459,7 +30466,7 @@
   {
    "id": "palak-paneer",
    "title": "Palak Paneer",
-   "collection": "weltkueche",
+   "collection": "asien",
    "region": "Asien",
    "category": "Indien & Südasien",
    "servings": 4,
@@ -30581,7 +30588,7 @@
   {
    "id": "rogan-josh",
    "title": "Rogan Josh",
-   "collection": "weltkueche",
+   "collection": "asien",
    "region": "Asien",
    "category": "Indien & Südasien",
    "servings": 4,
@@ -30707,7 +30714,7 @@
   {
    "id": "samosas",
    "title": "Samosas",
-   "collection": "weltkueche",
+   "collection": "asien",
    "region": "Asien",
    "category": "Indien & Südasien",
    "servings": 4,
@@ -30833,7 +30840,7 @@
   {
    "id": "bulgogi",
    "title": "Bulgogi",
-   "collection": "weltkueche",
+   "collection": "asien",
    "region": "Asien",
    "category": "Korea",
    "servings": 4,
@@ -30959,7 +30966,7 @@
   {
    "id": "yangnyeom",
    "title": "Yangnyeom",
-   "collection": "weltkueche",
+   "collection": "asien",
    "region": "Asien",
    "category": "Korea",
    "servings": 4,
@@ -31085,7 +31092,7 @@
   {
    "id": "tteokbokki",
    "title": "Tteokbokki",
-   "collection": "weltkueche",
+   "collection": "asien",
    "region": "Asien",
    "category": "Korea",
    "servings": 4,
@@ -31211,7 +31218,7 @@
   {
    "id": "kimchi-jjigae",
    "title": "Kimchi-Jjigae",
-   "collection": "weltkueche",
+   "collection": "asien",
    "region": "Asien",
    "category": "Korea",
    "servings": 4,
@@ -31337,7 +31344,7 @@
   {
    "id": "naengmyeon",
    "title": "Naengmyeon",
-   "collection": "weltkueche",
+   "collection": "asien",
    "region": "Asien",
    "category": "Korea",
    "servings": 4,
@@ -31463,7 +31470,7 @@
   {
    "id": "dakgalbi",
    "title": "Dakgalbi",
-   "collection": "weltkueche",
+   "collection": "asien",
    "region": "Asien",
    "category": "Korea",
    "servings": 4,
@@ -31589,7 +31596,7 @@
   {
    "id": "ttukbaegi",
    "title": "Ttukbaegi",
-   "collection": "weltkueche",
+   "collection": "asien",
    "region": "Asien",
    "category": "Korea",
    "servings": 4,
@@ -31715,7 +31722,7 @@
   {
    "id": "sinigang",
    "title": "Sinigang",
-   "collection": "weltkueche",
+   "collection": "asien",
    "region": "Asien",
    "category": "Philippinen",
    "servings": 4,
@@ -31841,7 +31848,7 @@
   {
    "id": "sisig",
    "title": "Sisig",
-   "collection": "weltkueche",
+   "collection": "asien",
    "region": "Asien",
    "category": "Philippinen",
    "servings": 4,
@@ -31967,7 +31974,7 @@
   {
    "id": "pancit-bihon",
    "title": "Pancit Bihon",
-   "collection": "weltkueche",
+   "collection": "asien",
    "region": "Asien",
    "category": "Philippinen",
    "servings": 4,
@@ -32093,7 +32100,7 @@
   {
    "id": "lechon-kawali",
    "title": "Lechon Kawali",
-   "collection": "weltkueche",
+   "collection": "asien",
    "region": "Asien",
    "category": "Philippinen",
    "servings": 6,
@@ -32219,7 +32226,7 @@
   {
    "id": "turon",
    "title": "Turon",
-   "collection": "weltkueche",
+   "collection": "asien",
    "region": "Asien",
    "category": "Philippinen",
    "servings": 4,
@@ -32329,7 +32336,7 @@
   {
    "id": "bibingka",
    "title": "Bibingka",
-   "collection": "weltkueche",
+   "collection": "asien",
    "region": "Asien",
    "category": "Philippinen",
    "servings": 8,
@@ -32447,7 +32454,7 @@
   {
    "id": "puto",
    "title": "Puto",
-   "collection": "weltkueche",
+   "collection": "asien",
    "region": "Asien",
    "category": "Philippinen",
    "servings": 4,
@@ -32573,7 +32580,7 @@
   {
    "id": "tom-yum",
    "title": "Tom Yum",
-   "collection": "weltkueche",
+   "collection": "asien",
    "region": "Asien",
    "category": "Südostasien",
    "servings": 4,
@@ -32699,7 +32706,7 @@
   {
    "id": "pad-thai",
    "title": "Pad Thai",
-   "collection": "weltkueche",
+   "collection": "asien",
    "region": "Asien",
    "category": "Südostasien",
    "servings": 4,
@@ -32825,7 +32832,7 @@
   {
    "id": "nasi-goreng",
    "title": "Nasi Goreng",
-   "collection": "weltkueche",
+   "collection": "asien",
    "region": "Asien",
    "category": "Südostasien",
    "servings": 4,
@@ -32951,7 +32958,7 @@
   {
    "id": "rendang",
    "title": "Rendang",
-   "collection": "weltkueche",
+   "collection": "asien",
    "region": "Asien",
    "category": "Südostasien",
    "servings": 6,
@@ -33077,7 +33084,7 @@
   {
    "id": "sayur-lodeh",
    "title": "Sayur Lodeh",
-   "collection": "weltkueche",
+   "collection": "asien",
    "region": "Asien",
    "category": "Südostasien",
    "servings": 4,
@@ -33203,7 +33210,7 @@
   {
    "id": "satay",
    "title": "Satay",
-   "collection": "weltkueche",
+   "collection": "asien",
    "region": "Asien",
    "category": "Südostasien",
    "servings": 4,
@@ -33329,7 +33336,7 @@
   {
    "id": "pao-de-queijo",
    "title": "Pão de queijo",
-   "collection": "weltkueche",
+   "collection": "lateinamerika",
    "region": "Lateinamerika & Karibik",
    "category": "Mittel- & Südamerika",
    "servings": 6,
@@ -33435,7 +33442,7 @@
   {
    "id": "moqueca-de-peixe",
    "title": "Moqueca de peixe",
-   "collection": "weltkueche",
+   "collection": "lateinamerika",
    "region": "Lateinamerika & Karibik",
    "category": "Mittel- & Südamerika",
    "servings": 4,
@@ -33549,7 +33556,7 @@
   {
    "id": "brigadeiro",
    "title": "Brigadeiro",
-   "collection": "weltkueche",
+   "collection": "lateinamerika",
    "region": "Lateinamerika & Karibik",
    "category": "Mittel- & Südamerika",
    "servings": 20,
@@ -33639,7 +33646,7 @@
   {
    "id": "lomo-saltado",
    "title": "Lomo saltado",
-   "collection": "weltkueche",
+   "collection": "lateinamerika",
    "region": "Lateinamerika & Karibik",
    "category": "Mittel- & Südamerika",
    "servings": 4,
@@ -33761,7 +33768,7 @@
   {
    "id": "aji-de-gallina",
    "title": "Ají de gallina",
-   "collection": "weltkueche",
+   "collection": "lateinamerika",
    "region": "Lateinamerika & Karibik",
    "category": "Mittel- & Südamerika",
    "servings": 4,
@@ -33887,7 +33894,7 @@
   {
    "id": "causa-limena",
    "title": "Causa limeña",
-   "collection": "weltkueche",
+   "collection": "lateinamerika",
    "region": "Lateinamerika & Karibik",
    "category": "Mittel- & Südamerika",
    "servings": 4,
@@ -34005,7 +34012,7 @@
   {
    "id": "rocoto-relleno",
    "title": "Rocoto relleno",
-   "collection": "weltkueche",
+   "collection": "lateinamerika",
    "region": "Lateinamerika & Karibik",
    "category": "Mittel- & Südamerika",
    "servings": 4,
@@ -34127,7 +34134,7 @@
   {
    "id": "bife-de-chorizo",
    "title": "Bife de chorizo",
-   "collection": "weltkueche",
+   "collection": "lateinamerika",
    "region": "Lateinamerika & Karibik",
    "category": "Mittel- & Südamerika",
    "servings": 4,
@@ -34253,7 +34260,7 @@
   {
    "id": "humita",
    "title": "Humita",
-   "collection": "weltkueche",
+   "collection": "lateinamerika",
    "region": "Lateinamerika & Karibik",
    "category": "Mittel- & Südamerika",
    "servings": 4,
@@ -34371,7 +34378,7 @@
   {
    "id": "pupusa-de-chicharron",
    "title": "Pupusa de chicharrón",
-   "collection": "weltkueche",
+   "collection": "lateinamerika",
    "region": "Lateinamerika & Karibik",
    "category": "Mittel- & Südamerika",
    "servings": 4,
@@ -34497,7 +34504,7 @@
   {
    "id": "suya",
    "title": "Suya",
-   "collection": "weltkueche",
+   "collection": "afrika",
    "region": "Afrika südlich der Sahara",
    "category": "Westafrika",
    "servings": 4,
@@ -34611,7 +34618,7 @@
   {
    "id": "poulet-yassa",
    "title": "Poulet Yassa",
-   "collection": "weltkueche",
+   "collection": "afrika",
    "region": "Afrika südlich der Sahara",
    "category": "Westafrika",
    "servings": 4,
@@ -34737,7 +34744,7 @@
   {
    "id": "mafe",
    "title": "Mafé",
-   "collection": "weltkueche",
+   "collection": "afrika",
    "region": "Afrika südlich der Sahara",
    "category": "Westafrika",
    "servings": 4,
@@ -34863,7 +34870,7 @@
   {
    "id": "poulet-dg",
    "title": "Poulet DG",
-   "collection": "weltkueche",
+   "collection": "afrika",
    "region": "Afrika südlich der Sahara",
    "category": "Westafrika",
    "servings": 4,
@@ -34981,7 +34988,7 @@
   {
    "id": "alloco-mit-ei",
    "title": "Alloco mit Ei",
-   "collection": "weltkueche",
+   "collection": "afrika",
    "region": "Afrika südlich der Sahara",
    "category": "Westafrika",
    "servings": 4,
@@ -35099,7 +35106,7 @@
   {
    "id": "ugali",
    "title": "Ugali",
-   "collection": "weltkueche",
+   "collection": "afrika",
    "region": "Afrika südlich der Sahara",
    "category": "Ostafrika",
    "servings": 4,
@@ -35209,7 +35216,7 @@
   {
    "id": "nyama-choma",
    "title": "Nyama choma",
-   "collection": "weltkueche",
+   "collection": "afrika",
    "region": "Afrika südlich der Sahara",
    "category": "Ostafrika",
    "servings": 4,
@@ -35327,7 +35334,7 @@
   {
    "id": "pilau",
    "title": "Pilau",
-   "collection": "weltkueche",
+   "collection": "afrika",
    "region": "Afrika südlich der Sahara",
    "category": "Ostafrika",
    "servings": 4,
@@ -35453,7 +35460,7 @@
   {
    "id": "doro-wat",
    "title": "Doro wat",
-   "collection": "weltkueche",
+   "collection": "afrika",
    "region": "Afrika südlich der Sahara",
    "category": "Ostafrika",
    "servings": 4,
@@ -35579,7 +35586,7 @@
   {
    "id": "fulwa",
    "title": "Fulwa",
-   "collection": "weltkueche",
+   "collection": "afrika",
    "region": "Afrika südlich der Sahara",
    "category": "Ostafrika",
    "servings": 4,
@@ -35685,7 +35692,7 @@
   {
    "id": "anzac-biscuit",
    "title": "Anzac-Biscuit",
-   "collection": "weltkueche",
+   "collection": "australien",
    "region": "Australien & Ozeanien",
    "category": "Australien & Neuseeland",
    "servings": 16,
@@ -35795,7 +35802,7 @@
   {
    "id": "damper",
    "title": "Damper",
-   "collection": "weltkueche",
+   "collection": "australien",
    "region": "Australien & Ozeanien",
    "category": "Australien & Neuseeland",
    "servings": 8,
@@ -35897,7 +35904,7 @@
   {
    "id": "lammbraten-mit-rosmarin",
    "title": "Lammbraten mit Rosmarin",
-   "collection": "weltkueche",
+   "collection": "australien",
    "region": "Australien & Ozeanien",
    "category": "Australien & Neuseeland",
    "servings": 6,
@@ -36007,7 +36014,7 @@
   {
    "id": "neuseeland-fish-and-chips",
    "title": "Fish and Chips",
-   "collection": "weltkueche",
+   "collection": "australien",
    "region": "Australien & Ozeanien",
    "category": "Australien & Neuseeland",
    "servings": 4,
@@ -36125,7 +36132,7 @@
   {
    "id": "kuerbissuppe-mit-kernen",
    "title": "Kürbissuppe mit gerösteten Kürbiskernen",
-   "collection": "weltkueche",
+   "collection": "australien",
    "region": "Australien & Ozeanien",
    "category": "Australien & Neuseeland",
    "servings": 4,
@@ -36243,7 +36250,7 @@
   {
    "id": "goldfish-sweets",
    "title": "Goldfish Sweets",
-   "collection": "weltkueche",
+   "collection": "australien",
    "region": "Australien & Ozeanien",
    "category": "Australien & Neuseeland",
    "servings": 20,
@@ -36349,7 +36356,7 @@
   {
    "id": "chelsea-bun",
    "title": "Chelsea Bun",
-   "collection": "weltkueche",
+   "collection": "australien",
    "region": "Australien & Ozeanien",
    "category": "Australien & Neuseeland",
    "servings": 12,
@@ -36475,7 +36482,7 @@
   {
    "id": "geroestete-kumara",
    "title": "Geröstete Kūmara mit Rosmarin",
-   "collection": "weltkueche",
+   "collection": "australien",
    "region": "Australien & Ozeanien",
    "category": "Australien & Neuseeland",
    "servings": 4,
@@ -36569,7 +36576,7 @@
   {
    "id": "obstsalat-mit-passionsfrucht",
    "title": "Obstsalat mit Passionsfrucht",
-   "collection": "weltkueche",
+   "collection": "australien",
    "region": "Australien & Ozeanien",
    "category": "Australien & Neuseeland",
    "servings": 6,
@@ -36675,7 +36682,7 @@
   {
    "id": "boil-up",
    "title": "Boil-up mit Gemüse",
-   "collection": "weltkueche",
+   "collection": "australien",
    "region": "Australien & Ozeanien",
    "category": "Australien & Neuseeland",
    "servings": 6,
@@ -36789,7 +36796,7 @@
   {
    "id": "lomi-lomi-salmon",
    "title": "Lomi Lomi Salmon",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "USA – Westen & Hawaii",
    "servings": 4,
@@ -36903,7 +36910,7 @@
   {
    "id": "kalua-schweinebraten",
    "title": "Kalua-Schweinebraten",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "USA – Westen & Hawaii",
    "servings": 6,
@@ -37001,7 +37008,7 @@
   {
    "id": "huli-huli-chicken",
    "title": "Huli Huli Chicken",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "USA – Westen & Hawaii",
    "servings": 4,
@@ -37115,7 +37122,7 @@
   {
    "id": "malasada",
    "title": "Malasada",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "USA – Westen & Hawaii",
    "servings": 12,
@@ -37237,7 +37244,7 @@
   {
    "id": "shave-ice",
    "title": "Shave Ice",
-   "collection": "weltkueche",
+   "collection": "nordamerika",
    "region": "Nordamerika",
    "category": "USA – Westen & Hawaii",
    "servings": 4,
