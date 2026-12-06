@@ -145,6 +145,25 @@ def main():
             if ing.get('estimated') and not (ing.get('note') or '').strip():
                 fail(problems, where + ': Schaetzung ohne Notiz')
 
+        sides = r.get('sides')
+        if sides is not None:
+            if not isinstance(sides, list):
+                fail(problems, rid + ': Beilagen kein Array')
+            else:
+                for side in sides:
+                    if not isinstance(side, dict) or not (side.get('label') or '').strip():
+                        fail(problems, rid + ': Beilage ohne Label')
+                        continue
+                    items = side.get('items')
+                    if not isinstance(items, list) or not items:
+                        fail(problems, rid + ': Beilage ohne Eintraege')
+                        continue
+                    for item in items:
+                        if not isinstance(item, str) or not item.strip():
+                            fail(problems, rid + ': leere Beilage')
+                        elif len(item.split()) > 10:
+                            fail(problems, rid + ': Beilage zu lang: ' + item)
+
         steps = r.get('steps')
         if not isinstance(steps, list) or not steps:
             fail(problems, rid + ': keine Schritte')

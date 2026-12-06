@@ -16,6 +16,7 @@ import regularUrl from './assets/fonts/NotoSans-Regular.ttf?url';
 import boldUrl from './assets/fonts/NotoSans-Bold.ttf?url';
 import { ingredientText, servingsFactor } from './recipes';
 import { ingredientTerms, splitHighlights } from './recipe-highlight';
+import { sideItems, sidesEnabled } from './recipe-sides';
 import type { Recipe } from './types';
 
 /** Ein Textstück im PDF: hervorgehoben oder normal. */
@@ -490,6 +491,29 @@ export async function buildRecipePdf(options: RecipePdfOptions): Promise<Uint8Ar
     }
     layout.move(blockHeight);
   });
+
+  // ── Beilagen und Saucen (nur wenn der User sie eingeschaltet hat)
+  if (sidesEnabled()) {
+    const entries = sideItems(recipe);
+    if (entries.length > 0) {
+      layout.need(34);
+      drawText(layout.page, 'BEILAGEN', MARGIN, layout.y, fonts.bold, 11, COLOR_ACCENT);
+      layout.move(20);
+      for (const entry of entries) {
+        const lines = wrapText(entry, fonts.regular, 10.5, CONTENT_W - 34);
+        const blockHeight = lines.length * LINE_H + 6;
+        layout.need(blockHeight);
+        const top = layout.y;
+        layout.page.drawCircle({ x: MARGIN + 2.5, y: top + 3.2, size: 2.6, color: COLOR_ACCENT });
+        let lineY = top;
+        for (const line of lines) {
+          drawText(layout.page, line, MARGIN + 14, lineY, fonts.regular, 10.5);
+          lineY -= LINE_H;
+        }
+        layout.move(blockHeight);
+      }
+    }
+  }
 
   // ── Keine Quellenangabe
   // Weder die internen "Hinweise zur Datenlage" noch die Seitenangabe der

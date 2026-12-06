@@ -42,6 +42,7 @@ import {
   toggleStep,
 } from './recipes';
 import { ingredientTerms, splitHighlights } from './recipe-highlight';
+import { setSidesEnabled, sideItems, sidesEnabled } from './recipe-sides';
 import {
   buildShareText,
   copyToClipboard,
@@ -763,6 +764,17 @@ function renderDetailBody(): void {
   body.appendChild(stepsActionsBox);
   renderStepsActionsBox();
 
+  // Beilagen und Saucen — der User kann sie im Detail ausblenden.
+  if (sidesEnabled()) {
+    const items = sideItems(recipe);
+    if (items.length > 0) {
+      body.appendChild(el('h3', 'recipe-section-title', 'Beilagen & Saucen'));
+      const list = el('ul', 'recipe-sides');
+      for (const item of items) list.appendChild(el('li', 'recipe-sides__item', item));
+      body.appendChild(list);
+    }
+  }
+
   if (recipe.dataNotes.length > 0) {
     body.appendChild(noteBox('Hinweise zur Datenlage', recipe.dataNotes));
   }
@@ -1078,6 +1090,22 @@ export function initRecipes(): void {
     renderGrid();
     persistFilter();
   });
+
+  // Schalter fuer die Beilagen: sie lassen sich im Detail ein- und ausblenden.
+  const sidesToggle = byId('recipe-sides-toggle');
+  if (sidesToggle) {
+    const paint = (): void => {
+      const on = sidesEnabled();
+      sidesToggle.textContent = on ? 'Beilagen an' : 'Beilagen aus';
+      sidesToggle.setAttribute('aria-pressed', String(on));
+    };
+    paint();
+    sidesToggle.addEventListener('click', () => {
+      setSidesEnabled(!sidesEnabled());
+      paint();
+      if (openRecipe) renderDetailBody();
+    });
+  }
 
   byId('btn-recipe-reset')?.addEventListener('click', () => {
     filter = {

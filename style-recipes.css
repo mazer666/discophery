@@ -840,6 +840,20 @@
   list-style: none;
 }
 
+/* Beilagen und Saucen im Detail */
+.recipe-sides {
+  margin: 0 0 var(--space-4);
+  padding-left: 1.15rem;
+  display: grid;
+  gap: 6px;
+  color: var(--color-text-secondary);
+}
+
+.recipe-sides__item {
+  font-size: var(--font-size-sm);
+  line-height: 1.5;
+}
+
 /* Das hidden-Attribut muss auch bei Elementen mit display: grid/flex greifen. */
 #recipes-view[hidden],
 .recipes-view [hidden] {

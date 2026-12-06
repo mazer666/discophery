@@ -3,6 +3,7 @@
  * System-Teilen (Web Share API) und Download – alles clientseitig, ohne Tracking.
  */
 import { ingredientText, servingsFactor } from './recipes';
+import { sideItems, sidesEnabled } from './recipe-sides';
 import type { Recipe } from './types';
 
 /** Baut den Text, der geteilt wird (Titel, Zutaten, Schritte, Link). */
@@ -26,6 +27,12 @@ export function buildShareText(recipe: Recipe, servings: number, url: string): s
   recipe.steps.forEach((step, index) => {
     lines.push((index + 1) + '. ' + step.text);
   });
+
+  const sides = sidesEnabled() ? sideItems(recipe) : [];
+  if (sides.length > 0) {
+    lines.push('', 'Beilagen & Saucen:');
+    for (const side of sides) lines.push('• ' + side);
+  }
 
   if (recipe.tip) {
     lines.push('', 'Tipp: ' + recipe.tip);

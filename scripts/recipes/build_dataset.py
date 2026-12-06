@@ -13,6 +13,7 @@ from zone_e2b import ZONE_E2B
 from zone_e3 import ZONE_E3
 from zone_f1 import ZONE_F1
 from tags import tags_for, ALLOWED_TAGS
+from side_dishes import sides_for
 import importlib
 
 try:
@@ -58,6 +59,29 @@ for _index in range(1, 4):
     except ImportError:
         continue
     ZONE_I.extend(getattr(_module, 'ZONE_M%d' % _index, []))
+
+# Zone N: Fingerfood, Tapas, Burger und die neue Gerichteauswahl.
+for _index in range(1, 12):
+    try:
+        _module = importlib.import_module('zone_n%d' % _index)
+    except ImportError:
+        continue
+    ZONE_I.extend(getattr(_module, 'ZONE_N%d' % _index, []))
+
+# Zone R: Rock & Cook, neu formulierte Gerichte aus dem Kochbuch.
+for _index in range(1, 3):
+    try:
+        _module = importlib.import_module('zone_r%d' % _index)
+    except ImportError:
+        continue
+    ZONE_I.extend(getattr(_module, 'ZONE_R%d' % _index, []))
+
+# Zone S: Gerichte, die beim Abgleich der abfotografierten Seiten fehlten.
+try:
+    from zone_s1 import ZONE_S1
+except ImportError:
+    ZONE_S1 = []
+ZONE_I.extend(ZONE_S1)
 
 import os as _os
 HERE = _os.path.dirname(_os.path.abspath(__file__))
@@ -773,6 +797,7 @@ def build():
             'sourceLabel': None,
             'ingredients': [clean_ingredient(i) for i in r['ingredients']],
             'steps': [{'text': s['text'], 'group': s.get('group')} for s in r['steps']],
+            'sides': list(r.get('sides') or []),
         })
 
     # --- Sonderkategorien vergeben (eigene Angaben plus Ableitung aus dem Text)
@@ -784,6 +809,11 @@ def build():
                                     + ', '.join(str(p) for p in r['sourcePages']))
             else:
                 r['sourceLabel'] = 'Quelle: eigene Rezeptsammlung (Discophery)'
+
+    # --- Beilagen und Saucen: eigene Angaben, sonst eine passende Vorschlagsliste.
+    for r in recipes:
+        if not r.get('sides'):
+            r['sides'] = sides_for(r)
 
     # --- Validierung
     problems = []

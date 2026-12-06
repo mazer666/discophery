@@ -202,6 +202,8 @@ export const CONFIG = {
     RECIPE_DAILY:        'discophery_recipe_daily',
     /** Objekt { collection, region, sort } — zuletzt gewählte Filter der Rezeptliste */
     RECIPE_FILTER:       'discophery_recipe_filter',
+    /** 'on' | 'off' — Beilagen im Rezeptdetail anzeigen */
+    RECIPE_SIDES:        'discophery_recipe_sides',
   },
 
   // ═══════════════════════════════════════════════════════════════════════════

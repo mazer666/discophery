@@ -35,7 +35,11 @@ US = sum(1 for r in DATA['recipes'] if r['collection'] == 'us-klassiker')
 TARGET_CATEGORIES = {
     'Benelux': 10,
     'Griechenland': 10,
-    'Spanien': 10,
+    # Vier spanische Gerichte sind in die neue Kategorie 'Tapas' gewandert.
+    'Spanien': 9,
+    'Tapas': 10,
+    'Fingerfood': 20,
+    'Burger': 25,
     'Großbritannien & Irland': 10,
     'Polen & Osteuropa': 10,
     'Türkei & östliches Mittelmeer': 10,
@@ -225,6 +229,33 @@ with sync_playwright() as p:
 
     ing_persisted = page.locator('.recipe-ingredient--done').count()
     check('Abgehakte Zutaten ueberleben Reload', ing_persisted >= 1, ing_persisted)
+
+    # 9b) Beilagen-Schalter
+    sides_before = page.locator('.recipe-sides__item').count()
+    page.keyboard.press('Escape')
+    page.wait_for_timeout(250)
+    toggle_label = page.inner_text('#recipe-sides-toggle')
+    page.click('#recipe-sides-toggle')
+    page.wait_for_timeout(250)
+    check('Beilagen-Schalter zeigt seinen Zustand',
+          page.inner_text('#recipe-sides-toggle').strip() != toggle_label.strip(),
+          page.inner_text('#recipe-sides-toggle'))
+    page.goto(BASE + '#rezept/' + recipe_id)
+    page.wait_for_selector('#recipe-detail-backdrop.modal-backdrop--open')
+    page.wait_for_timeout(250)
+    check('Beilagen-Schalter blendet die Beilagen aus',
+          page.locator('.recipe-sides__item').count() == 0,
+          page.locator('.recipe-sides__item').count())
+    page.keyboard.press('Escape')
+    page.wait_for_timeout(250)
+    page.click('#recipe-sides-toggle')
+    page.wait_for_timeout(250)
+    page.goto(BASE + '#rezept/' + recipe_id)
+    page.wait_for_selector('#recipe-detail-backdrop.modal-backdrop--open')
+    page.wait_for_timeout(250)
+    check('Beilagen-Schalter blendet sie wieder ein',
+          page.locator('.recipe-sides__item').count() == sides_before,
+          page.locator('.recipe-sides__item').count())
 
     # 10) Neu wuerfeln
     page.keyboard.press('Escape')

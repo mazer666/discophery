@@ -70,6 +70,14 @@ export interface RecipeDetail {
   value: string;
 }
 
+/** Eine typische Beilage, Sauce oder Dip zum Rezept. */
+export interface RecipeSide {
+  /** Überschrift der Beilage, z. B. "Dazu passt". */
+  label: string;
+  /** Kurze Beschreibungen der Beilagen. */
+  items: string[];
+}
+
 export interface Recipe {
   id: string;
   title: string;
@@ -96,6 +104,8 @@ export interface Recipe {
   sourcePages: number[];
   ingredients: RecipeIngredient[];
   steps: RecipeStep[];
+  /** Typische Beilagen und Saucen. Optional — der User kann sie ausblenden. */
+  sides?: RecipeSide[];
 }
 
 /** Antwort von public/data/recipes.json. */

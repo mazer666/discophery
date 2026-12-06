@@ -4,6 +4,28 @@ Alle nennenswerten Änderungen an diesem Projekt werden in dieser Datei dokument
 
 ## [Unreleased] - Dezember 2026
 
+### Rock & Cook: 13 Gerichte aus den Fotoseiten neu formuliert
+- **Die Rezepte aus dem Rock-&-Cook-Buch** sind jetzt als eigene Kompositionen in der Sammlung: Schwarzes Risotto mit Tintfisch und Sepia, Tropischer Hot Dog mit Hackfleisch und Ananas, Oktopus-Salat mit Paprika und Olivenöl, Schokoladenkuchen mit Kinderschokolade, knusprige Frühlingsrollen aus dem Backofen, Fisch-Tacos mit Chili und Limette, geräuchertes Hähnchen am Knochen in Bouillon, Frühlingszwiebelsuppe mit Käsebrot, Fish & Chips mit Essigsauce, Wraps mit Hähnchen, Tomate und Mozzarella, geschwärzter Fisch aus der Pfanne, Limetten-Tarte mit Zitronencreme und vietnamesische Suppe mit Garnelen und Limette.
+- **Eigene Zutatenlisten und Schritte**, keine Bandnamen, keine Album- oder Songtitel, keine Zitate und keine Quellenangabe — die Rezepte stehen unter dem Tag `rock-cook` und zählen zu den 28 Rock-&-Cook-Rezepten.
+- **14 Seiten gelesen**, davon war eine Seite im Foto unlesbar; dieses Gericht wurde nicht übernommen.
+
+### Abgleich aller abfotografierten Seiten: 8 fehlende Gerichte ergänzt
+- **Alle 40 Seiten der übrigen Fotostrecken wurden Seite für Seite ausgelesen** und mit dem Bestand abgeglichen. Bereits vorhanden waren rund 70 Gerichte (Topfengitter, Maroninnockerl, Raffaello-Schnitten, Kokosbusserl, Lambadaschnitten, Biologischer Rotweinkuchen, Schokoladentorte, Ameisenhaufen-Schnitten, Ananas-Malakoff-Torte, Apfelgugelhupf, Ekakaffee-Sahneschnitten, Schwedenbomben-Torte, Ribiselkuchen, Novak-Schnitten, Erdäpfel-Bärlauch-Strudel, Kaffee-Gugelhupf, Karottenkorte, Bananenbrot, Haselnußroulade, Buttermilchschnitten, Pikante Schnecken und mehr).
+- **Neu ergänzt und neu formuliert:** Joghurttorte mit Obst, Fruchtikuss mit Fruchtglas, Apfelschnitten mit Apfelmus, gebackene Apfelschnitte aus Mürbeteig, Hühncurry à la Madras, gefülltes Brot mit Prosciutto, Nuss- und Marmeladen-Knödel sowie Zitronen-Hefeteig mit Vanille.
+- **Bestand:** 730 Rezepte, 6942 Zutaten, 3454 Schritte, 730 KI-Fotos, davon 457 Rezepte mit Beilagen.
+
+### 121 neue Rezepte in drei neuen Kategorien
+- **Fingerfood (24 Rezepte):** Samosa, Pakora, Gyoza, Dim-Sum-Häckchen, Chicken Wings, Saté-Spieße, Acar, Lumpia, Bakwan, Curry-Puff, Bruschetta, Arancini, Käse-Gemüse-Croquetten, Quiche-Bites, Kartoffel-Laibchen, Oliven, Caprese-Spieße, Jakobsmuscheln in Tempura, Chicken Tenders, Nachos sowie Bananen- und Süßkartoffelbällchen.
+- **Tapas (10 Rezepte):** Albóndigas, Gambas al Ajillo, Boquerones en Vinagre, Pimientos del Padrón, Chorizo con Sidra, Tostada con Tomate y Jamón – dazu die vier bereits vorhandenen spanischen Tapas Patatas Bravas, Tortilla Española, Croquetas de Jamón und Pulpo a la Gallega, die dafür in die Kategorie „Tapas" wandern.
+- **Burger (25 Rezepte):** vom klassischen Cheeseburger über Bacon, BBQ, Jalapeño, Chicken-Crispy, Pulled Pork, Lachs, Garnelen, Teriyaki, Münchner Wurst, Avocado, Ei, Bratwurst, Curry, Chili, Leberkäse, Thunfisch, Süßkartoffel, Räucherlachs, Tofu, Hummus und Rübchen bis zum Sweet-and-Spicy-Burger.
+- **Europäische und amerikanische Klassiker:** gebratene Kalbsbrust mit Brotfüllung, Weihnachtsgans mit Kastanien, Kartoffel-Lauch-Cremesuppe, Kaspressknödelsuppe, Flammkuchen, Seeteufelsteaks, Kalbsschnitzel Savoyer Art, Rindergulasch mit Guinness, Hirsch- und Rehragout, Tessiner Risotto, Berner Schweinebraten in Safransauce, Bifteki, Lachsstartar, Ceviche, Momos, Pizzette, Polenta, Seezungenfilet, Wildschweinrücken, Gazpacho, Waldpilzterrine, Paella, Chakalaka-Spareribs, New-World-Gerichte und vieles mehr.
+- **Bestand:** 709 Rezepte, 6701 Zutaten, 3322 Schritte, 709 KI-Fotos.
+
+### Beilagen-Schalter in der App
+- **Neues Feld `sides`:** jedes Rezept kann typische Beilagen, Salate, Saucen und Dips nennen. Für die 121 neuen Rezepte sind sie von Hand gesetzt, für den Altbestand leitet `scripts/recipes/side_dishes.py` passende Vorschläge ab (Salat, Bratkartoffeln, Ofengemüse, Sauce).
+- **Schalter „Beilagen an/aus"** in der Filterleiste: der User blendet die Beilagen im Rezeptdetail, im geteilten Text und im PDF ein oder aus. Die Einstellung bleibt lokal im Browser (localStorage), ohne Tracking.
+- **Bestand:** 436 der 709 Rezepte nennen Beilagen und Saucen.
+
 ### 16 Rezepte: Wokgerichte, asiatische Klassiker und deutsche Gerichte
 - **Neue Kategorie „Wokgerichte"** mit vier chinesischen Wokgerichten: Wok-Hähnchen mit Gemüse (Chǎo Jī Cài), Wok-Rind mit schwarzem Pfeffer (Hēi Pí Niú Ròu), Wok-Garnelen mit Chili (Lóng Xiā) und Wok-Gemüse mit Cashew (Xiāng Guō Shū Cài).
 - **Asiatische Klassiker:** Nasi Goreng mit Hähnchen, Bami Goreng mit Huhn (Mi Goreng), Curryreis mit Puten und Früchten (Nasi Kari), Glasnudelsuppe mit Hühnerfleisch (Jī Tāng Fěn Sī Tāng), Orangenente mit Orangenschale (Chéng Pí Yā), Schweinefleisch Szechuan (Huí Guō Ròu), Schweinefleisch mit Erdnusssauce (Moo Satay) und Kabeljau mit Mango-Sauce (Ikan Mangga).
