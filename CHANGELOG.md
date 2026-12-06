@@ -4,6 +4,18 @@ Alle nennenswerten Änderungen an diesem Projekt werden in dieser Datei dokument
 
 ## [Unreleased] - Dezember 2026
 
+### Zweite Folge abfotografierter Seiten
+- **26 weitere Rezepte**, eigenständig formuliert: Biologischer Rotweinkuchen, Schokoladentorte, Topfen-Pfirsich-Torte, Topfenwelle, Topfengitter, Ananas-Malakoff-Torte, Apfelgugelhupf, Ameisenhaufen-Schnitten, Nutellaschnitten, Schwedenbomben-Schnitten, Schwedenbomben-Torte, Topfencharlotte, Weichselkuchen, Ribiselkuchen, Rocher-Schnitten, Nussrehrücken, Raffaello-Schnitten, Novak-Schnitten, saftiger Obstkuchen, Maroninnockerl, Lido-Schnitten, Kokosbusserl, Lambadaschnitten, Ekakaffee-Sahneschnitten, Marmorkuchen und Tiramisu.
+- **Ergänzt und ohne Quellenangabe** — wie bei der ersten Folge.
+- **Bestand:** 540 Rezepte, 4845 Zutaten, 2366 Schritte, 540 KI-Fotos.
+
+### Tagesrezept zeigt nur Mahlzeiten
+- Das „Rezept des Tages" und „Neu würfeln" ziehen aus den Rezepten ohne Dessert-Tag. Torten, Kuchen und andere Desserts sind damit weiterhin in der Sammlung, aber nie als Tagesvorschlag.
+- Test im Browser-Smoke-Test: das Tagesrezept muss eine Mahlzeit sein.
+
+### Gan Bian Beer wird zu Gan Bian Beef
+- Das Rezept aus der Sammlung ist keine Peking-Ente, sondern Peking-Rind: gebratenes Rinderfleisch mit knusprigen Pfannkuchen, Frühlingszwiebeln und einer glänzenden Sojasauce. Titel, Zutaten, Schritte und Foto wurden angepasst.
+
 ### 24 Rezepte aus abfotografierten Seiten
 - **Eigenständig formuliert:** Aus 20 fotografierten Seiten der Sammlung (Kochbuch, PDF, Magazin und handschriftliche Notizen) wurden 24 Rezepte neu geschrieben — eigene Zutatenlisten, eigene Reihenfolge, eigene Begründungen im Hausstil („Thema: …“).
 - **Ergänzt zu ganzen Gerichten:** Was auf den Seiten nur ein Teilstück war, wurde vervollständigt: das gefüllte Brot wurde zum Focaccia mit Tomatensalat, die Bananenbrot-Notiz bekam einen Chiasamen-Pudding, das Chili con Carne Reis und Käse, das Curry eine Beilage.

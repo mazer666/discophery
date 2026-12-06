@@ -28,6 +28,13 @@ for _index in range(1, 4):
     except ImportError:
         continue
     ZONE_I.extend(getattr(_module, 'ZONE_I%d' % _index, []))
+
+for _index in range(1, 5):
+    try:
+        _module = importlib.import_module('zone_j%d' % _index)
+    except ImportError:
+        continue
+    ZONE_I.extend(getattr(_module, 'ZONE_J%d' % _index, []))
 import os as _os
 HERE = _os.path.dirname(_os.path.abspath(__file__))
 ROOT = _os.path.dirname(_os.path.dirname(HERE))

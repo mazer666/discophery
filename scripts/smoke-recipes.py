@@ -209,6 +209,13 @@ with sync_playwright() as p:
     t2 = page.inner_text('.recipe-daily__title').strip()
     check('Neu wuerfeln aendert das Tagesrezept', t1 != t2, '%s -> %s' % (t1, t2))
 
+    # 10b) Das Tagesrezept muss eine Mahlzeit sein, keine Torte
+    daily_title = page.inner_text('.recipe-daily__title').strip()
+    daily_recipe = next((r for r in DATA['recipes'] if r['title'] == daily_title), None)
+    check('Tagesrezept ist eine Mahlzeit statt Dessert',
+          daily_recipe is not None and 'dessert' not in (daily_recipe.get('tags') or []),
+          daily_title)
+
     # 11) Fehler
     check('Keine Seitenfehler', not page_errors, page_errors[:3])
     recipe_errors = [e for e in console_errors

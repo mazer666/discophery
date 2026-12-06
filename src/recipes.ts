@@ -476,16 +476,28 @@ export function dailyIndex(key: string, total: number): number {
   return hashString('discophery-' + key) % total;
 }
 
+/**
+ * Kandidaten für das Tagesrezept.
+ *
+ * Nur Gerichte, die für sich eine Mahlzeit ergeben: Desserts wie Torten oder
+ * Kuchen fallen heraus, weil sie als Tagesvorschlag kein Essen sind.
+ */
+export function dailyCandidates(recipes: Recipe[]): Recipe[] {
+  const meals = recipes.filter((r) => (r.tags || []).indexOf('dessert') === -1);
+  return meals.length > 0 ? meals : recipes;
+}
+
 /** Rezept des Tages: gespeicherte Auswahl von heute, sonst deterministisch. */
 export function getDailyRecipe(recipes: Recipe[], now: Date = new Date()): Recipe | null {
   if (recipes.length === 0) return null;
   const key = dateKey(now);
+  const pool = dailyCandidates(recipes);
   const state = readJson<DailyState | null>(CONFIG.STORAGE_KEYS.RECIPE_DAILY, null);
   if (state && state.date === key) {
-    const found = recipes.find((r) => r.id === state.id);
+    const found = pool.find((r) => r.id === state.id);
     if (found) return found;
   }
-  const recipe = recipes[dailyIndex(key, recipes.length)];
+  const recipe = pool[dailyIndex(key, pool.length)];
   writeJson(CONFIG.STORAGE_KEYS.RECIPE_DAILY, { date: key, id: recipe.id });
   return recipe;
 }
@@ -493,12 +505,13 @@ export function getDailyRecipe(recipes: Recipe[], now: Date = new Date()): Recip
 /** Würfelt ein anderes Rezept für heute aus. */
 export function rerollDaily(recipes: Recipe[], now: Date = new Date()): Recipe | null {
   if (recipes.length === 0) return null;
+  const pool = dailyCandidates(recipes);
   const current = getDailyRecipe(recipes, now);
-  let pick = recipes[Math.floor(Math.random() * recipes.length)];
-  if (recipes.length > 1) {
+  let pick = pool[Math.floor(Math.random() * pool.length)];
+  if (pool.length > 1) {
     let guard = 0;
     while (current && pick.id === current.id && guard < 20) {
-      pick = recipes[Math.floor(Math.random() * recipes.length)];
+      pick = pool[Math.floor(Math.random() * pool.length)];
       guard += 1;
     }
   }

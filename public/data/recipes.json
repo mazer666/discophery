@@ -3,12 +3,12 @@
  "generated": "2026-12-05",
  "source": "Meine_Rezeptsammlung_2026.pdf",
  "counts": {
-  "total": 514,
+  "total": 540,
   "afrika": 20,
   "asien": 94,
   "australien": 16,
   "einzelrezepte": 26,
-  "europa": 188,
+  "europa": 214,
   "klassiker": 4,
   "lateinamerika": 31,
   "naher-osten": 11,
@@ -56100,44 +56100,49 @@
    "sourceLabel": "Quelle: eigene Rezeptsammlung (Discophery)"
   },
   {
-   "id": "gan-bian-beer",
-   "title": "Gan Bian Beer",
+   "id": "gan-bian-beef",
+   "title": "Gan Bian Beef",
    "collection": "einzelrezepte",
    "region": "Asien",
    "category": "China",
    "servings": 4,
    "servingsEstimated": true,
    "servingsNote": "Portionsangabe als Richtwert.",
-   "image": "gan-bian-beer.webp",
+   "image": "gan-bian-beef.webp",
    "imageSource": "ai",
-   "description": "Peking Duck mit süß-saurer Pflaumensauce, Mandarinen und geröstetem Sesam.",
-   "tip": "Die Ente vor dem Aufschneiden gut ruhen lassen, damit der Saft beim Zerteilen nicht ausläuft.",
+   "description": "Knusprig gebratenes Rinderfleisch mit gebratenen Pfannkuchen, Frühlingszwiebeln und einer glänzenden Sojasauce.",
+   "tip": "Das Fleisch erst kurz vor dem Anrichten anbraten, dann bleibt es innen zart und außen knusprig.",
    "details": [
     {
      "label": "Zeit",
-     "value": "ca. 90 Minuten"
+     "value": "ca. 35 Minuten"
+    },
+    {
+     "label": "Gerät",
+     "value": "Wok oder flache Pfanne"
     }
    ],
    "tags": [
     "ein-topf",
-    "protein"
+    "protein",
+    "schnell"
    ],
    "dataNotes": [],
    "origin": "eigen",
    "sourcePages": [],
    "ingredients": [
     {
-     "amount": 1.5,
-     "unit": "kg",
-     "item": "Ente (in vier Teile zerteilt)",
+     "amount": 500.0,
+     "unit": "g",
+     "item": "Rinderhüfte (in dünne Scheiben geschnitten)",
      "note": null,
      "group": null,
      "estimated": false
     },
     {
-     "amount": 120.0,
-     "unit": "g",
-     "item": "Pflaumen (getrocknet und in Streifen geschnitten)",
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Speisestärke",
      "note": null,
      "group": null,
      "estimated": false
@@ -56145,31 +56150,87 @@
     {
      "amount": 4.0,
      "unit": "EL",
-     "item": "Hoisin-Sauce",
+     "item": "Sojasauce",
      "note": null,
      "group": null,
      "estimated": false
     },
     {
      "amount": 2.0,
-     "unit": "",
-     "item": "Mandarinen (in Spalten)",
+     "unit": "EL",
+     "item": "Shaoxing-Weißwein",
      "note": null,
      "group": null,
      "estimated": false
     },
     {
-     "amount": 40.0,
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Reisessig",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Zucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 4.0,
+     "unit": "EL",
+     "item": "neutrales Öl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 8.0,
+     "unit": "",
+     "item": "chinesische Pfannkuchen (in Streifen geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Bund",
+     "item": "Frühlingszwiebeln (in feine Ringe geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "",
+     "item": "Knoblauchzehen (fein gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 20.0,
      "unit": "g",
-     "item": "Honig",
+     "item": "Ingwer (fein gerieben)",
      "note": null,
      "group": null,
      "estimated": false
     },
     {
-     "amount": 2.0,
+     "amount": 1.0,
      "unit": "",
-     "item": "Knoblauchzehen (zerdrückt)",
+     "item": "Chili (in feine Ringe geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Sesamöl",
      "note": null,
      "group": null,
      "estimated": false
@@ -56189,59 +56250,31 @@
      "note": null,
      "group": null,
      "estimated": false
-    },
-    {
-     "amount": 1.0,
-     "unit": "Bund",
-     "item": "Frühlingszwiebeln (in Ringe geschnitten)",
-     "note": null,
-     "group": null,
-     "estimated": false
-    },
-    {
-     "amount": 2.0,
-     "unit": "EL",
-     "item": "Sesam (geröstet)",
-     "note": null,
-     "group": null,
-     "estimated": false
-    },
-    {
-     "amount": 500.0,
-     "unit": "ml",
-     "item": "Salzwasser (für das Garen)",
-     "note": null,
-     "group": null,
-     "estimated": false
-    },
-    {
-     "amount": 200.0,
-     "unit": "ml",
-     "item": "Wasser (für die Sauce)",
-     "note": null,
-     "group": null,
-     "estimated": false
     }
    ],
    "steps": [
     {
-     "text": "Ente marinieren: Die Ente mit 4 EL Hoisin-Sauce, 40 g Honig, den 2 Knoblauchzehen und 1 TL Salz gründlich einreiben und 30 Minuten ziehen lassen.",
+     "text": "Fleisch vorbereiten: Die Rinderhüfte in dünne Scheiben schneiden, mit 2 EL Speisestärke, 2 EL Sojasauce und 2 EL neutrales Öl vermengen und 15 Minuten ziehen lassen.",
      "group": null
     },
     {
-     "text": "Ente garen: Die Ente in einen Topf legen, Salzwasser angießen und bei niedriger Hitze etwa 60 Minuten garen, bis das Fleisch zart ist.",
+     "text": "Sauce anrühren: Die restliche Sojasauce mit dem Shaoxing-Weißwein, dem Reisessig, dem Zucker und dem Sesamöl verrühren, bis sich der Zucker gelöst hat.",
      "group": null
     },
     {
-     "text": "Haut knusprig braten: Die Ente herausnehmen, die Haut nach unten in eine trockene Pfanne legen und 10 Minuten bei starker Hitze braten, bis sie goldbraun und knusprig ist.",
+     "text": "Pfannkuchen braten: Die chinesischen Pfannkuchen in Streifen schneiden und im restlichen neutralen Öl knusprig goldbraun braten, dann herausnehmen und auf Küchenpapier abtropfen lassen.",
      "group": null
     },
     {
-     "text": "Sauce kochen: Die Pflaumen mit 200 ml Wasser 15 Minuten kochen, mit 1 TL Honig glätten und die Mandarinen hinzufügen.",
+     "text": "Fleisch anbraten: Den Ingwer, die Knoblauchzehen und den Chili im Wok kurz anbraten, die Rinderhüfte dazugeben und 3–4 Minuten scharf unter Rühren anbraten, bis sie goldbraun ist.",
      "group": null
     },
     {
-     "text": "Gericht anrichten: Die Ente in dünne Scheiben schneiden, mit dem Basmati-Reis, der Sauce, den Frühlingszwiebeln und dem Sesam anrichten.",
+     "text": "Sauce anbraten: Die Sauce dazugeben und unter ständigem Rühren 2 Minuten kochen, bis sie dicklich wird und die Rinderhüfte glänzt.",
+     "group": null
+    },
+    {
+     "text": "Anrichten: Die chinesischen Pfannkuchen unter das Fleisch mischen, mit den Frühlingszwiebeln bestreuen und mit dem gekochten Basmati-Reis servieren.",
      "group": null
     }
    ],
@@ -60515,6 +60548,4448 @@
     },
     {
      "text": "Kipferl backen: Die Kipferl bei 175 °C etwa 35 Minuten backen, bis sie goldbraun sind und die Streusel knusprig werden. Das Blech mit den Kipferl aus dem Ofen nehmen und 10 Minuten auskühlen lassen.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "bio-rotweinkuchen",
+   "title": "Biologischer Rotweinkuchen",
+   "collection": "europa",
+   "region": "Europa",
+   "category": "Österreich",
+   "servings": 10,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "bio-rotweinkuchen.webp",
+   "imageSource": "ai",
+   "description": "Ein saftiger Trockenkuchen aus Topfen und Vollkornmehl, der mit Bio-Rotwein, Kakao und Kochschokolade dunkel und kräftig abgeschmeckt ist.",
+   "tip": "Den Rotwein nur in kleinen Portionen einrühren, sonst wird der Teig zu flüssig und der Kuchen fällt auseinander.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "60 Minuten"
+    },
+    {
+     "label": "Temperatur",
+     "value": "200 °C"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "dessert",
+    "backen"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 250.0,
+     "unit": "g",
+     "item": "Topfen",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 250.0,
+     "unit": "g",
+     "item": "Vollkornmehl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "g",
+     "item": "Rohrzucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 6.0,
+     "unit": "",
+     "item": "Eier (verquirlt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Backpulver",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 125.0,
+     "unit": "g",
+     "item": "Kochschokolade",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 125.0,
+     "unit": "ml",
+     "item": "Bio-Rotwein",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Packung",
+     "item": "Vanillezucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Zimt",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Kakao",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Schokostreusel",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Packung",
+     "item": "Vanilleschote",
+     "note": null,
+     "group": "Vanillesauce",
+     "estimated": false
+    },
+    {
+     "amount": 250.0,
+     "unit": "ml",
+     "item": "Milch",
+     "note": null,
+     "group": "Vanillesauce",
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Staubzucker",
+     "note": null,
+     "group": "Vanillesauce",
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Teig cremig rühren: Den Topfen mit den Eiern und dem Rohrzucker einige Minuten cremig rühren, bis die Masse heller und glatt ist. Den Vanillezucker sowie eine Prise Salz unterrühren.",
+     "group": null
+    },
+    {
+     "text": "Rotwein einarbeiten: Den Bio-Rotwein in kleinen Portionen unter die Masse ziehen und dazwischen weiter rühren, bis die Flüssigkeit vollständig verschwunden ist. Der Teig bleibt geschmeidig.",
+     "group": null
+    },
+    {
+     "text": "Trockene Zutaten mischen: Vollkornmehl, Backpulver, Zimt und Kakao in einer Schale gut vermengen. Diese Mischung und die zerlassene Kochschokolade abwechselnd unter den Teig heben.",
+     "group": null
+    },
+    {
+     "text": "Form füllen: Eine Springform fetten und mit etwas Vollkornmehl ausstreifen. Den Teig hineingießen, die Oberfläche glatt streichen und die Schokostreusel gleichmäßig darauf verteilen.",
+     "group": null
+    },
+    {
+     "text": "Kuchen backen: Den Kuchen bei 200 °C etwa 50 Minuten backen, bis er dunkel goldbraun ist und ein Holzspieß trocken herauskommt. Die Form kurz im Ofen ruhen lassen.",
+     "group": null
+    },
+    {
+     "text": "Vanillesauce anrühren: Die Vanilleschote aufschneiden und mit der Milch und dem Staubzucker aufkochen, bis sie sich auflöst. Die Sauce glatt rühren und warm zu dem Kuchen reichen.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "schokoladentorte-mit-schokoladencreme",
+   "title": "Schokoladentorte mit Schokoladencreme",
+   "collection": "europa",
+   "region": "Europa",
+   "category": "Deutschland",
+   "servings": 12,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "schokoladentorte-mit-schokoladencreme.webp",
+   "imageSource": "ai",
+   "description": "Ein saftiger Schokoladenboden in zwei Schichten, gefüllt und glatt gestrichen mit einer intensiven Creme aus Zartbitterkuvertüre und Schlagobers.",
+   "tip": "Die Böden erst auskühlen lassen, bevor sie halbiert werden, sonst reißt die warme Schokolade beim Schneiden.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "90 Minuten"
+    },
+    {
+     "label": "Temperatur",
+     "value": "180 °C"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "dessert",
+    "backen"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 200.0,
+     "unit": "g",
+     "item": "Weizenmehl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "g",
+     "item": "Zucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "g",
+     "item": "Butter (weich)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "g",
+     "item": "Kochschokolade",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 5.0,
+     "unit": "",
+     "item": "Eier (verquirlt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Backpulver",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 300.0,
+     "unit": "ml",
+     "item": "Schlagobers",
+     "note": null,
+     "group": "Creme",
+     "estimated": false
+    },
+    {
+     "amount": 150.0,
+     "unit": "g",
+     "item": "Zartbitterkuvertüre",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Butter (für die Creme)",
+     "note": null,
+     "group": "Creme",
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Staubzucker",
+     "note": null,
+     "group": "Creme",
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "g",
+     "item": "Puderzucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Vanille",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 150.0,
+     "unit": "g",
+     "item": "Himbeeren (frisch)",
+     "note": null,
+     "group": "Garnitur",
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Teig cremig rühren: Die weiche Butter mit dem Zucker und den Eiern mehrere Minuten cremig rühren, bis die Masse hell und luftig ist. Vanille und die erweichte Kochschokolade unterrühren.",
+     "group": null
+    },
+    {
+     "text": "Mehl unterheben: Das gesiebte Weizenmehl mit dem Backpulver unter den Teig ziehen und nur leicht verrühren, damit die Luftigkeit erhalten bleibt. Den Teig in zwei gefettete Springformen geben.",
+     "group": null
+    },
+    {
+     "text": "Böden backen: Die Böden bei 180 °C langsam backen, bis die Oberfläche fest ist und sich ein Stück vom Rand löst. Danach etwas abkühlen lassen und waagerecht halbieren.",
+     "group": null
+    },
+    {
+     "text": "Schokoladencreme kochen: Die Zartbitterkuvertüre mit der Butter und dem Staubzucker sanft schmelzen. Das Schlagobers unterrühren und die Creme kalt stellen, bis sie dickflüssig bleibt.",
+     "group": null
+    },
+    {
+     "text": "Torte füllen: Die Böden mit der Schokoladencreme bestreichen und übereinander legen. Die Oberfläche glatt streichen und den Puderzucker gleichmäßig darüber sieben.",
+     "group": null
+    },
+    {
+     "text": "Torte servieren: Die Torte gut kalt stellen und in Stücke schneiden. Jedes Stück mit Schlagobers und den frischen Himbeeren anrichten.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "topfen-pfirsich-torte",
+   "title": "Topfen-Pfirsich-Torte",
+   "collection": "europa",
+   "region": "Europa",
+   "category": "Österreich",
+   "servings": 10,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "topfen-pfirsich-torte.webp",
+   "imageSource": "ai",
+   "description": "Ein leichter Biskuitboden mit einer cremigen Topfengelatine-Füllung, die mit Zitrone und Vanille abgeschmeckt und mit Pfirsichspalten belegt ist.",
+   "tip": "Die Gelatine nur in warmem, nicht heißem Pfirsichsaft auflösen, sonst gerinnt die Füllung nicht sauber.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "70 Minuten"
+    },
+    {
+     "label": "Temperatur",
+     "value": "180 °C"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "dessert",
+    "backen"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 100.0,
+     "unit": "g",
+     "item": "Butter (weich)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "g",
+     "item": "Zucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "",
+     "item": "Dotter",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "",
+     "item": "Eiklar (geschlagen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 130.0,
+     "unit": "g",
+     "item": "Weizenmehl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Backpulver",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 500.0,
+     "unit": "g",
+     "item": "Topfen",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "g",
+     "item": "Staubzucker",
+     "note": null,
+     "group": "Füllung",
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Packung",
+     "item": "Vanillezucker",
+     "note": null,
+     "group": "Füllung",
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Zitrone (unbehandelt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 250.0,
+     "unit": "ml",
+     "item": "Schlagobers",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 8.0,
+     "unit": "Blatt",
+     "item": "Gelatine",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Dose",
+     "item": "Pfirsichspalten (abgetropft)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "ml",
+     "item": "Pfirsichsaft (aus der Dose)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Boden zubereiten: Die Butter mit dem Zucker und den Dottern schaumig rühren. Das gesiebte Weizenmehl mit dem Backpulver und dem Eiklar abwechselnd unterheben und in eine gefettete Form geben.",
+     "group": null
+    },
+    {
+     "text": "Boden backen: Den Teig bei 180 °C goldbraun backen und kurz im Ofen trocknen lassen. Den Boden vorsichtig aus der Form lösen und dort auskühlen lassen.",
+     "group": null
+    },
+    {
+     "text": "Topfencreme verrühren: Den Topfen mit dem Staubzucker, dem Vanillezucker und dem Saft der Zitrone glatt verrühren. Die Gelatine in etwas warmem Pfirsichsaft auflösen und zur Creme geben.",
+     "group": null
+    },
+    {
+     "text": "Creme aufschlagen: Das Schlagobers steif schlagen und unter die Topfencreme heben, ohne die Creme zu überarbeiten. Die Füllung gleichmäßig über den Boden streichen.",
+     "group": null
+    },
+    {
+     "text": "Torte garnieren: Die Oberfläche mit den Pfirsichspalten belegen und die Torte bis zum Servieren kühlen. Jede Portion mit Schlagobers und Pfirsichspalten anrichten.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "topfenwelle",
+   "title": "Topfenwelle",
+   "collection": "europa",
+   "region": "Europa",
+   "category": "Österreich",
+   "servings": 12,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "topfenwelle.webp",
+   "imageSource": "ai",
+   "description": "Ein heller, saftiger Rührkuchen mit einer Schicht Topfencreme zwischen zwei Teiglagen, oben dunkel abgetoastet und mit Rum gewürzt.",
+   "tip": "Die untere Teighälfte nur knapp goldbraun backen, damit die Welle beim Stürzen nicht reißt.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "60 Minuten"
+    },
+    {
+     "label": "Temperatur",
+     "value": "150 °C"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "dessert",
+    "backen"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 150.0,
+     "unit": "g",
+     "item": "Butter (weich)",
+     "note": null,
+     "group": "Teig",
+     "estimated": false
+    },
+    {
+     "amount": 150.0,
+     "unit": "g",
+     "item": "Zucker",
+     "note": null,
+     "group": "Teig",
+     "estimated": false
+    },
+    {
+     "amount": 4.0,
+     "unit": "",
+     "item": "Dotter (für den Teig)",
+     "note": null,
+     "group": "Teig",
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Packung",
+     "item": "Vanillezucker (für den Teig)",
+     "note": null,
+     "group": "Teig",
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Rum",
+     "note": null,
+     "group": "Teig",
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "ml",
+     "item": "lauwarme Milch",
+     "note": null,
+     "group": "Teig",
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "g",
+     "item": "griffiges Mehl",
+     "note": null,
+     "group": "Teig",
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Packung",
+     "item": "Backpulver",
+     "note": null,
+     "group": "Teig",
+     "estimated": false
+    },
+    {
+     "amount": 6.0,
+     "unit": "",
+     "item": "Eiklar (geschlagen)",
+     "note": null,
+     "group": "Teig",
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Kakao",
+     "note": null,
+     "group": "Teig",
+     "estimated": false
+    },
+    {
+     "amount": 500.0,
+     "unit": "g",
+     "item": "Topfen",
+     "note": null,
+     "group": "Topfenmasse",
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "",
+     "item": "Dotter (für die Topfenmasse)",
+     "note": null,
+     "group": "Topfenmasse",
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Packung",
+     "item": "Vanillezucker (für die Topfenmasse)",
+     "note": null,
+     "group": "Topfenmasse",
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "ml",
+     "item": "Schlagobers (geschlagen)",
+     "note": null,
+     "group": "Beilage",
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Teig schaumig rühren: Butter, Dotter, Zucker, Vanillezucker und Rum schaumig rühren. Die lauwarme Milch nach und nach unterrühren, bis die Masse glatt und cremig ist.",
+     "group": null
+    },
+    {
+     "text": "Mehl einrühren: Das griffige Mehl mit dem Backpulver versieben und abwechselnd mit dem geschlagenen Eiklar unter den Teig heben. Den Teig kurz ruhen lassen, bis er sich setzt.",
+     "group": null
+    },
+    {
+     "text": "Topfenmasse anrühren: Den Topfen mit den Dottern und dem Vanillezucker cremig verrühren. Die Masse muss dickflüssig und glatt sein, ohne Klümpchen.",
+     "group": null
+    },
+    {
+     "text": "Blech füllen: Die Hälfte des Teigs auf ein befettetes Backblech streichen und die Topfenmasse gleichmäßig daraufgeben. Die zweite Teighälfte mit dem Kakao abrühren und darüberziehen.",
+     "group": null
+    },
+    {
+     "text": "Welle backen: Das Blech bei 150 °C etwa 45 Minuten backen, bis die Oberfläche fest und dunkel ist. Den Kuchen etwas abkühlen lassen und in Stücke schneiden.",
+     "group": null
+    },
+    {
+     "text": "Welle servieren: Jedes Stück mit dem geschlagenen Schlagobers anrichten und den Kuchen lauwarm auf einer Platte servieren.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "topfengitter",
+   "title": "Topfengitter",
+   "collection": "europa",
+   "region": "Europa",
+   "category": "Deutschland",
+   "servings": 10,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "topfengitter.webp",
+   "imageSource": "ai",
+   "description": "Ein heller Biskuitboden, auf den die Topfencreme in dicken Bahnen gespritzt und mit einem Gitter aus Teig überzogen wird.",
+   "tip": "Die Ränder der aufgespritzten Bahnen vor dem Backen sauber abschneiden, dann bleibt das Gitter klar und gleichmäßig.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "45 Minuten"
+    },
+    {
+     "label": "Temperatur",
+     "value": "180 °C"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "dessert",
+    "backen"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 160.0,
+     "unit": "g",
+     "item": "Kristallzucker",
+     "note": null,
+     "group": "Teig",
+     "estimated": false
+    },
+    {
+     "amount": 5.0,
+     "unit": "",
+     "item": "Dotter (für den Teig)",
+     "note": null,
+     "group": "Teig",
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "ml",
+     "item": "lauwarmes Wasser",
+     "note": null,
+     "group": "Teig",
+     "estimated": false
+    },
+    {
+     "amount": 5.0,
+     "unit": "",
+     "item": "Eiklar (geschlagen)",
+     "note": null,
+     "group": "Teig",
+     "estimated": false
+    },
+    {
+     "amount": 160.0,
+     "unit": "g",
+     "item": "Mehl",
+     "note": null,
+     "group": "Teig",
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Packung",
+     "item": "Backpulver",
+     "note": null,
+     "group": "Teig",
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Öl",
+     "note": null,
+     "group": "Teig",
+     "estimated": false
+    },
+    {
+     "amount": 250.0,
+     "unit": "g",
+     "item": "Topfen",
+     "note": null,
+     "group": "Füllung",
+     "estimated": false
+    },
+    {
+     "amount": 35.0,
+     "unit": "g",
+     "item": "Staubzucker (für die Füllung)",
+     "note": null,
+     "group": "Füllung",
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "",
+     "item": "Dotter (für die Füllung)",
+     "note": null,
+     "group": "Füllung",
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Packung",
+     "item": "Vanillezucker",
+     "note": null,
+     "group": "Füllung",
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Packung",
+     "item": "Vanilleschote",
+     "note": null,
+     "group": "Vanillesauce",
+     "estimated": false
+    },
+    {
+     "amount": 250.0,
+     "unit": "ml",
+     "item": "Milch",
+     "note": null,
+     "group": "Vanillesauce",
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Staubzucker (für die Vanillesauce)",
+     "note": null,
+     "group": "Vanillesauce",
+     "estimated": false
+    },
+    {
+     "amount": 150.0,
+     "unit": "g",
+     "item": "Beeren (frisch)",
+     "note": null,
+     "group": "Garnitur",
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Teig schaumig rühren: Kristallzucker, Dotter, Öl und das lauwarme Wasser schaumig rühren, bis der Zucker sich aufgelöst hat. Das Mehl mit dem Backpulver gesiebt unterheben.",
+     "group": null
+    },
+    {
+     "text": "Eiklar einsetzen: Das Eiklar zu festem Schnee schlagen und in drei Portionen unter den Teig heben. Die Masse bleibt dadurch luftig und locker.",
+     "group": null
+    },
+    {
+     "text": "Blech vorbereiten: Den Teig auf ein befettetes Backblech streichen und gleichmäßig glatt ziehen. Das Blech dünn mit Mehl bestäuben, damit nichts anklebt.",
+     "group": null
+    },
+    {
+     "text": "Topfencreme rühren: Topfen, Staubzucker, Dotter und Vanillezucker cremig rühren, bis eine glatte dicke Masse entsteht. Mit einem Spritzsack in dicken Bahnen auf den Teig spritzen.",
+     "group": null
+    },
+    {
+     "text": "Gitter ziehen: Die Bahnen überkreuzen zu einem Gitter und die Ränder sauber abschneiden. Bei 180 °C etwa 30 Minuten backen, bis das Gitter goldbraun ist.",
+     "group": null
+    },
+    {
+     "text": "Gitter servieren: Den Kuchen leicht auskühlen lassen und in Stücke schneiden. Warm mit der Sauce aus Milch, Vanilleschote und Staubzucker sowie den Beeren servieren.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "ananas-malakoff-torte",
+   "title": "Ananas-Malakoff-Torte",
+   "collection": "europa",
+   "region": "Europa",
+   "category": "Deutschland",
+   "servings": 12,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "ananas-malakoff-torte.webp",
+   "imageSource": "ai",
+   "description": "Eine schichtige Biskotten-Torte mit einer luftigen Ananas-Ei-Creme, die über Nacht kalt gestellt und mit Schlagobers garniert wird.",
+   "tip": "Die Torte unbedingt über Nacht kühlen, erst dann stehen die Schichten fest und lassen sich sauber schneiden.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "80 Minuten"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "dessert",
+    "backen"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 500.0,
+     "unit": "ml",
+     "item": "Ananassaft",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Dose",
+     "item": "Ananasstücke (abgetropft)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "",
+     "item": "Dotter",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Speisestärke",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 60.0,
+     "unit": "g",
+     "item": "Zucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "",
+     "item": "Eiklar (geschlagen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 300.0,
+     "unit": "ml",
+     "item": "Schlagobers (für die Creme)",
+     "note": null,
+     "group": "Creme",
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "g",
+     "item": "Biskotten",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 250.0,
+     "unit": "ml",
+     "item": "Schlagobers (zum Verzieren)",
+     "note": null,
+     "group": "Verzierung",
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Vanillezucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 150.0,
+     "unit": "g",
+     "item": "Beeren (frisch)",
+     "note": null,
+     "group": "Garnitur",
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Pudding anrühren: Einen Teil des Ananassafts mit der Speisestärke und den Dottern glattrühren, bis keine Klümpchen mehr sichtbar sind.",
+     "group": null
+    },
+    {
+     "text": "Pudding kochen: Den restlichen Ananassaft mit dem Zucker und dem Vanillezucker aufkochen. Den angerührten Pudding unterrühren und die Masse bis zur dicken Konsistenz kochen.",
+     "group": null
+    },
+    {
+     "text": "Creme vollenden: Die geschlagenen Eiklar unter die heiße Creme heben. Danach das Schlagobers vorsichtig unterheben, damit die Creme luftig bleibt.",
+     "group": null
+    },
+    {
+     "text": "Form schichten: Eine Springform mit Biskotten auslegen und die Creme darüber geben. Schichtweise weiterfüllen und die oberste Lage mit Biskotten abschließen.",
+     "group": null
+    },
+    {
+     "text": "Torte kühlen: Die gefüllte Form über Nacht in den Kühlschrank stellen, bis die Schichten fest werden. Vor dem Servieren die Torte aus der Form lösen.",
+     "group": null
+    },
+    {
+     "text": "Torte anrichten: Die Torte mit dem Schlagobers bestreichen und mit halbierten Biskotten und Ananasstücken garnieren. Dazu die Beeren reichen.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "apfelgugelhupf",
+   "title": "Apfelgugelhupf",
+   "collection": "europa",
+   "region": "Europa",
+   "category": "Deutschland",
+   "servings": 10,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "apfelgugelhupf.webp",
+   "imageSource": "ai",
+   "description": "Ein saftiger Hefekuchen mit geriebenen Äpfeln und gehackten Nüssen, der warm mit Staubzucker und Kaffee serviert wird.",
+   "tip": "Den Teig erst in eine gefettete und bemehlte Gugelhupfform geben, sonst lässt sich der fertige Kuchen schwer herauslösen.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "70 Minuten"
+    },
+    {
+     "label": "Temperatur",
+     "value": "180 °C"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "dessert",
+    "frühstück",
+    "backen"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 4.0,
+     "unit": "",
+     "item": "Dotter",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 4.0,
+     "unit": "",
+     "item": "Eiklar (geschlagen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 125.0,
+     "unit": "g",
+     "item": "Butter (weich)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 125.0,
+     "unit": "g",
+     "item": "Staubzucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 125.0,
+     "unit": "g",
+     "item": "Mehl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "",
+     "item": "Äpfel (groß, gerieben)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Packung",
+     "item": "Backpulver",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 50.0,
+     "unit": "g",
+     "item": "Nüsse (grob gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Packung",
+     "item": "Vanilledessert",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Zitronensaft",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "ml",
+     "item": "Milch",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "ml",
+     "item": "Kaffee",
+     "note": null,
+     "group": "Beilage",
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Teig schaumig rühren: Die Dotter mit der weichen Butter und dem Staubzucker schaumig rühren, bis die Masse hell und luftig ist. Das Vanilledessert und eine Prise Salz unterrühren.",
+     "group": null
+    },
+    {
+     "text": "Äpfel vorbereiten: Die Äpfel schälen und grob reiben, dann mit dem Zitronensaft betropfen. Mehl, Nüsse und Backpulver abwechselnd unter den Teig heben.",
+     "group": null
+    },
+    {
+     "text": "Eiklar unterheben: Das Eiklar steif schlagen und zusammen mit der Milch vorsichtig unter den Teig ziehen. Den Teig in eine gefettete Gugelhupfform füllen und die Oberfläche glätten.",
+     "group": null
+    },
+    {
+     "text": "Gugelhupf backen: Den Kuchen bei 180 °C etwa 60 Minuten backen, bis ein Holzspieß trocken herauskommt. Den Gugelhupf kurz in der Form ruhen lassen.",
+     "group": null
+    },
+    {
+     "text": "Gugelhupf servieren: Den Gugelhupf mit Staubzucker bestreuen und warm mit dem Kaffee oder der Milch servieren. Das Gebäck bleibt auch am zweiten Tag saftig.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "ameisenhaufen-schnitten",
+   "title": "Ameisenhaufen-Schnitten",
+   "collection": "europa",
+   "region": "Europa",
+   "category": "Deutschland",
+   "servings": 10,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "ameisenhaufen-schnitten.webp",
+   "imageSource": "ai",
+   "description": "Ein saftiger Rührkuchen, der mit Kaffee und Rum durchweicht wird und unter einer samtigen Schokoladencreme mit Schlagober ruht.",
+   "tip": "Den Kuchen vor dem Tränken vollständig auskühlen lassen, sonst wird der Boden weich und matschig.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 80 Minuten"
+    },
+    {
+     "label": "Temperatur",
+     "value": "190 °C"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "dessert",
+    "backen"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 7.0,
+     "unit": "",
+     "item": "Eier (zimmerwarm)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 105.0,
+     "unit": "g",
+     "item": "Staubzucker (für den Teig)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 70.0,
+     "unit": "g",
+     "item": "Mehl (gesiebt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Zitrone (ausgepresst)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 125.0,
+     "unit": "ml",
+     "item": "Kaffee (abgekühlt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "ml",
+     "item": "Rum",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 50.0,
+     "unit": "g",
+     "item": "Butter (weich)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 35.0,
+     "unit": "g",
+     "item": "Staubzucker (für die Füllung)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "EL",
+     "item": "Schokoladencreme",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 250.0,
+     "unit": "ml",
+     "item": "Schlagobers (halb steif geschlagen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 50.0,
+     "unit": "g",
+     "item": "Zartbitterkuvertüre (gerieben)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 150.0,
+     "unit": "ml",
+     "item": "Vanillesauce (zum Servieren)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Teig schaumig schlagen: Die 7 Eier werden mit 105 g Staubzucker kräftig schaumig geschlagen, bis die Masse hell ist und deutlich an Volumen gewinnt. Das dauert etwa 5 Minuten.",
+     "group": null
+    },
+    {
+     "text": "Mehl einrühren: 70 g Mehl und der Saft der Zitrone werden vorsichtig unter die Eiermasse gezogen, bis ein glatter, schwerer Teig entsteht. Der Teig wird in eine gefettete Springform gefüllt und bei 190 °C etwa 30 Minuten goldbraun gebacken.",
+     "group": null
+    },
+    {
+     "text": "Boden tränken: Der ausgekühlte Kuchen wird aus der Form gelöst und gleichmäßig mit 125 ml Kaffee beträufelt, damit er das Wasser aufsaugt. Nach kurzer Zeit wird 100 ml Rum darüber verteilt und ebenfalls einziehen gelassen.",
+     "group": null
+    },
+    {
+     "text": "Füllung anrühren: 50 g weiche Butter werden mit 35 g Staubzucker und 3 EL Schokoladencreme cremig gerührt. Die Hälfte des Schlagobers wird untergehoben und die Füllung gleichmäßig auf den getränkten Boden gestrichen.",
+     "group": null
+    },
+    {
+     "text": "Sahne aufbringen: Das restliche Schlagobers wird steif geschlagen und großzügig auf der Füllung verteilt. Darüber wird 50 g geriebene Zartbitterkuvertüre gestreut, die den Kuchen zusätzlich knusprig macht.",
+     "group": null
+    },
+    {
+     "text": "Schnitten anrichten: Der Kuchen wird in gleichmäßige Stücke geschnitten und kühl gestellt. Zum Servieren wird 150 ml Vanillesauce in kleinen Schalen dazugereicht, gern zusammen mit einer Tasse Kaffee.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "nutellaschnitten",
+   "title": "Nutellaschnitten",
+   "collection": "europa",
+   "region": "Europa",
+   "category": "Deutschland",
+   "servings": 12,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "nutellaschnitten.webp",
+   "imageSource": "ai",
+   "description": "Ein saftiger Schokoladenkuchen in zwei Schichten, überzogen mit dunkler Schokoladencreme, heller Vanillecreme und Schokoflocken.",
+   "tip": "Die Creme erst kurz vor dem Aufbau anrühren, damit sie beim Servieren nicht absackt und die Schnitte nicht zerfließen.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 70 Minuten"
+    },
+    {
+     "label": "Temperatur",
+     "value": "180 °C"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "dessert",
+    "backen"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 6.0,
+     "unit": "",
+     "item": "Dotter (von den Eiern getrennt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 125.0,
+     "unit": "g",
+     "item": "Zucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 125.0,
+     "unit": "ml",
+     "item": "Wasser",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Packung",
+     "item": "Vanillezucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Kakao",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 75.0,
+     "unit": "g",
+     "item": "Schokolade (gerieben)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 75.0,
+     "unit": "g",
+     "item": "Mehl (gesiebt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Packung",
+     "item": "Backpulver",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 6.0,
+     "unit": "",
+     "item": "Eiklar (zu Eischnee geschlagen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "ml",
+     "item": "Schlagobers (steif geschlagen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1000.0,
+     "unit": "ml",
+     "item": "Vanillesauce (für die Creme)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 4.0,
+     "unit": "EL",
+     "item": "Schokoladencreme",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "EL",
+     "item": "Puderzucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 30.0,
+     "unit": "g",
+     "item": "Schokoflocken",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Dottermasse rühren: Die 6 Dotter werden mit 125 g Zucker, 1 Pck Vanillezucker und 125 ml Wasser etwa 5 Minuten schaumig gerührt, bis die Masse heller wird und deutlich steift.",
+     "group": null
+    },
+    {
+     "text": "Kakao einarbeiten: 2 EL Kakao und 75 g geriebene Schokolade werden unter die Dottermasse gerührt, bis eine glänzende dunkle Masse entsteht. 75 g Mehl werden mit 1 Pck Backpulver gesiebt und abwechselnd mit dem zu Eischnee geschlagenen Eiklar untergehoben.",
+     "group": null
+    },
+    {
+     "text": "Teig backen: Der Teig wird in eine gefettete Springform gefüllt und bei 180 °C etwa 25 bis 30 Minuten gebacken. Ein Holzspieß sollte beim Herausziehen feucht, aber nicht flüssig sein.",
+     "group": null
+    },
+    {
+     "text": "Helle Creme anrühren: 600 ml Vanillesauce werden mit 3 EL Puderzucker und 100 ml steif geschlagenem Schlagobers zu einer glatten, festen Creme gerührt und kalt gestellt.",
+     "group": null
+    },
+    {
+     "text": "Braune Creme anrühren: Die restlichen 400 ml Vanillesauce werden mit 4 EL Schokoladencreme und dem restlichen Schlagobers gründlich verrührt. Diese Creme ist dunkler und deutlich aromatischer.",
+     "group": null
+    },
+    {
+     "text": "Schnitten aufbauen: Der ausgekühlte Teig wird in zwei Böden geteilt, zuerst mit der braunen Creme und dann mit der hellen Creme bestrichen. 30 g Schokoflocken werden über die Oberseite gestreut und die übrige Vanillesauce zum Servieren in Schalen gereicht.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "schwedenbomben-schnitten",
+   "title": "Schwedenbomben-Schnitten",
+   "collection": "europa",
+   "region": "Europa",
+   "category": "Österreich",
+   "servings": 12,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "schwedenbomben-schnitten.webp",
+   "imageSource": "ai",
+   "description": "Ein saftiger Schokoladenkuchen mit dunkler Kokoscreme und glänzender Schokoladenglasur, der geschmacklich sehr kräftig ist.",
+   "tip": "Die Glasur erst auftragen, wenn der Boden vollständig ausgekühlt ist, sonst wird sie matt und läuft auseinander.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 70 Minuten"
+    },
+    {
+     "label": "Temperatur",
+     "value": "180 °C"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "dessert",
+    "backen"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 6.0,
+     "unit": "",
+     "item": "Eier (in Dotter und Eiklar getrennt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "g",
+     "item": "Zucker (für den Teig)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Packung",
+     "item": "Vanillezucker (für den Teig)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Packung",
+     "item": "Backpulver",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 25.0,
+     "unit": "g",
+     "item": "Kakao",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 125.0,
+     "unit": "ml",
+     "item": "Wasser",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 125.0,
+     "unit": "ml",
+     "item": "Öl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 250.0,
+     "unit": "g",
+     "item": "Mehl (gesiebt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 125.0,
+     "unit": "ml",
+     "item": "Milch (für den Teig)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "g",
+     "item": "Schokoladenpulver",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Packung",
+     "item": "Vanillezucker (für die Glasur)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 125.0,
+     "unit": "g",
+     "item": "Butter (weich)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "EL",
+     "item": "Staubzucker (für die Creme)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 25.0,
+     "unit": "g",
+     "item": "Kokosette",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 4.0,
+     "unit": "EL",
+     "item": "Milch (für die Glasur)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 40.0,
+     "unit": "g",
+     "item": "Staubzucker (für die Glasur)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 50.0,
+     "unit": "g",
+     "item": "Schokolade (für die Glasur)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 150.0,
+     "unit": "ml",
+     "item": "Vanillesauce (zum Servieren)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Dottermasse schaumig rühren: Die 6 Eier werden getrennt und die Dotter mit 100 g Zucker und 1 Pck Vanillezucker cremig geschlagen, bis die Masse hell ist und an Volumen gewinnt.",
+     "group": null
+    },
+    {
+     "text": "Trockene Zutaten einsieben: 250 g Mehl werden mit 1 Pck Backpulver und 25 g Kakao gesiebt und zusammen mit 125 ml Wasser, 125 ml Öl und 125 ml Milch abwechselnd unter die Dottermasse gezogen. Zuletzt wird das steif geschlagene Eiklar vorsichtig untergehoben.",
+     "group": null
+    },
+    {
+     "text": "Teig backen: Der Teig wird in eine gefettete Springform gefüllt und bei 180 °C etwa 30 Minuten gebacken. Der fertige Boden sollte sich federnd anfühlen und beim Klopfen hohl klingen.",
+     "group": null
+    },
+    {
+     "text": "Kokoscreme anrühren: 125 g weiche Butter werden mit 3 EL Staubzucker cremig gerührt, danach werden 100 g Schokoladenpulver, 1 Pck Vanillezucker und 25 g Kokosette untergehoben. Die dunkle Creme wird gleichmäßig auf den ausgekühlten Teigboden gestrichen.",
+     "group": null
+    },
+    {
+     "text": "Glasur kochen: 4 EL Milch werden mit 40 g Staubzucker aufgekocht und 50 g Schokolade darin unter Rühren geschmolzen. Die Glasur wird etwas abgekühlt und über die Schnitten gegossen, sodass sie bis zum Rand herunterläuft.",
+     "group": null
+    },
+    {
+     "text": "Schnitten servieren: Die bestrichenen Schnitten werden in Stücke geschnitten und kühl gestellt. 150 ml Vanillesauce wird in kleinen Schalen dazugereicht, gern zusammen mit einer Tasse Kaffee.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "schwedenbomben-torte",
+   "title": "Schwedenbomben-Torte",
+   "collection": "europa",
+   "region": "Europa",
+   "category": "Österreich",
+   "servings": 12,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "schwedenbomben-torte.webp",
+   "imageSource": "ai",
+   "description": "Eine koffeinaromatische Biskottentorte aus Mascarpone und steifer Sahne, die über Nacht kühlt und mit einer glatten Kakaocreme überzogen wird.",
+   "tip": "Die Torte muss über Nacht im Kühlschrank stehen, sonst bleibt die Füllung zu weich und die Schnitten zerfallen.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 80 Minuten"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "dessert",
+    "backen"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 250.0,
+     "unit": "g",
+     "item": "Mascarpone",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 250.0,
+     "unit": "ml",
+     "item": "Schlagobers (zur Füllung)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "EL",
+     "item": "Zitronensaft (frisch gepresst)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 30.0,
+     "unit": "",
+     "item": "Biskotten (rund und weich)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "g",
+     "item": "Puderzucker (für die Creme)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Vanille (gemahlen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 250.0,
+     "unit": "g",
+     "item": "Sahne (zu Sahnesteif geschlagen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Instant-Kaffee",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Wasser (für den Kaffee)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Kakao",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "g",
+     "item": "Schokolade (für die Kakaocreme)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 50.0,
+     "unit": "g",
+     "item": "Butter (für die Kakaocreme)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 150.0,
+     "unit": "ml",
+     "item": "Vanillesauce (zum Servieren)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Kaffee anrühren: 2 EL Instant-Kaffee werden mit 2 EL Wasser verrührt und kurz ziehen lassen, bis ein kräftiger Espresso entsteht. Die Flüssigkeit wird in eine flache Schale gegeben, in der die Biskotten getunkt werden.",
+     "group": null
+    },
+    {
+     "text": "Creme anrühren: 250 g Mascarpone werden mit 3 EL Zitronensaft, 100 g Puderzucker und 1 TL Vanille cremig gerührt und mit 250 ml Schlagobers zu einer fluffigen Creme geschlagen, die sich gut streichen lässt.",
+     "group": null
+    },
+    {
+     "text": "Torte schichten: Die Biskotten werden kurz in den Kaffee getunkt und abwechselnd mit der Creme in eine Springform geschichtet. Die oberste Lage bildet eine glatte, gleichmäßige Cremeoberfläche.",
+     "group": null
+    },
+    {
+     "text": "Sahne steif schlagen: 250 g Sahne werden mit 2 EL Instant-Kaffee zu steifem Sahnesteif geschlagen und gleichmäßig auf der Torte verteilt. Die Sahne sollte beim Abheben deutliche Spitzen zeigen und die Oberfläche glatt bedecken.",
+     "group": null
+    },
+    {
+     "text": "Torte kühlen: Die fertige Torte geht über Nacht in den Kühlschrank, damit alle Schichten fest werden. Vor dem Servieren wird sie aus der Form gelöst und rundherum mit aufgestellten Biskotten verziert.",
+     "group": null
+    },
+    {
+     "text": "Kakaocreme aufstreichen: 100 g Schokolade, 1 EL Kakao und 50 g Butter werden über dem Wasserbad zu einer glatten Creme gerührt und großzügig auf die gekühlte Torte gestrichen. Zum Servieren wird 150 ml Vanillesauce in kleinen Schalen dazugereicht.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "topfencharlotte",
+   "title": "Topfencharlotte",
+   "collection": "europa",
+   "region": "Europa",
+   "category": "Österreich",
+   "servings": 10,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "topfencharlotte.webp",
+   "imageSource": "ai",
+   "description": "Eine erfrischende Topfencreme über weichen Biskotten, die kalt gestellt und mit Beeren und Vanillesauce serviert wird.",
+   "tip": "Die Gelatine nur in lauwarmer Milch auflösen, sonst gerinnen die Dotter und die Creme wird körnig.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 45 Minuten"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "dessert",
+    "schnell"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 6.0,
+     "unit": "",
+     "item": "Gelatine (Blätter)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 250.0,
+     "unit": "ml",
+     "item": "Milch (lauwarm)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 500.0,
+     "unit": "g",
+     "item": "Topfen",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "",
+     "item": "Dotter",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 75.0,
+     "unit": "g",
+     "item": "Staubzucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Zitrone (ausgepresst)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 250.0,
+     "unit": "g",
+     "item": "Biskotten (weich)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 250.0,
+     "unit": "g",
+     "item": "Beeren (frisch)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Puderzucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 150.0,
+     "unit": "ml",
+     "item": "Vanillesauce (zum Servieren)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Gelatine auflösen: 6 Blatt Gelatine werden in 250 ml lauwarmer Milch eingeweicht und unter Rühren vollständig aufgelöst. Die Flüssigkeit darf lauwarm, aber nicht heiß sein, sonst gerinnen die Dotter.",
+     "group": null
+    },
+    {
+     "text": "Topfencreme anrühren: 500 g Topfen werden mit 3 Dotter, 75 g Staubzucker und dem Saft der Zitrone glatt verrührt. Die aufgelöste Gelatine wird unter Rühren dazugegeben und die Creme kurz geschlagen, bis sie homogen ist.",
+     "group": null
+    },
+    {
+     "text": "Form schichten: Die Biskotten werden in eine geschmacklose Form geschichtet und mit der Topfencreme bedeckt. Die Oberfläche wird glattgestrichen, damit die Beeren später ruhig darauf liegen bleiben.",
+     "group": null
+    },
+    {
+     "text": "Kühlen und stürzen: Die Charlotte kommt für etwa 3 Stunden in den Kühlschrank, bis die Creme fest und cremig ist. Vor dem Servieren wird sie vorsichtig auf eine Platte gestürzt.",
+     "group": null
+    },
+    {
+     "text": "Garnieren: 250 g Beeren werden mit 2 EL Puderzucker bestreut und kurz gezuckert, damit sie Saft ziehen. Sie werden großzügig über die Charlotte verteilt und 150 ml Vanillesauce in kleinen Schalen dazugereicht.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "weichselkuchen",
+   "title": "Weichselkuchen",
+   "collection": "europa",
+   "region": "Europa",
+   "category": "Österreich",
+   "servings": 12,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "weichselkuchen.webp",
+   "imageSource": "ai",
+   "description": "Ein saftiger Kirschkuchen auf dem Blech, der mit Eischnee bedeckt und mit einer dunklen Schokoladenglasur überzogen wird.",
+   "tip": "Die Weichseln leicht eindrücken, damit sie nicht zu viel Saft an das Blech geben und der Teig darunter trocken bleibt.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 70 Minuten"
+    },
+    {
+     "label": "Gerät",
+     "value": "Backofen"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "dessert",
+    "backen"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 125.0,
+     "unit": "g",
+     "item": "Zucker (für den Teig)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 80.0,
+     "unit": "g",
+     "item": "Butter (zimmerwarm)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 4.0,
+     "unit": "",
+     "item": "Dotter",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 125.0,
+     "unit": "ml",
+     "item": "Milch",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Packung",
+     "item": "Backpulver",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 150.0,
+     "unit": "g",
+     "item": "Mehl (gesiebt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 4.0,
+     "unit": "",
+     "item": "Eiklar (zu Eischnee geschlagen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 75.0,
+     "unit": "g",
+     "item": "Zucker (für den Eischnee)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 400.0,
+     "unit": "g",
+     "item": "Weichseln (entsteint und halbiert)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "g",
+     "item": "Zartbitterkuvertüre (für die Glasur)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 50.0,
+     "unit": "g",
+     "item": "Butter (für die Glasur)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 50.0,
+     "unit": "g",
+     "item": "Puderzucker (für die Glasur)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 150.0,
+     "unit": "ml",
+     "item": "Vanillesauce (zum Servieren)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Teig rühren: 80 g Butter werden mit 125 g Zucker und 4 Dotter schaumig gerührt, bis die Masse cremig ist. 125 ml Milch wird abwechselnd mit dem mit Backpulver vermischten 150 g Mehl unter die Dottermasse gezogen.",
+     "group": null
+    },
+    {
+     "text": "Blech belegen: Der Teig wird gleichmäßig auf ein befettetes Blech gestrichen und 400 g Weichseln werden lückenlos darauf verteilt. Die Früchte werden leicht eingedrückt, damit der Teig darunter nicht austrocknet.",
+     "group": null
+    },
+    {
+     "text": "Kuchen backen: Das Blech kommt in den heißen Ofen, bis der Teig goldbraun und fest ist. Nach dem Backen wird der Eischnee aus 4 Eiklar mit 75 g Zucker steif geschlagen und großzügig auf dem Kuchen verteilt.",
+     "group": null
+    },
+    {
+     "text": "Eischnee überbacken: Der Kuchen wird weitere 10 Minuten überbacken, bis der Eischnee goldbraun ist. Danach muss er vollständig auskühlen, bevor die Glasur aufgetragen wird.",
+     "group": null
+    },
+    {
+     "text": "Glasur herstellen: 100 g Zartbitterkuvertüre wird mit 50 g Butter und 50 g Puderzucker über dem Wasserbad zu einer glatten, glänzenden Glasur gerührt und dünn über den Kuchen gegossen. Die Glasur sollte den Teig bedecken, ohne die Weichseln zu verdecken.",
+     "group": null
+    },
+    {
+     "text": "Kuchen servieren: Der fertige Weichselkuchen wird in Stücke geschnitten und kalt gestellt. 150 ml Vanillesauce wird in kleinen Schalen dazugereicht und die Stücke am selben Tag serviert, solange der Teig saftig bleibt.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "ribiselkuchen",
+   "title": "Ribiselkuchen",
+   "collection": "europa",
+   "region": "Europa",
+   "category": "Österreich",
+   "servings": 10,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "ribiselkuchen.webp",
+   "imageSource": "ai",
+   "description": "Ein saftiger Rührkuchen, der nach dem Backen mit frischen Ribiseln und Streuseln belegt und goldbraun überbacken wird.",
+   "tip": "Die Ribisel nicht zu lange schlagen, sonst verlieren sie ihre Farbe und der Saft läuft auf das Blech.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 75 Minuten"
+    },
+    {
+     "label": "Temperatur",
+     "value": "180 °C"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "dessert",
+    "backen"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 3.0,
+     "unit": "",
+     "item": "Dotter",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 6.0,
+     "unit": "EL",
+     "item": "Wasser",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 25.0,
+     "unit": "g",
+     "item": "Butter (weich)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 75.0,
+     "unit": "g",
+     "item": "Kristallzucker (für den Teig)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Packung",
+     "item": "Vanillezucker (für den Teig)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 125.0,
+     "unit": "g",
+     "item": "Mehl (gesiebt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 0.5,
+     "unit": "Packung",
+     "item": "Backpulver",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 60.0,
+     "unit": "ml",
+     "item": "Milch",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "",
+     "item": "Eiklar (zu Eischnee geschlagen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "g",
+     "item": "Kristallzucker (für die Streusel)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Packung",
+     "item": "Vanillezucker (für die Streusel)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 150.0,
+     "unit": "g",
+     "item": "Ribisel (frisch, entstielt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 150.0,
+     "unit": "ml",
+     "item": "Vanillesauce (zum Servieren)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Dottermasse rühren: 3 Dotter werden mit 6 EL Wasser schaumig gerührt, bis die Masse hell ist. 25 g weiche Butter, 75 g Kristallzucker und 1 Pck Vanillezucker werden hinzugefügt und glatt verrührt.",
+     "group": null
+    },
+    {
+     "text": "Teig herstellen: 125 g Mehl werden mit 0,5 Pck Backpulver gesiebt und abwechselnd mit 60 ml Milch unter die Dottermasse gezogen. Zum Schluss wird das steif geschlagene Eiklar vorsichtig untergehoben.",
+     "group": null
+    },
+    {
+     "text": "Form füllen: Der Teig wird in eine gefettete Springform gegeben und bei 180 °C etwa 30 Minuten gebacken. Der Boden ist fertig, wenn er goldbraun ist und ein Holzspieß sauber herauskommt.",
+     "group": null
+    },
+    {
+     "text": "Ribisel zubereiten: 150 g Ribisel werden mit 100 g Kristallzucker und 1 Pck Vanillezucker geschlagen, bis sich der Zucker auflöst und die Beere Saft ziehen. Die Masse wird gleichmäßig auf dem Teig verteilt.",
+     "group": null
+    },
+    {
+     "text": "Streusel überbacken: Der Kuchen wird weitere 15 Minuten überbacken, bis die Streusel goldbraun sind und karamellartig glänzen. Danach sollte er in der Form etwas abkühlen.",
+     "group": null
+    },
+    {
+     "text": "Kuchen servieren: Der Ribiselkuchen wird in Stücke geschnitten und mit etwas Vanillesauce gereicht. Er schmeckt am selben Tag am besten, bleibt aber bis zum nächsten Morgen saftig und weich.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "rocher-schnitten",
+   "title": "Rocher-Schnitten mit Schokoladenguss",
+   "collection": "europa",
+   "region": "Europa",
+   "category": "Österreich",
+   "servings": 12,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "rocher-schnitten.webp",
+   "imageSource": "ai",
+   "description": "Saftige Schokoschnitten, die mit Vanillesauce und Schlagsahne gefüllt und mit einem glänzenden Schokoladenguss überzogen werden.",
+   "tip": "Die Kokosmasse erst kurz vor dem Aufschneiden aufstreichen, damit die Schnitten sauber bleiben.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 80 Minuten"
+    },
+    {
+     "label": "Temperatur",
+     "value": "180 °C"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "dessert",
+    "backen"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 100.0,
+     "unit": "g",
+     "item": "Butter (weich)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 6.0,
+     "unit": "",
+     "item": "Eier (Zimmer)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 150.0,
+     "unit": "g",
+     "item": "Kristallzucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Packung",
+     "item": "Vanillezucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 150.0,
+     "unit": "g",
+     "item": "Mehl (gesiebt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 250.0,
+     "unit": "ml",
+     "item": "Milch",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Packung",
+     "item": "Backpulver",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "g",
+     "item": "Mehl (für die Kokosfüllung)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 125.0,
+     "unit": "ml",
+     "item": "Vanillesauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Packung",
+     "item": "Schlagsahne",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 250.0,
+     "unit": "g",
+     "item": "Weichseln (entsteint)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 30.0,
+     "unit": "",
+     "item": "Kokoskugeln (zerdrückt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "g",
+     "item": "Weichselmarmelade",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 150.0,
+     "unit": "g",
+     "item": "Schokoladenguss",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Teig vorbereiten: Die Butter mit dem Kristallzucker, dem Vanillezucker und den Eiern schaumig rühren, bis die Masse heller und luftiger wird. Das Mehl und das Backpulver abwechselnd mit der Milch unterheben.",
+     "group": null
+    },
+    {
+     "text": "Boden backen: Den Teig in eine gefettete Springform füllen und bei 180 °C etwa 30 Minuten backen, bis er an den Rändern leicht goldbraun ist. Den Boden danach etwas abkühlen lassen.",
+     "group": null
+    },
+    {
+     "text": "Füllung anrühren: Die Vanillesauce mit der Schlagsahne steif aufschlagen. Das Mehl mit etwas Milch glatt verrühren und dazugeben, anschließend die zerdrückten Kokoskugeln unterheben.",
+     "group": null
+    },
+    {
+     "text": "Schnitten belegen: Den Boden in gleichmäßige Schnitte teilen und jede mit der Weichselmarmelade bestreichen. Die zerdrückten Kokoskugeln großzügig aufstreichen und die Oberfläche mit einem Messer glatt ziehen.",
+     "group": null
+    },
+    {
+     "text": "Guss auftragen: Den Schokoladenguss erwärmen, bis er flüssig ist, und über die Schnitte gießen. Die Ränder sauber abstreichen, damit die Schnitten beim Anschneiden scharf bleiben.",
+     "group": null
+    },
+    {
+     "text": "Anrichten und servieren: Die Weichseln auf den Schnitten verteilen und das Dessert kalt stellen. Zum Servieren etwas Vanillesauce und frisch geschlagene Schlagsahne dazustellen.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "nussrehruecken",
+   "title": "Nussrehrücken, sehr saftig",
+   "collection": "europa",
+   "region": "Europa",
+   "category": "Deutschland",
+   "servings": 10,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "nussrehruecken.webp",
+   "imageSource": "ai",
+   "description": "Ein saftiger Rehrücken aus geriebenen Nüssen, der mit Schlagobers und Aprikosen serviert wird.",
+   "tip": "Den Kuchen in der Form etwas abkühlen lassen, dann stürzen, so bleibt der saftige Teig ganz.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 70 Minuten"
+    },
+    {
+     "label": "Temperatur",
+     "value": "175 °C"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "dessert",
+    "backen"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 3.0,
+     "unit": "",
+     "item": "Dotter (getrennt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "",
+     "item": "Eischnee (steif geschlagen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 150.0,
+     "unit": "g",
+     "item": "Nüsse (gerieben)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "g",
+     "item": "Zucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 40.0,
+     "unit": "g",
+     "item": "Semmelbrösel",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Rum",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Vanille (gemahlen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Puderzucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "ml",
+     "item": "Schlagobers",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Dose",
+     "item": "Aprikosen (abgetropft)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Dotter schaumig rühren: Die Dotter mit dem Zucker über Kopf schaumig rühren, bis die Masse hell und dick ist. Die geriebenen Nüsse und die Vanille vorsichtig untermischen.",
+     "group": null
+    },
+    {
+     "text": "Brösel anfeuchten: Die Semmelbrösel mit dem Rum befeuchten und kurz ziehen lassen, damit sie Flüssigkeit aufnehmen. Die feuchten Brösel zu der Dottermasse geben und locker unterrühren.",
+     "group": null
+    },
+    {
+     "text": "Eischnee aufschlagen: Das Eischnee mit dem Salz steif schlagen und in zwei Etappen unter die Dottermasse heben. Mit einem Schneebesen nur kurz rühren, damit die Struktur erhalten bleibt.",
+     "group": null
+    },
+    {
+     "text": "Form füllen: Den Teig in eine gefettete Form gießen und bei 175 °C etwa 60 Minuten backen. Der Rehrücken sollte beim Herausnehmen noch leicht feucht und nachgibig wirken.",
+     "group": null
+    },
+    {
+     "text": "Servieren mit Obst: Den Kuchen mit dem Puderzucker bestreuen und in Stücke schneiden. Dazu das Schlagobers und die Aprikosen reichen.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "raffaello-schnitten",
+   "title": "Raffaello-Schnitten mit weißer Schokolade",
+   "collection": "europa",
+   "region": "Europa",
+   "category": "Deutschland",
+   "servings": 12,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "raffaello-schnitten.webp",
+   "imageSource": "ai",
+   "description": "Ein saftiger Nussboden, der mit einer cremiger weißer Schokolade bestrichen und mit Kokosflocken bestreut wird.",
+   "tip": "Die Schokoladecreme über Nacht ziehen lassen, dann wird sie fest genug zum Bestreichen.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 70 Minuten"
+    },
+    {
+     "label": "Temperatur",
+     "value": "180 °C"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "dessert",
+    "backen"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 5.0,
+     "unit": "",
+     "item": "Dotter (getrennt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 5.0,
+     "unit": "",
+     "item": "Eischnee (steif geschlagen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 40.0,
+     "unit": "g",
+     "item": "Staubzucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 125.0,
+     "unit": "ml",
+     "item": "Öl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 35.0,
+     "unit": "g",
+     "item": "Kristallzucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 75.0,
+     "unit": "g",
+     "item": "Mehl (gesiebt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 75.0,
+     "unit": "g",
+     "item": "Nüsse (gerieben)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Packung",
+     "item": "Backpulver",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 250.0,
+     "unit": "ml",
+     "item": "Schlagobers",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "g",
+     "item": "weiße Schokolade (fein gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 50.0,
+     "unit": "g",
+     "item": "Kokosflocken",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Eischnee aufschlagen: Das Eischnee mit dem Salz steif schlagen. Den Kristallzucker in kleinen Portionen einrieseln lassen und den Eischnee noch einmal aufschlagen.",
+     "group": null
+    },
+    {
+     "text": "Teig mischen: Die Dotter mit dem Staubzucker und dem Öl schaumig rühren. Das Mehl, die geriebenen Nüsse und das Backpulver vorsichtig unter den Eischnee heben.",
+     "group": null
+    },
+    {
+     "text": "Blech backen: Die Masse gleichmäßig auf ein befettetes Blech geben und bei 180 °C etwa 40 Minuten backen. Der Teigboden sollte beim Herauslösen noch leicht elastisch sein.",
+     "group": null
+    },
+    {
+     "text": "Creme anrühren: Die weiße Schokolade fein hacken und mit dem Schlagobers verrühren, bis eine glatte Creme entsteht. Diese über Nacht im Kühlschrank ziehen lassen.",
+     "group": null
+    },
+    {
+     "text": "Schnitten belegen: Den Teigboden in Schnitte schneiden und mit der weißen Schokolade und dem Schlagobers bestreichen. Die Kokosflocken gleichmäßig darüberstreuen und das Dessert kalt stellen.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "novak-schnitten",
+   "title": "Novak-Schnitten mit Schokoladenglasur",
+   "collection": "europa",
+   "region": "Europa",
+   "category": "Österreich",
+   "servings": 10,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "novak-schnitten.webp",
+   "imageSource": "ai",
+   "description": "Ein saftiger Schokoladenkuchen mit kräftiger Glasur, der mit Schlagsahne, Schokoflocken und Beeren serviert wird.",
+   "tip": "Die Glasur erst auf den noch warmen Teig gießen, dann schmilzt sie an und bleibt glatt.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 70 Minuten"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "dessert",
+    "backen",
+    "glas"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 70.0,
+     "unit": "g",
+     "item": "Butter (für den Teig)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 70.0,
+     "unit": "g",
+     "item": "Zucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 70.0,
+     "unit": "g",
+     "item": "Schokolade (zerlassen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 6.0,
+     "unit": "",
+     "item": "Dotter",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 60.0,
+     "unit": "g",
+     "item": "Mehl (griffig)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Öl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 6.0,
+     "unit": "",
+     "item": "Eiklar (für den Eischnee)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 18.0,
+     "unit": "",
+     "item": "Würfelzucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 90.0,
+     "unit": "g",
+     "item": "Butter (für die Glasur)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "EL",
+     "item": "Schokolade (für die Glasur)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 250.0,
+     "unit": "ml",
+     "item": "Schlagsahne",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 30.0,
+     "unit": "g",
+     "item": "Schokoflocken",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "g",
+     "item": "Beeren",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Dotter schaumig rühren: Die Dotter mit dem Zucker und dem Öl schaumig rühren, bis die Masse hell ist. Die zerlassene Schokolade dazugeben und weiter rühren, bis alles glänzt.",
+     "group": null
+    },
+    {
+     "text": "Teig herstellen: Das griffige Mehl zu der Dottermasse geben und den steif geschlagenen Eiklar vorsichtig unterheben. Den Teig in eine gefettete Form füllen und gleichmäßig glätten.",
+     "group": null
+    },
+    {
+     "text": "Boden backen: Den Teig bei mittlerer Hitze etwa 25 Minuten backen, bis die Oberfläche fest ist und beim Klopfen hohl klingt. Anschließend etwas abkühlen lassen.",
+     "group": null
+    },
+    {
+     "text": "Glasur anrühren: Den Würfelzucker in etwas heißem Wasser auflösen und die Butter sowie die Schokolade darin schmelzen. Die Masse über den Teig gießen und noch einmal überbacken, bis die Glasur fest wird.",
+     "group": null
+    },
+    {
+     "text": "Garnieren und servieren: Den Kuchen in Stücke schneiden und mit der Schlagsahne, den Schokoflocken und den Beeren garnieren. Am besten noch warm servieren.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "saftiger-obstkuchen",
+   "title": "Saftiger Obstkuchen nach Saison",
+   "collection": "europa",
+   "region": "Europa",
+   "category": "Österreich",
+   "servings": 10,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "saftiger-obstkuchen.webp",
+   "imageSource": "ai",
+   "description": "Ein saftiger Hefeteigkuchen, der mit Obstschichten belegt wird und mit Schlagobers serviert wird.",
+   "tip": "Das Obst nur leicht bestreuen, damit es beim Backen nicht zu viel Saft zieht und der Teig trocken bleibt.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 60 Minuten"
+    },
+    {
+     "label": "Temperatur",
+     "value": "160 °C"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "dessert",
+    "backen"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 125.0,
+     "unit": "g",
+     "item": "Staubzucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "ml",
+     "item": "Öl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 4.0,
+     "unit": "",
+     "item": "Dotter (getrennt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 4.0,
+     "unit": "",
+     "item": "Eischnee (steif geschlagen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 125.0,
+     "unit": "g",
+     "item": "Mehl (gesiebt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Packung",
+     "item": "Backpulver",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Vanille (gemahlen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 500.0,
+     "unit": "g",
+     "item": "Obst (nach Saison, in Scheiben geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Semmelbrösel",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "EL",
+     "item": "Staubzucker (für die Streusel)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "ml",
+     "item": "Schlagobers",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Dotter schaumig rühren: Die Dotter mit dem Staubzucker und dem Öl schaumig rühren, bis die Masse hell wird. Die Vanille und das Salz kurz untermischen.",
+     "group": null
+    },
+    {
+     "text": "Teig mischen: Das Mehl und das Backpulver zu den Dottern geben und den steif geschlagenen Eischnee zuletzt unterheben. Die Masse nur zart zusammenfügen, damit der Teig luftig bleibt.",
+     "group": null
+    },
+    {
+     "text": "Form vorbereiten: Eine gefettete und bemehlte Form mit der Hälfte der Teigmasse auskleiden. Das Obst in Scheiben schneiden und dicht schichtweise in die Form legen.",
+     "group": null
+    },
+    {
+     "text": "Obst belegen: Den restlichen Teig über das Obst geben und mit den Semmelbröseln und dem Zucker bestreuen. Den Kuchen bei 160 °C hell backen, bis er durchgebacken und goldbraun ist.",
+     "group": null
+    },
+    {
+     "text": "Servieren mit Schlagobers: Den Obstkuchen aus der Form lösen und in Stücke schneiden. Zum Servieren das Schlagobers auf die warmen Stücke geben.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "maroninnockerl",
+   "title": "Maroninnockerl mit Schokolade",
+   "collection": "europa",
+   "region": "Europa",
+   "category": "Österreich",
+   "servings": 8,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "maroninnockerl.webp",
+   "imageSource": "ai",
+   "description": "Sahnige Maronennockerl, die mit Schlagobers, Maronenpuree und geriebener Schokolade serviert werden.",
+   "tip": "Die Nockerl erst gut kalt stellen, dann schneiden, sonst verliert die Creme ihre Form.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 60 Minuten"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "dessert"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 500.0,
+     "unit": "ml",
+     "item": "Milch",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 50.0,
+     "unit": "g",
+     "item": "Kristallzucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "",
+     "item": "Dotter (getrennt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "",
+     "item": "Eischnee (steif geschlagen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 7.0,
+     "unit": "Blatt",
+     "item": "Gelatine",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 250.0,
+     "unit": "ml",
+     "item": "Milch (für die Creme)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Packung",
+     "item": "Vanillezucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 125.0,
+     "unit": "g",
+     "item": "Maronenpuree",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 250.0,
+     "unit": "ml",
+     "item": "Schlagobers",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Rum",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 50.0,
+     "unit": "g",
+     "item": "Maronenpuree (zum Garnieren)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 50.0,
+     "unit": "g",
+     "item": "Schokolade (gerieben)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Maronencreme kochen: Das Maronenpuree mit der Milch aufkochen und dick eindicken, dabei ständig rühren, damit sich keine Klumpen bilden. Die Hälfte der Milch mit dem Kristallzucker und dem Vanillezucker verrühren und zum Maronenpuree geben.",
+     "group": null
+    },
+    {
+     "text": "Gelatine auflösen: Die Gelatine in kaltem Wasser einweichen und anschließend in der warmen Milch auflösen. Das Salz dazugeben und die Creme vom Herd nehmen.",
+     "group": null
+    },
+    {
+     "text": "Dotter cremig rühren: Die Dotter cremig schlagen und die Milch unter ständigem Rühren dazugeben. Den steif geschlagenen Eischnee vorsichtig unterheben und die Creme mit dem Rum abschmecken.",
+     "group": null
+    },
+    {
+     "text": "Nockerl aussteichen: Die Masse in einen Spritzsack füllen und kalt stellen. Mit einer aufgeschnittenen Spritztülle gleichmäßige Nockerl auf einen Teller spritzen.",
+     "group": null
+    },
+    {
+     "text": "Garnieren und servieren: Die Nockerl mit dem Schlagobers, dem Maronenpuree und der geriebenen Schokolade garnieren und sofort servieren.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "lido-schnitten",
+   "title": "Lido-Schnitten",
+   "collection": "europa",
+   "region": "Europa",
+   "category": "Deutschland",
+   "servings": 12,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "lido-schnitten.webp",
+   "imageSource": "ai",
+   "description": "Schichtweise gebackene Biskuit- und Schokoladenschichten mit heller und dunkler Creme, die zu einem festen Dessertkuchen zusammengeführt werden.",
+   "tip": "Die Creme erst vollständig auskühlen, bevor sie aufgetragen wird, sonst läuft sie beim Anschneiden auseinander.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 80 Minuten"
+    },
+    {
+     "label": "Temperatur",
+     "value": "175 °C"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "dessert",
+    "backen"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 7.0,
+     "unit": "",
+     "item": "Eier (in getrennten Schalen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 7.0,
+     "unit": "EL",
+     "item": "Zucker (für das Biskuit)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 7.0,
+     "unit": "EL",
+     "item": "Mehl (für das Biskuit)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Backpulver",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 7.0,
+     "unit": "EL",
+     "item": "Zucker (für die Schokoladenmasse)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 7.0,
+     "unit": "EL",
+     "item": "Mehl (für die Schokoladenmasse)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Kakao",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 4.0,
+     "unit": "EL",
+     "item": "geriebene Schokolade",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Öl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 7.0,
+     "unit": "EL",
+     "item": "Wasser",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 125.0,
+     "unit": "g",
+     "item": "Butter",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 125.0,
+     "unit": "ml",
+     "item": "Milch (für die Schokoladenmasse)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Packung",
+     "item": "Vanillepudding (für die Schokoladenmasse)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 6.0,
+     "unit": "Rippen",
+     "item": "weiche Schokolade",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 125.0,
+     "unit": "g",
+     "item": "Staubzucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Dotter",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 125.0,
+     "unit": "ml",
+     "item": "Milch (für die Creme)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Packung",
+     "item": "Vanillepudding (für die Creme)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 50.0,
+     "unit": "g",
+     "item": "Schokoflocken",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "ml",
+     "item": "Milch (für die Vanillesauce)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Packung",
+     "item": "Vanilleschote",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 30.0,
+     "unit": "g",
+     "item": "Zucker (für die Vanillesauce)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 250.0,
+     "unit": "g",
+     "item": "Beeren (frisch)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Biskuit zubereiten: Die 7 Eier mit 7 EL Zucker über Wasserbad dick aufschlagen, bis die Masse heller wird. Danach 7 EL Mehl und 1 TL Backpulver unterheben und den Teig in eine gefettete Springform füllen.",
+     "group": null
+    },
+    {
+     "text": "Biskuit backen: Den Teig bei 175 °C etwa 20 Minuten backen, bis er goldgelb ist. Nach dem Auskühlen den Biskuit aus der Form lösen und waagerecht halbieren.",
+     "group": null
+    },
+    {
+     "text": "Schokoladenmasse rühren: 125 g Butter, 7 EL Zucker, 7 EL Mehl, 2 EL Kakao und 4 EL geriebene Schokolade cremig rühren. 2 EL Öl, 7 EL Wasser, 125 ml Milch und 1 Pck Vanillepudding kommen danach dazu.",
+     "group": null
+    },
+    {
+     "text": "Schokoladenmasse backen: Die vorbereitete Masse füllt eine zweite Form und wird bei 175 °C etwa 35 Minuten gebacken. Der Guss muss fest sein und darf nicht austrocknen.",
+     "group": null
+    },
+    {
+     "text": "Creme anrühren: 6 Rippen weiche Schokolade mit 125 g Staubzucker und 1 Dotter schaumig rühren. Einen Pck Vanillepudding in 125 ml Milch kochen, kurz abkühlen lassen und unter die Creme rühren; die Hälfte bleibt ohne weitere Schokolade hell.",
+     "group": null
+    },
+    {
+     "text": "Torte schichten: Die Schokoladenmasse in eine flache Form legen und die helle Creme darauf streichen. Den Biskuit auflegen, wieder etwas dunkle Creme streichen, den Kuchen mit 50 g Schokoflocken bestreuen und kühl stellen.",
+     "group": null
+    },
+    {
+     "text": "Anrichten: Den Kuchen in Stücke schneiden und mit Vanillesauce und Beeren servieren. Die Vanillesauce wird aus 200 ml Milch, 1 Pck Vanilleschote und 30 g Zucker gekocht.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "kokosbusserl",
+   "title": "Kokosbusserl",
+   "collection": "europa",
+   "region": "Europa",
+   "category": "Österreich",
+   "servings": 10,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "kokosbusserl.webp",
+   "imageSource": "ai",
+   "description": "Kleine, weiche Kokosgebäckstücke, die durch geriebene Kokosette luftig werden und mit warmem Kaffee serviert werden.",
+   "tip": "Die Häufchen weit auseinander setzen, sonst dampfen die Kokosflocken das Gebäck zu stark auf und es wird flach.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 45 Minuten"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "dessert",
+    "backen"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 50.0,
+     "unit": "g",
+     "item": "Butter",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 50.0,
+     "unit": "g",
+     "item": "Zucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Mehl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 75.0,
+     "unit": "g",
+     "item": "Kokosette",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 0.5,
+     "unit": "Packung",
+     "item": "Backpulver",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Packung",
+     "item": "Vanillezucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Ei",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 75.0,
+     "unit": "g",
+     "item": "Kokosflocken (für den Teig)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 75.0,
+     "unit": "g",
+     "item": "Kokosflocken (zum Bestreuen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 300.0,
+     "unit": "ml",
+     "item": "Kaffee (warm)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 150.0,
+     "unit": "ml",
+     "item": "Milch (für die Vanillesauce)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Packung",
+     "item": "Vanilleschote",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Zucker (für die Vanillesauce)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Teig rühren: 50 g Butter, 50 g Zucker, 1 Ei und 1 Pck Vanillezucker cremig schlagen. Die 75 g Kokosflocken werden vorsichtig untergehoben, damit die Masse luftig bleibt.",
+     "group": null
+    },
+    {
+     "text": "Mehl einarbeiten: 1 EL Mehl mit 0.5 Pck Backpulver mischen und zu der Creme geben. Danach 75 g Kokosette unterziehen und alles zu einem glatten Teig verarbeiten.",
+     "group": null
+    },
+    {
+     "text": "Häufchen setzen: Kleine Häufchen mit großzügigem Abstand auf Backpapier setzen. Die 75 g Kokosflocken darüber streuen und leicht andrücken, damit sie beim Backen haften bleiben.",
+     "group": null
+    },
+    {
+     "text": "Busserl backen: Die Kokosbusserl bei mäßiger Hitze hellgelb backen, bis die Ränder goldbraun sind. Danach kurz auf dem Bleck auskühlen lassen, damit die Kokosflocken fest werden.",
+     "group": null
+    },
+    {
+     "text": "Vanillesauce kochen: 150 ml Milch mit 1 EL Zucker und 1 Pck Vanilleschote kurz aufkochen und cremig rühren. Die Sauce bleibt warm, aber nicht zu dick.",
+     "group": null
+    },
+    {
+     "text": "Servieren: Die Kokosbusserl warm mit 300 ml Kaffee und etwas Vanillesauce servieren. Der Kaffee wird am besten frisch gebrüht direkt zum Gebäck gereicht.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "lambadaschnitten",
+   "title": "Lambadaschnitten",
+   "collection": "europa",
+   "region": "Europa",
+   "category": "Deutschland",
+   "servings": 12,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "lambadaschnitten.webp",
+   "imageSource": "ai",
+   "description": "Ein saftiger Biskuit, der mit einem Vanille-Cappuccino-Pudding und geschlagener Sahne überzogen wird.",
+   "tip": "Den Pudding nur lauwarm auf den heißen Teig gießen, sonst wird die Oberfläche schnell weich und feucht.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 70 Minuten"
+    },
+    {
+     "label": "Temperatur",
+     "value": "180 °C"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "dessert",
+    "backen"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 150.0,
+     "unit": "g",
+     "item": "Mehl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 6.0,
+     "unit": "",
+     "item": "Eier (Dotter und Eiweiß getrennt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 125.0,
+     "unit": "g",
+     "item": "Zucker (für den Teig)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 4.0,
+     "unit": "EL",
+     "item": "Öl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Wasser",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Packung",
+     "item": "Vanillezucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 0.5,
+     "unit": "Packung",
+     "item": "Backpulver",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 500.0,
+     "unit": "ml",
+     "item": "Milch (für den Pudding)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Packung",
+     "item": "Vanillepudding",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 9.0,
+     "unit": "EL",
+     "item": "Zucker (für den Pudding)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Packung",
+     "item": "Cappuccino",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 500.0,
+     "unit": "ml",
+     "item": "Schlagobers (zum Aufschlagen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 40.0,
+     "unit": "g",
+     "item": "Schokoflocken",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "ml",
+     "item": "Milch (für die Vanillesauce)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Packung",
+     "item": "Vanilleschote",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Zucker (für die Vanillesauce)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Teig anrühren: 6 Eier, 125 g Zucker und 1 Pck Vanillezucker werden mit dem Schneebesen zu einer hellen, dicken Masse aufgeschlagen. 4 EL Öl und 2 EL Wasser kommen nach und nach dazu und werden eingerührt.",
+     "group": null
+    },
+    {
+     "text": "Teig fertigen: 150 g Mehl, 0.5 Pck Backpulver und der Eischnee werden vorsichtig untergehoben. Den Teig auf ein mit Backpapier belegtes Blech streichen und die Oberfläche glattziehen.",
+     "group": null
+    },
+    {
+     "text": "Teig backen: Den Teig bei 180 °C etwa 45 Minuten backen, bis er goldgelb ist. Danach etwas abkühlen lassen, damit der Pudruck nicht nachgibt.",
+     "group": null
+    },
+    {
+     "text": "Pudding kochen: 500 ml Milch mit dem Vanillepudding, 9 EL Zucker und 1 Pck Cappuccino aufkochen und dickflüssig rühren. Den Pudding etwas abkühlen lassen und auf die Teigmasse gießen.",
+     "group": null
+    },
+    {
+     "text": "Sahne aufschlagen: 500 ml Schlagobers steif schlagen und gleichmäßig über den Pudding ziehen. Anschließend wird der Kuchen mit 40 g Schokoflocken bestreut.",
+     "group": null
+    },
+    {
+     "text": "Anrichten: Die Schnitten in Stücke schneiden und mit Vanillesauce servieren. Die Vanillesauce entsteht aus 200 ml Milch, 1 Pck Vanilleschote und 1 EL Zucker.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "ekakaffee-sahnenschnitten",
+   "title": "Ekakaffee-Sahneschnitten",
+   "collection": "europa",
+   "region": "Europa",
+   "category": "Deutschland",
+   "servings": 10,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "ekakaffee-sahnenschnitten.webp",
+   "imageSource": "ai",
+   "description": "Ein weicher Rührkuchen, der nach dem Auskühlen zerbröselt und mit steifer Kaffeesahne sowie Schokolade verziert wird.",
+   "tip": "Den Teig erst vollständig auskühlen und dann zerbröseln, sonst wird die Sahne beim Aufstreuen zu flüssig.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 70 Minuten"
+    },
+    {
+     "label": "Temperatur",
+     "value": "160 °C"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "dessert",
+    "backen"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 9.0,
+     "unit": "",
+     "item": "Eier (Dotter und Eiweiß getrennt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 110.0,
+     "unit": "g",
+     "item": "Staubzucker (für den Teig)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Packung",
+     "item": "Vanillezucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Rum",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Zitrone (unbehandelt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 110.0,
+     "unit": "g",
+     "item": "Mandeln (gerieben)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Semmelbrösel",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Packung",
+     "item": "Backpulver",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 50.0,
+     "unit": "g",
+     "item": "Schokostreusel",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 500.0,
+     "unit": "ml",
+     "item": "Schlagobers (zum Aufschlagen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "ml",
+     "item": "Milch (flüssig für die Kaffeesahne)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "Packung",
+     "item": "Sahnesteif",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "Packung",
+     "item": "Vanillezucker (für die Sahne)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "Packung",
+     "item": "Eiskaffeepulver",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Puderzucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "g",
+     "item": "Zartbitterkuvertüre",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "ml",
+     "item": "Milch (für die Vanillesauce)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Packung",
+     "item": "Vanilleschote",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Zucker (für die Vanillesauce)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Teig anrühren: 9 Eier, 110 g Staubzucker, 1 Pck Vanillezucker und 2 EL Rum werden mit dem Schneebesen zu einer hellen, dicken Masse angeschlagen. Der Saft der 1 Zitrone und die fein abgeriebene Schale kommen ebenfalls dazu.",
+     "group": null
+    },
+    {
+     "text": "Mandeln einrühren: 110 g Mandeln, 2 EL Semmelbrösel und 1 Pck Backpulver unter die Dottermasse rühren. Der Eischnee wird zuletzt untergehoben, danach folgen 50 g Schokostreusel.",
+     "group": null
+    },
+    {
+     "text": "Blech backen: Den Teig auf ein mit Backpapier belegtes Blech streichen und bei 160 °C etwa 20 Minuten backen. Den Rand abschneiden und den Teig in Stücke zerbröseln.",
+     "group": null
+    },
+    {
+     "text": "Kaffeesahne schlagen: 500 ml Schlagobers mit 2 Pck Sahnesteif steif schlagen. 2 Pck Vanillezucker, 2 Pck Eiskaffeepulver, 2 EL Puderzucker und 200 ml Milch einrühren und die Sahne auf die Teigstücke streichen.",
+     "group": null
+    },
+    {
+     "text": "Garnieren: 100 g Zartbitterkuvertüre schmelzen und die Schnitten damit verzieren. Ein Gitter aus feinen Schokoladenstreifen wird über die Oberfläche gezogen.",
+     "group": null
+    },
+    {
+     "text": "Vanillesauce anbieten: 200 ml Milch mit 1 Pck Vanilleschote und 1 EL Zucker kurz aufkochen. Die Schnitten werden mit der warmen Vanillesauce serviert.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "marmorkuchen",
+   "title": "Marmorkuchen",
+   "collection": "europa",
+   "region": "Europa",
+   "category": "Deutschland",
+   "servings": 12,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "marmorkuchen.webp",
+   "imageSource": "ai",
+   "description": "Ein saftiger Rührkuchen, bei dem heller und dunkler Teig im Wechsel in die Form gegossen und marmoriert werden.",
+   "tip": "Nur wenig Mehl verwenden und die Masse nicht zu lange rühren, damit der Kuchen saftig und nicht trocken wird.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 80 Minuten"
+    },
+    {
+     "label": "Temperatur",
+     "value": "175 °C"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "dessert",
+    "backen"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 300.0,
+     "unit": "g",
+     "item": "Mehl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "g",
+     "item": "Zucker (für den Teig)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "g",
+     "item": "Butter (für den Teig)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 4.0,
+     "unit": "",
+     "item": "Eier (Dotter und Eiweiß getrennt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Packung",
+     "item": "Backpulver",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "",
+     "item": "Vanilleschoten",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "g",
+     "item": "Rosinen",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Rum",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Zimt",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Kakao",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 150.0,
+     "unit": "ml",
+     "item": "Milch (für den Teig)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 150.0,
+     "unit": "g",
+     "item": "Zartbitterkuvertüre (für den Teig)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 50.0,
+     "unit": "g",
+     "item": "Butter (zum Bestreichen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "g",
+     "item": "Puderzucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "ml",
+     "item": "Milch (für die Vanillesauce)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Packung",
+     "item": "Vanilleschote",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Zucker (für die Vanillesauce)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Teig anrühren: 4 Eier werden mit 200 g Zucker und 100 g Butter schaumig geschlagen. Das Mark der 2 Vanilleschoten, 2 EL Rum, 1 EL Zimt und 100 g Rosinen kommen dazu.",
+     "group": null
+    },
+    {
+     "text": "Teig teilen: 300 g Mehl, 1 Pck Backpulver und 2 EL Kakao werden abwechselnd mit 150 ml Milch unter die Eimasse gezogen. Die 150 g Zartbitterkuvertüre wird geschmolzen und dazugegeben, sodass zwei Hälften entstehen.",
+     "group": null
+    },
+    {
+     "text": "Form füllen: Die beiden Teighälften im Wechsel in die gefettete Form gießen. Mit dem Löffel wird der Teig durchzogen, sodass helle und dunkle Bahnen sichtbar bleiben.",
+     "group": null
+    },
+    {
+     "text": "Kuchen backen: Den Marmorkuchen bei 175 °C etwa 70 Minuten backen. Ein Holzstäbchen muss beim Herausziehen sauber bleiben, sonst ist der Kern noch nicht gar.",
+     "group": null
+    },
+    {
+     "text": "Glasur anrühren: 50 g Butter mit 100 g Puderzucker cremig rühren und den noch warmen Kuchen großzügig bestreichen. Nach dem Erkalten wird der Kuchen in Stücke geschnitten.",
+     "group": null
+    },
+    {
+     "text": "Servieren: Die Stücke mit Vanillesauce anbieten. Die Sauce wird aus 200 ml Milch, 1 Pck Vanilleschote und 1 EL Zucker gekocht und warm gereicht.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "tiramisu-klassisch",
+   "title": "Klassisches Tiramisu",
+   "collection": "europa",
+   "region": "Europa",
+   "category": "Italien",
+   "servings": 10,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "tiramisu-klassisch.webp",
+   "imageSource": "ai",
+   "description": "Schichtweise Biskotten und Mascarpone-Creme, die mit Espresso getränkt, über Nacht gekühlt und mit Kakao bestreut werden.",
+   "tip": "Die Biskotten nur kurz in die Tinktur tauchen, sonst zerfallen sie und das Dessert wird matschig.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 60 Minuten"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "dessert"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 500.0,
+     "unit": "g",
+     "item": "Mascarpone",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 300.0,
+     "unit": "ml",
+     "item": "Schlagobers (zum Aufschlagen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 4.0,
+     "unit": "",
+     "item": "Eier",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "g",
+     "item": "Zucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Vanille",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 300.0,
+     "unit": "ml",
+     "item": "Espresso (kalt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Espresso- oder Amaretto-Likör",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "g",
+     "item": "Biskotten",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 30.0,
+     "unit": "g",
+     "item": "Kakao",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 250.0,
+     "unit": "ml",
+     "item": "Milch (für die Vanillesauce)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Packung",
+     "item": "Vanilleschote",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Zucker (für die Vanillesauce)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Eier aufschlagen: Die 4 Eier werden mit 100 g Zucker und 1 Prise Salz kräftig aufgeschlagen, bis ein helles, dickes Schaumgemisch entsteht. Das Eiweiß sollte fest, aber nicht trocken sein.",
+     "group": null
+    },
+    {
+     "text": "Creme rühren: 500 g Mascarpone mit 1 TL Vanille cremig rühren. Der Eischnee wird in Portionen untergehoben, damit die Creme luftig bleibt. 300 ml Schlagobers aufschlagen und einen Teil davon einrühren.",
+     "group": null
+    },
+    {
+     "text": "Tinktur mischen: 300 ml Espresso mit 2 EL Espresso- oder Amaretto-Likör verrühren. Die Biskotten tauchen nur kurz in die Tinktur und werden dabei leicht weich.",
+     "group": null
+    },
+    {
+     "text": "Schichten füllen: Die Form wird schichtweise mit den getränkten Biskotten und der Mascarpone gefüllt. Der restliche Schlagobers wird oben aufgestreut und die Oberfläche glattgestrichen.",
+     "group": null
+    },
+    {
+     "text": "Kühlen und bestreuen: Die Torte über Nacht im Kühlschrank kühlen, bis die Schichten fest geworden sind. Vor dem Servieren wird 30 g Kakao gleichmäßig über die Oberfläche gesiebt.",
+     "group": null
+    },
+    {
+     "text": "Anrichten: Die Tiramisu in Stücke schneiden und mit Espresso servieren. Eine dünne Vanillesauce aus 250 ml Milch, 1 Pck Vanilleschote und 1 EL Zucker rundet das Dessert ab.",
      "group": null
     }
    ]
