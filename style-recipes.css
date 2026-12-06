@@ -201,20 +201,53 @@
 .recipes-toolbar {
   display: flex;
   flex-direction: column;
-  gap: var(--space-3);
+  gap: var(--space-2);
   margin-bottom: var(--space-4);
 }
 
+/* Mobil: erst suchen, dann die Sammlungen, zuletzt die Auswahlfelder. */
+.recipes-search {
+  order: 0;
+}
+
+.recipe-chips {
+  order: 1;
+}
+
+.recipes-selects {
+  order: 2;
+}
+
+/* Auf breiten Schirmen: Suche und Auswahlfelder in einer Zeile, die Chips
+   direkt darunter – so entsteht kein Leerraum zwischen den Bedienelementen. */
 @media (min-width: 900px) {
   .recipes-toolbar {
-    flex-direction: row;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: minmax(240px, 1fr) auto;
+    grid-template-areas:
+      'search selects'
+      'chips  chips';
+    gap: var(--space-2) var(--space-3);
     align-items: center;
+  }
+
+  .recipes-search {
+    grid-area: search;
+  }
+
+  .recipes-selects {
+    grid-area: selects;
+    justify-content: flex-end;
+  }
+
+  .recipe-chips {
+    grid-area: chips;
   }
 }
 
+/* Kein flex-basis: Im Spaltenlayout (mobil) würde sonst die Höhe auf 260 px
+   gesetzt und so ein großer Leerraum unter dem Suchfeld entstehen. */
 .recipes-search {
-  flex: 1 1 260px;
   min-width: 0;
 }
 
