@@ -38,6 +38,7 @@ import {
   toggleIngredient,
   toggleStep,
 } from './recipes';
+import { ingredientTerms, splitHighlights } from './recipe-highlight';
 import {
   buildShareText,
   copyToClipboard,
@@ -875,6 +876,7 @@ function renderStepsBox(): void {
   clear(stepsBox);
 
   const checked = getCheckedSteps(recipe.id);
+  const terms = ingredientTerms(recipe.ingredients);
   const container = el('div', 'recipe-steps');
   let currentGroup: string | null | undefined = undefined;
   let list: HTMLOListElement | null = null;
@@ -904,7 +906,17 @@ function renderStepsBox(): void {
     const label = el('label', 'recipe-step__label');
     label.htmlFor = box.id;
     label.appendChild(el('span', 'recipe-step__index', String(index + 1)));
-    label.appendChild(el('span', 'recipe-step__text', step.text));
+    const text = el('span', 'recipe-step__text');
+    // Zutaten in der Anleitung hervorheben.
+    for (const segment of splitHighlights(step.text, terms)) {
+      if (!segment.text) continue;
+      if (segment.highlight) {
+        text.appendChild(el('span', 'recipe-step__mark', segment.text));
+      } else {
+        text.appendChild(document.createTextNode(segment.text));
+      }
+    }
+    label.appendChild(text);
 
     item.appendChild(box);
     item.appendChild(label);

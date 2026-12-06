@@ -49,6 +49,7 @@ Der Rezepte-Bereich ist ein eigenständiges Modul neben dem Feed.
 - `src/recipe-pdf.ts`: erzeugt das Rezept-PDF (A4) mit pdf-lib. Wird **dynamisch importiert**, damit pdf-lib und die Schriften nicht das Haupt-Bundle belasten.
 - `src/recipe-share.ts`: Textbaustein fürs Teilen sowie WhatsApp, E-Mail, Zwischenablage, System-Freigabe (Web Share API) und Datei-Freigabe.
 - `src/assets/fonts/`: Noto Sans (SIL OFL, siehe `OFL.txt`), damit Umlaute und Sonderzeichen wie ł, ą, ő im PDF stimmen.
+- `src/recipe-highlight.ts`: leitet aus der Zutatenliste die Stichwörter ab (ohne Adjektiv, Singular/Plural, Kürzungen wie Mehl/Kartoffelmehl) und markiert deren Vorkommen in den Schritten. Die App setzt sie als `.recipe-step__mark`, das PDF setzt sie fett und in der Akzentfarbe.
 - `src/types.ts`: Typen für Rezepte, Zutaten und Schritte.
 - `style-recipes.css`: Styles des Bereichs.
 - `scripts/validate-recipes.py`: Gate für Rezeptdaten und Fotos (ohne Abhängigkeiten).
@@ -80,6 +81,7 @@ Der Rezepte-Bereich ist ein eigenständiges Modul neben dem Feed.
 - **PDF und Teilen:** Das PDF wird vollständig im Browser gebaut (pdf-lib + eingebettete Noto Sans). Wichtig: die **Schriftbytes** werden gecacht, nie die PDF-Objekte – ein Schriftobjekt gehört immer zu genau einem Dokument.
 - Die Schriften müssen in der Pre-Cache-Liste des Service Workers stehen (das Build-Plugin nimmt dafür `.ttf` mit auf), sonst fehlen sie offline.
 - Beim Teilen werden Text, Link und Foto nur an die gewählte App des Geräts übergeben; es gibt keinen Upload und keine fremde API.
+- **Das PDF enthält bewusst keine Quellenangabe und keine `dataNotes`.** Beides steht nur in der App — ein PDF geht an andere, die Sammlung selbst gehört nur dem Besitzer.
 - Die Pipeline zur Erzeugung des Datensatzes liegt in `scripts/recipes/` und wird nicht von der CI ausgeführt.
 
 ---

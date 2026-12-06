@@ -31,13 +31,28 @@ with open(os.path.join(ROOT, 'public', 'data', 'recipes.json'), encoding='utf-8'
 TOTAL = len(DATA['recipes'])
 US = sum(1 for r in DATA['recipes'] if r['collection'] == 'us-klassiker')
 
-# Unterregionen, die auf je zehn Rezepte gebracht wurden.
-TARGET_CATEGORIES = [
-    'Benelux', 'Griechenland', 'Spanien', 'Großbritannien & Irland',
-    'Polen & Osteuropa', 'Türkei & östliches Mittelmeer', 'Ungarn',
-    'Österreich & Deutschland', 'Skandinavien', 'China & Hongkong',
-    'Indien & Südasien', 'Korea', 'Philippinen', 'Südostasien',
-]
+# Unterregionen und ihre Mindestzahl an Rezepten.
+TARGET_CATEGORIES = {
+    'Benelux': 10,
+    'Griechenland': 10,
+    'Spanien': 10,
+    'Großbritannien & Irland': 10,
+    'Polen & Osteuropa': 10,
+    'Türkei & östliches Mittelmeer': 10,
+    'Ungarn': 10,
+    'Österreich & Deutschland': 10,
+    'Skandinavien': 10,
+    'China & Hongkong': 10,
+    'Indien & Südasien': 10,
+    'Korea': 10,
+    'Philippinen': 10,
+    'Südostasien': 10,
+    'Mittel- & Südamerika': 15,
+    'Westafrika': 6,
+    'Ostafrika': 6,
+    'Australien & Neuseeland': 15,
+    'USA – Westen & Hawaii': 15,
+}
 CATEGORY_COUNTS = {}
 for _r in DATA['recipes']:
     if _r.get('category'):
@@ -223,9 +238,9 @@ with sync_playwright() as p:
     browser.close()
 
 # 14) Datenebene: Ziel zehn Rezepte je Unterregion
-for name in TARGET_CATEGORIES:
+for name, minimum in TARGET_CATEGORIES.items():
     count = CATEGORY_COUNTS.get(name, 0)
-    check('Unterregion %s hat mindestens 10 Rezepte' % name, count >= 10, count)
+    check('Unterregion %s hat mindestens %d Rezepte' % (name, minimum), count >= minimum, count)
 
 failed = [r for r in results if not r['ok']]
 print()

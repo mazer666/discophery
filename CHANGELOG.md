@@ -6,7 +6,7 @@ Alle nennenswerten Änderungen an diesem Projekt werden in dieser Datei dokument
 
 ### Rezepte-Bereich (neu)
 - **Zweiter Bereich:** Umschalter zwischen News-Feed und Rezepten, erreichbar auch über `#rezepte`.
-- **Datensatz:** 322 Rezepte (13 Einzelrezepte, 269 Weltküche, 40 US-Klassiker) mit 2587 Zutaten und 1243 Zubereitungsschritten in `public/data/recipes.json`.
+- **Datensatz:** 357 Rezepte (13 Einzelrezepte, 304 Weltküche, 40 US-Klassiker) mit 2894 Zutaten und 1438 Zubereitungsschritten in `public/data/recipes.json`.
 - **Tagesrezept:** deterministischer Vorschlag pro Tag mit „Neu würfeln"-Button.
 - **Liste:** Suche, Sammlungsfilter und Sortierung; Detailansicht mit Portionen-Stepper sowie abhakbaren Zutaten und Schritten.
 - **Fotos:** jedes Rezept hat ein Foto; alle Fotos sind KI-generiert und werden in der App gekennzeichnet. Die Fotos aus der Quell-PDF werden nicht veröffentlicht.
@@ -21,6 +21,14 @@ Alle nennenswerten Änderungen an diesem Projekt werden in dieser Datei dokument
 - **Teilen:** Menü mit System-Freigabe (Web Share API), WhatsApp, E-Mail, Zwischenablage sowie „Foto teilen" und „PDF teilen". Der geteilte Text enthält Titel, Zutaten, Schritte, Tipp, den Link zum Rezept und den Hinweis, dass das Foto KI-generiert ist.
 - **Technik:** pdf-lib und @pdf-lib/fontkit werden erst beim Klick auf „Als PDF speichern" geladen (dynamischer Import), das Haupt-Bundle bleibt klein. Das Service-Worker-Plugin nimmt die Schrifdateien jetzt in die Pre-Cache-Liste auf, damit die PDF-Funktion auch offline funktioniert.
 - **Tests:** Der Browser-Smoke-Test prüft Aktionsleiste, Teilen-Menü und erzeugt ein PDF (Signatur und Dateigröße).
+
+### Rezepte erweitert und umformuliert
+- **+35 Rezepte:** 10 aus Mittel- und Südamerika, 10 aus Afrika (5 West-, 5 Ostafrika), 10 aus Australien und Neuseeland, 5 aus Hawaii. Damit: Südamerika 18, Australien & Neuseeland 16, Hawaii 15, Westafrika 8, Ostafrika 6.
+- **Alle 140 eigenen Rezepte umformuliert** — nach dem Vorbild „Süß-saures Schweinefleisch“: jeder Schritt beginnt mit einem kurzen Thema („Saucenmischung vorbereiten: …“), danach fließender Text mit Mengen im Satz und Begründungen; 731 Schritte, einheitlicher Stil.
+- **Zutaten-Hervorhebung:** In der Zubereitungsanleitung werden die Zutaten des Rezepts hervorgehoben — in der App farblich, im PDF fett. Erkannt werden auch Varianten wie „Paprika“ zu „rote Paprikaschote“ oder „Mehl“ zu „Kartoffelmehl“.
+- **Ohne Datenhinweise bei eigenen Rezepten:** Der automatische Hinweis „Eigenes Rezept für Discophery, nicht in der PDF enthalten“ entfällt. Die Hinweise zu rekonstruierten PDF-Textstellen bleiben nur dort stehen, wo es etwas zu erklären gibt.
+- **Ohne Quellenangabe im PDF:** Das Dokument nennt weder Seiten der Sammlung noch die eigene Herkunft — in der Fußzeile steht nur der Link zur App.
+- **Abstand im Rezeptbereich:** Zwischen „Rezept des Tages“ und der Werkzeugleiste steht jetzt ein Trenner statt eines großen Leerraums.
 
 ### Rezeptbestand erweitert
 - **105 neue Rezepte**, Schwerpunkt Europa und Asien: Benelux, Griechenland, Spanien, Großbritannien & Irland, Polen & Osteuropa, Türkei & östliches Mittelmeer, Ungarn, Österreich & Deutschland, Skandinavien sowie China & Hongkong, Indien & Südasien, Korea, Philippinen und Südostasien.

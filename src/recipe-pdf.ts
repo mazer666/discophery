@@ -15,7 +15,14 @@ import fontkit from '@pdf-lib/fontkit';
 import regularUrl from './assets/fonts/NotoSans-Regular.ttf?url';
 import boldUrl from './assets/fonts/NotoSans-Bold.ttf?url';
 import { ingredientText, servingsFactor } from './recipes';
+import { ingredientTerms, splitHighlights } from './recipe-highlight';
 import type { Recipe } from './types';
+
+/** Ein Textstück im PDF: hervorgehoben oder normal. */
+interface PdfSegment {
+  text: string;
+  highlight: boolean;
+}
 
 /** A4 in PostScript-Punkten. */
 const PAGE_W = 595.28;
@@ -115,6 +122,49 @@ function roundedRectPath(width: number, height: number, radius: number): string 
     'A ' + r + ' ' + r + ' 0 0 1 ' + r + ' 0',
     'Z',
   ].join(' ');
+}
+
+/** Zerlegt einen Text in Wörter und markiert die Zutaten. */
+function tokenize(text: string, terms: string[]): PdfSegment[] {
+  const words: PdfSegment[] = [];
+  for (const segment of splitHighlights(text, terms)) {
+    if (!segment.text) continue;
+    const parts = segment.text.split(/(\s+)/);
+    for (const part of parts) {
+      if (!part) continue;
+      if (/^\s+$/.test(part)) {
+        if (words.length > 0) words.push({ text: ' ', highlight: false });
+        continue;
+      }
+      words.push({ text: part, highlight: segment.highlight });
+    }
+  }
+  return words;
+}
+
+/** Bricht Wörter in Zeilen um, die höchstens maxWidth breit sind. */
+function wrapTokens(
+  words: PdfSegment[],
+  font: PDFFont,
+  size: number,
+  maxWidth: number,
+): PdfSegment[][] {
+  const lines: PdfSegment[][] = [];
+  let line: PdfSegment[] = [];
+  let width = 0;
+  for (const word of words) {
+    const wordWidth = font.widthOfTextAtSize(word.text, size);
+    if (line.length > 0 && width + wordWidth > maxWidth) {
+      lines.push(line);
+      line = [];
+      width = 0;
+      if (word.text === ' ') continue;
+    }
+    line.push(word);
+    width += wordWidth;
+  }
+  if (line.length > 0) lines.push(line);
+  return lines;
 }
 
 /** Zeichnet eine Zeile Text an einer Grundlinie. */
@@ -411,8 +461,9 @@ export async function buildRecipePdf(options: RecipePdfOptions): Promise<Uint8Ar
   drawText(layout.page, 'ZUBEREITUNG', MARGIN, layout.y, fonts.bold, 11, COLOR_ACCENT);
   layout.move(20);
 
+  const stepTerms = ingredientTerms(recipe.ingredients);
   recipe.steps.forEach((step, index) => {
-    const lines = wrapText(step.text, fonts.regular, 10.5, CONTENT_W - 34);
+    const lines = wrapTokens(tokenize(step.text, stepTerms), fonts.regular, 10.5, CONTENT_W - 34);
     const blockHeight = lines.length * LINE_H + 8;
     layout.need(blockHeight);
     const top = layout.y;
@@ -427,23 +478,23 @@ export async function buildRecipePdf(options: RecipePdfOptions): Promise<Uint8Ar
     drawText(layout.page, number, MARGIN + 9 - numberWidth / 2, top - 11.5, fonts.bold, 9, COLOR_ACCENT);
     let stepY = top;
     for (const line of lines) {
-      drawText(layout.page, line, MARGIN + 28, stepY, fonts.regular, 10.5);
+      // Zutaten werden im PDF fett gesetzt.
+      let x = MARGIN + 28;
+      for (const segment of line) {
+        const font = segment.highlight ? fonts.bold : fonts.regular;
+        const color = segment.highlight ? COLOR_ACCENT : COLOR_TEXT;
+        drawText(layout.page, segment.text, x, stepY, font, 10.5, color);
+        x += font.widthOfTextAtSize(segment.text, 10.5);
+      }
       stepY -= LINE_H;
     }
     layout.move(blockHeight);
   });
 
-  // ── Herkunft
-  // Bewusst ohne die internen "Hinweise zur Datenlage": Die sind nur für die
-  // eigene Sammlung bestimmt und gehören nicht in ein PDF, das andere lesen.
-  const sourceText =
-    recipe.origin === 'eigen'
-      ? 'Quelle: eigene Rezeptsammlung (Discophery)'
-      : 'Quelle: Meine Rezeptsammlung 2026, Seite ' + recipe.sourcePages.join(', ');
-
-  layout.move(6);
-  layout.need(14);
-  drawText(layout.page, sourceText, MARGIN, layout.y, fonts.regular, 8.5, COLOR_FAINT);
+  // ── Keine Quellenangabe
+  // Weder die internen "Hinweise zur Datenlage" noch die Seitenangabe der
+  // Sammlung gehören in ein PDF, das andere bekommen. In der Fußzeile steht
+  // nur der Link zur App.
 
   // ── Fußzeile auf allen Seiten
   const total = layout.pages.length;

@@ -8,8 +8,10 @@ import unicodedata
 
 from zone_a import ZONE_A
 from zone_e1 import ZONE_E1
-from zone_e2 import ZONE_E2
+from zone_e2a import ZONE_E2A
+from zone_e2b import ZONE_E2B
 from zone_e3 import ZONE_E3
+from zone_f1 import ZONE_F1
 import os as _os
 HERE = _os.path.dirname(_os.path.abspath(__file__))
 ROOT = _os.path.dirname(_os.path.dirname(HERE))
@@ -573,7 +575,7 @@ def build():
         })
 
     # --- Zone E (eigene Ergaenzungen): schliessen die Unterregionen auf je zehn Rezepte
-    for r in ZONE_E1 + ZONE_E2 + ZONE_E3:
+    for r in ZONE_E1 + ZONE_E2A + ZONE_E2B + ZONE_E3 + ZONE_F1:
         rid = add_id(slugify(r['id']))
         path = os.path.join(GEN_DIR, rid + '.jpg')
         if not os.path.exists(path):
@@ -595,9 +597,7 @@ def build():
             'description': r.get('description'),
             'tip': r.get('tip'),
             'details': r.get('details', []),
-            'dataNotes': r.get('dataNotes', []) + [
-                'Eigenes Rezept fuer Discophery, nicht in der PDF enthalten.'
-            ],
+            'dataNotes': r.get('dataNotes', []),
             'origin': 'eigen',
             'sourcePages': [],
             'ingredients': [clean_ingredient(i) for i in r['ingredients']],
