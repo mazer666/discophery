@@ -14,8 +14,8 @@ import type { PDFFont, PDFPage } from 'pdf-lib';
 import fontkit from '@pdf-lib/fontkit';
 import regularUrl from './assets/fonts/NotoSans-Regular.ttf?url';
 import boldUrl from './assets/fonts/NotoSans-Bold.ttf?url';
-import { ingredientText, servingsFactor } from './recipes';
-import { ingredientTerms, splitHighlights } from './recipe-highlight';
+import { formatAmount, ingredientText, scaleAmount, servingsFactor } from './recipes';
+import { ingredientTermMap, ingredientTerms, preferredTerms, splitHighlights } from './recipe-highlight';
 import { sideItems, sidesEnabled } from './recipe-sides';
 import type { Recipe } from './types';
 
@@ -463,8 +463,35 @@ export async function buildRecipePdf(options: RecipePdfOptions): Promise<Uint8Ar
   layout.move(20);
 
   const stepTerms = ingredientTerms(recipe.ingredients);
+  // Die Menge steht in Klammern hinter dem Zutaten und richtet sich nach der Portionszahl.
+  const stepTermMap = ingredientTermMap(recipe.ingredients);
+  const stepPreferred = preferredTerms(recipe.ingredients);
+  const stepFactor = servingsFactor(recipe, servings);
+  const stepAnnotated = new Set<number>();
   recipe.steps.forEach((step, index) => {
-    const lines = wrapTokens(tokenize(step.text, stepTerms), fonts.regular, 10.5, CONTENT_W - 34);
+    const tokens = tokenize(step.text, stepTerms);
+    const lowerStep = step.text.toLowerCase();
+    for (let i = 0; i < tokens.length; i += 1) {
+      if (!tokens[i].highlight) continue;
+      const ingredientIndex = stepTermMap.get(tokens[i].text.toLowerCase());
+      if (ingredientIndex === undefined || stepAnnotated.has(ingredientIndex)) continue;
+      // Steht der genaue Name der Zutat im Schritt, traegt nur er die Menge.
+      const exact = stepPreferred[ingredientIndex];
+      if (exact && lowerStep.indexOf(exact) !== -1) {
+        const exactWord = exact.split(' ').pop() || exact;
+        if (tokens[i].text.toLowerCase() !== exactWord) continue;
+      }
+      const ingredient = recipe.ingredients[ingredientIndex];
+      const scaled = scaleAmount(ingredient.amount, stepFactor);
+      if (scaled === null) continue;
+      const value = (formatAmount(scaled, ingredient.unit)
+        + (ingredient.unit ? ' ' + ingredient.unit : '')).trim();
+      if (!value) continue;
+      stepAnnotated.add(ingredientIndex);
+      tokens.splice(i + 1, 0, { text: ' (' + value + ')', highlight: false });
+      i += 1;
+    }
+    const lines = wrapTokens(tokens, fonts.regular, 10.5, CONTENT_W - 34);
     const blockHeight = lines.length * LINE_H + 8;
     layout.need(blockHeight);
     const top = layout.y;

@@ -840,6 +840,13 @@
   list-style: none;
 }
 
+/* Menge in Klammern hinter dem Zutaten in der Anleitung */
+.recipe-step__amount {
+  color: var(--color-text-tertiary);
+  font-weight: 400;
+  white-space: nowrap;
+}
+
 /* Beilagen und Saucen im Detail */
 .recipe-sides__head {
   display: flex;

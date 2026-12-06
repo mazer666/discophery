@@ -41,7 +41,7 @@ import {
   toggleIngredient,
   toggleStep,
 } from './recipes';
-import { ingredientTerms, splitHighlights } from './recipe-highlight';
+import { ingredientTermMap, ingredientTerms, preferredTerms, splitHighlights } from './recipe-highlight';
 import { setSidesEnabled, sideItems, sidesEnabled } from './recipe-sides';
 import {
   buildShareText,
@@ -789,6 +789,8 @@ function changeServings(recipe: Recipe, value: number): void {
   setServings(recipe.id, value);
   renderServingsBox();
   renderIngredientsBox();
+  // Die Mengen in der Anleitung richten sich nach der Portionszahl.
+  renderStepsBox();
   refreshCards();
 }
 
@@ -977,6 +979,11 @@ function renderStepsBox(): void {
 
   const checked = getCheckedSteps(recipe.id);
   const terms = ingredientTerms(recipe.ingredients);
+  // Zutat zu jedem Suchbegriff, damit die skalierte Menge am Namen steht.
+  const factor = servingsFactor(recipe, getServings(recipe));
+  const termMap = ingredientTermMap(recipe.ingredients);
+  const preferred = preferredTerms(recipe.ingredients);
+  const annotated = new Set<number>();
   const container = el('div', 'recipe-steps');
   let currentGroup: string | null | undefined = undefined;
   let list: HTMLOListElement | null = null;
@@ -1007,11 +1014,31 @@ function renderStepsBox(): void {
     label.htmlFor = box.id;
     label.appendChild(el('span', 'recipe-step__index', String(index + 1)));
     const text = el('span', 'recipe-step__text');
-    // Zutaten in der Anleitung hervorheben.
+    // Zutaten in der Anleitung hervorheben und die Menge in Klammern ergaenzen.
+    // Steht der genaue Name der Zutat im Schritt, traegt nur dieser die Menge.
+    const lowerStep = step.text.toLowerCase();
     for (const segment of splitHighlights(step.text, terms)) {
       if (!segment.text) continue;
       if (segment.highlight) {
         text.appendChild(el('span', 'recipe-step__mark', segment.text));
+        const index = termMap.get(segment.text.toLowerCase());
+        if (index !== undefined && !annotated.has(index)) {
+          const exact = preferred[index];
+          if (exact && lowerStep.indexOf(exact) !== -1
+            && segment.text.toLowerCase() !== exact) {
+            continue;
+          }
+          const ingredient = recipe.ingredients[index];
+          const scaled = scaleAmount(ingredient.amount, factor);
+          if (scaled !== null) {
+            const value = (formatAmount(scaled, ingredient.unit)
+              + (ingredient.unit ? ' ' + ingredient.unit : '')).trim();
+            if (value) {
+              annotated.add(index);
+              text.appendChild(el('span', 'recipe-step__amount', ' (' + value + ')'));
+            }
+          }
+        }
       } else {
         text.appendChild(document.createTextNode(segment.text));
       }

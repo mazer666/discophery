@@ -44,34 +44,68 @@ const SHORT_FORMS: Record<string, string> = {
   kichererbsen: 'kichererbse',
 };
 
+/** Die Suchbegriffe eines einzelnen Zutats. */
+export function termsForIngredient(ingredient: RecipeIngredient): string[] {
+  const terms: string[] = [];
+  const raw = (ingredient.item || '').split('(')[0].trim();
+  if (!raw) return terms;
+  const words = raw.split(/\s+/).filter(Boolean);
+  if (words.length === 0) return terms;
+
+  const candidates: string[] = [raw];
+  // Führende Adjektive entfernen, wenn danach ein echtes Wort übrig bleibt.
+  let index = 0;
+  while (index < words.length - 1 && LEADING_WORDS.has(words[index].toLowerCase())) index += 1;
+  if (index > 0) candidates.push(words.slice(index).join(' '));
+
+  for (const candidate of candidates) {
+    const clean = candidate.trim();
+    if (clean.length < 3) continue;
+    terms.push(clean);
+    const lastWord = clean.split(/\s+/).pop() || clean;
+    if (lastWord.length >= 4 && lastWord !== clean) terms.push(lastWord);
+    // Singular/Plural angleichen.
+    if (lastWord.length >= 5 && lastWord.endsWith('n')) terms.push(lastWord.slice(0, -1));
+    const short = SHORT_FORMS[lastWord.toLowerCase()];
+    if (short) terms.push(short);
+  }
+  return terms;
+}
+
 /** Baut die Stichwörter einer Zutatenliste. */
 export function ingredientTerms(ingredients: RecipeIngredient[]): string[] {
   const terms = new Set<string>();
   for (const ingredient of ingredients) {
-    const raw = (ingredient.item || '').split('(')[0].trim();
-    if (!raw) continue;
-    const words = raw.split(/\s+/).filter(Boolean);
-    if (words.length === 0) continue;
-
-    const candidates: string[] = [raw];
-    // Führende Adjektive entfernen, wenn danach ein echtes Wort übrig bleibt.
-    let index = 0;
-    while (index < words.length - 1 && LEADING_WORDS.has(words[index].toLowerCase())) index += 1;
-    if (index > 0) candidates.push(words.slice(index).join(' '));
-
-    for (const candidate of candidates) {
-      const clean = candidate.trim();
-      if (clean.length < 3) continue;
-      terms.add(clean);
-      const lastWord = clean.split(/\s+/).pop() || clean;
-      if (lastWord.length >= 4 && lastWord !== clean) terms.add(lastWord);
-      // Singular/Plural angleichen.
-      if (lastWord.length >= 5 && lastWord.endsWith('n')) terms.add(lastWord.slice(0, -1));
-      const short = SHORT_FORMS[lastWord.toLowerCase()];
-      if (short) terms.add(short);
-    }
+    for (const term of termsForIngredient(ingredient)) terms.add(term);
   }
   return Array.from(terms).sort((a, b) => b.length - a.length);
+}
+
+/**
+ * Der genaueste Begriff je Zutat – meist der volle Name.
+ * Die Menge wird bevorzugt dort angezeigt, wo dieser Begriff steht.
+ */
+export function preferredTerms(ingredients: RecipeIngredient[]): string[] {
+  return ingredients.map((ingredient) => {
+    const terms = termsForIngredient(ingredient);
+    if (terms.length === 0) return '';
+    return terms.slice().sort((a, b) => b.length - a.length)[0].toLowerCase();
+  });
+}
+
+/**
+ * Ordnet jedem Suchbegriff den Index seiner Zutat zu.
+ * Damit laesst sich zu einem hervorgehobenen Wort die passende Zutat finden.
+ */
+export function ingredientTermMap(ingredients: RecipeIngredient[]): Map<string, number> {
+  const map = new Map<string, number>();
+  ingredients.forEach((ingredient, index) => {
+    for (const term of termsForIngredient(ingredient)) {
+      const key = term.toLowerCase();
+      if (!map.has(key)) map.set(key, index);
+    }
+  });
+  return map;
 }
 
 /** Sucht alle Vorkommen der Stichwörter im Text (Gross-/Kleinschreibung egal). */

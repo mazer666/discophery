@@ -209,6 +209,16 @@ with sync_playwright() as p:
     check('Portionen skalieren', after != before or before == '',
           '%s -> %s (%s)' % (before, after, page.inner_text('.recipe-servings__value')))
 
+    # 7b) Mengen in der Anleitung
+    amounts = page.locator('.recipe-step__amount')
+    check('Menge in der Anleitung in Klammern', amounts.count() > 0, amounts.count())
+    amount_before = amounts.first.inner_text()
+    page.click('.recipe-servings__btn >> text=+')
+    page.wait_for_timeout(300)
+    amount_after = page.locator('.recipe-step__amount').first.inner_text()
+    check('Menge in der Anleitung folgt der Portionszahl', amount_before != amount_after,
+          '%s -> %s' % (amount_before, amount_after))
+
     # 8) Schritt abhaken
     page.locator('.recipe-step__checkbox').first.check()
     page.wait_for_timeout(150)
