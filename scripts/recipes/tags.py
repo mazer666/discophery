@@ -80,15 +80,17 @@ CARB_TERMS = [
 TITLE_RULES = [
     ('suppe', ['suppe', 'soup', 'chowder', 'bisque', 'bouillon', 'shorba']),
     ('curry', ['curry']),
-    ('ein-topf', ['eintopf', 'topf', 'schmorbraten', 'gulasch', 'ragout',
+    ('ein-topf', ['eintopf', 'schmorbraten', 'gulasch', 'ragout',
                   'stew']),
     ('dessert', ['tiramisu', 'mousse', 'crème brûlée', 'creme brulee', 'pudding',
                  'kuchen', 'torte', 'brownie', 'cookie', 'crumble', 'dessert',
                  'panna cotta', 'tarte', 'tart', 'cheesecake', 'gâteau',
-                 'soufflé', 'souffle', 'konfekt', 'eiscreme']),
+                 'soufflé', 'souffle', 'konfekt', 'eiscreme', 'schnitten',
+                 'kipferl', 'roulade', 'gugelhupf', 'korte', 'bombe']),
     ('backen', ['kuchen', 'torte', 'brot', 'brötchen', 'brownie', 'cookie',
                 'crumble', 'streusel', 'schnecke', 'muffin', 'scone', 'pie',
-                'tarte', 'brioche', 'focaccia', 'fladenbrot', 'pizza']),
+                'tarte', 'brioche', 'focaccia', 'fladenbrot', 'pizza',
+                'schnitten', 'kipferl', 'roulade', 'gugelhupf', 'korte']),
     ('frühstück', ['pancake', 'porridge', 'overnight oats', 'toast', 'rührei',
                    'eierspeise', 'menemen', 'granola', 'müsli', 'breakfast',
                    'omelette', 'omelett', 'hash brown', 'brunch', 'waffel',
@@ -123,6 +125,8 @@ TITLE_PATTERNS = {
     'tart': r'\btart(?!e)',
     'pie': r'\bpie\b',
     'rel': r'rels?\b',
+    # 'Topfen' ist kein Topf, 'Tortellini' keine Torte.
+    'topf': r'\btopf\b',
 }
 
 # Hauptgerichte: bei diesen Titeln ist die Beilage nur eine Beilage.
@@ -201,7 +205,7 @@ def _step_text(step):
     return str(step)
 
 
-def infer_tags(title, ingredients, steps, details):
+def infer_tags(title, ingredients, steps, details, extra_tags=None):
     """Leitet die Sonderkategorien eines Rezepts ab."""
     title_text = _norm(title)
     item_text = ' | '.join(_norm(i.get('item', '')) for i in (ingredients or []))
@@ -228,7 +232,9 @@ def infer_tags(title, ingredients, steps, details):
         if not dairy:
             tags.add('vegan')
 
-    is_sweet = 'dessert' in tags or 'backen' in tags
+    known = set(extra_tags or [])
+    is_sweet = ('dessert' in tags or 'backen' in tags
+               or 'dessert' in known or 'backen' in known)
     meat_like = _has_pattern(item_text, MEAT_TERMS, MEAT_PATTERNS)
     legume_like = _has(item_text, ['tofu', 'tempeh', 'kichererbsen', 'bohne', 'linse'])
     egg_like = bool(EGG_PATTERN.search(item_text))
@@ -262,5 +268,6 @@ def tags_for(recipe, explicit=None):
         recipe.get('ingredients', []),
         recipe.get('steps', []),
         recipe.get('details', []),
+        extra_tags=tags,
     )
     return [tag for tag in TAG_ORDER if tag in tags]

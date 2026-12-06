@@ -3186,8 +3186,7 @@
     }
    ],
    "tags": [
-    "vegetarisch",
-    "ein-topf"
+    "vegetarisch"
    ],
    "sourceLabel": "Quelle: Meine Rezeptsammlung 2026, Seite 50"
   },
@@ -11964,7 +11963,6 @@
     }
    ],
    "tags": [
-    "ein-topf",
     "protein"
    ],
    "sourceLabel": "Quelle: Meine Rezeptsammlung 2026, Seite 117"
@@ -53630,8 +53628,7 @@
    "tags": [
     "vegetarisch",
     "dessert",
-    "backen",
-    "protein"
+    "backen"
    ],
    "dataNotes": [],
    "origin": "eigen",
@@ -55714,7 +55711,6 @@
    "tags": [
     "vegetarisch",
     "dessert",
-    "protein",
     "schnell"
    ],
    "dataNotes": [],
@@ -56674,8 +56670,7 @@
     "vegetarisch",
     "beilage",
     "dip",
-    "backen",
-    "protein"
+    "backen"
    ],
    "dataNotes": [],
    "origin": "eigen",
@@ -57524,7 +57519,6 @@
     "vegetarisch",
     "dessert",
     "backen",
-    "protein",
     "vorrat"
    ],
    "dataNotes": [],
@@ -57863,8 +57857,7 @@
    "tags": [
     "vegetarisch",
     "dessert",
-    "backen",
-    "protein"
+    "backen"
    ],
    "dataNotes": [],
    "origin": "eigen",
@@ -58319,10 +58312,10 @@
    ],
    "tags": [
     "vegetarisch",
+    "dessert",
     "frühstück",
     "snack",
-    "backen",
-    "protein"
+    "backen"
    ],
    "dataNotes": [],
    "origin": "eigen",
@@ -58478,9 +58471,9 @@
    ],
    "tags": [
     "vegetarisch",
+    "dessert",
     "snack",
-    "backen",
-    "protein"
+    "backen"
    ],
    "dataNotes": [],
    "origin": "eigen",
@@ -59762,8 +59755,7 @@
    "tags": [
     "vegetarisch",
     "dessert",
-    "backen",
-    "protein"
+    "backen"
    ],
    "dataNotes": [],
    "origin": "eigen",
@@ -59948,7 +59940,8 @@
    "tags": [
     "vegetarisch",
     "dessert",
-    "snack"
+    "snack",
+    "backen"
    ],
    "dataNotes": [],
    "origin": "eigen",
@@ -60081,8 +60074,7 @@
    "tags": [
     "vegetarisch",
     "dessert",
-    "backen",
-    "protein"
+    "backen"
    ],
    "dataNotes": [],
    "origin": "eigen",
@@ -60231,7 +60223,6 @@
    "tags": [
     "vegetarisch",
     "dessert",
-    "protein",
     "schnell"
    ],
    "dataNotes": [],
@@ -60368,10 +60359,8 @@
    ],
    "tags": [
     "vegetarisch",
-    "ein-topf",
     "dessert",
-    "backen",
-    "protein"
+    "backen"
    ],
    "dataNotes": [],
    "origin": "eigen",
