@@ -13,7 +13,7 @@
  * Build und würde das Install fehlschlagen lassen.
  */
 
-const CACHE = 'discophery-v18';
+const CACHE = 'discophery-v19';
 
 // Wird beim Build mit den gehashten Asset-Dateien gefuellt (siehe vite.config.ts).
 const BUILD_ASSETS = /*__BUILD_ASSETS__*/ [];

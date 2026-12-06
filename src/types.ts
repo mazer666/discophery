@@ -85,6 +85,8 @@ export interface Recipe {
   description: string | null;
   tip: string | null;
   details: RecipeDetail[];
+  /** Sonderkategorien wie vegetarisch, airfryer oder dessert. */
+  tags: string[];
   /** Hinweise zu Rekonstruktionen und Schätzungen aus der PDF. */
   dataNotes: string[];
   /** Herkunft: 'pdf' aus der PDF, 'eigen' als eigene Komposition. */
@@ -106,10 +108,17 @@ export interface RecipeData {
 /** Sortierung der Rezeptliste. */
 export type RecipeSort = 'category' | 'title';
 
+/** Wie mehrere Sonderkategorien zusammen wirken. */
+export type RecipeTagMode = 'any' | 'all';
+
 /** Aktive Filter der Rezeptliste. */
 export interface RecipeFilter {
   query: string;
   collection: RecipeCollection | 'all';
   region: string | 'all';
   sort: RecipeSort;
+  /** Gewaehlte Sonderkategorien. */
+  tags: string[];
+  /** 'any' = mindestens ein Tag, 'all' = alle Tags. */
+  tagMode: RecipeTagMode;
 }

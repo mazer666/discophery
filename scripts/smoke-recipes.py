@@ -117,6 +117,26 @@ with sync_playwright() as p:
     page.wait_for_timeout(200)
     check('Filter zurueckgesetzt', page.locator('.recipe-card').count() == TOTAL)
 
+    # 5b) Sonderkategorien (Tags)
+    VEG = sum(1 for r in DATA['recipes'] if 'vegetarisch' in (r.get('tags') or []))
+    tag_chips = page.locator('#recipe-tag-chips .recipe-chip--tag')
+    check('Sonderkategorien werden angezeigt', tag_chips.count() >= 5, tag_chips.count())
+    page.click('#recipe-tag-chips .recipe-chip[data-tag="vegetarisch"]')
+    page.wait_for_timeout(250)
+    veg_cards = page.locator('.recipe-card').count()
+    check('Sonderkategorie vegetarisch filtert', veg_cards == VEG,
+          '%d von %d' % (veg_cards, VEG))
+    mode_text = page.inner_text('#recipe-tag-mode')
+    check('Umschalter fuer Tag-Logik vorhanden', mode_text.strip() != '', mode_text)
+    page.click('#recipe-tag-mode')
+    page.wait_for_timeout(200)
+    check('Umschalter wechselt die Logik',
+          page.inner_text('#recipe-tag-mode').strip() != mode_text.strip(),
+          page.inner_text('#recipe-tag-mode'))
+    page.click('#recipe-tag-chips .recipe-chip[data-tag="vegetarisch"]')
+    page.wait_for_timeout(250)
+    check('Sonderkategorie abwaehlbar', page.locator('.recipe-card').count() == TOTAL)
+
     # 6) Detail oeffnen
     first_title = page.locator('.recipe-card__title').first.inner_text()
     page.locator('.recipe-card').first.click()
@@ -145,6 +165,9 @@ with sync_playwright() as p:
 
     ai_badge = page.locator('.recipe-badge--ai').count()
     check('Foto als KI-generiert gekennzeichnet', ai_badge == 1, ai_badge)
+
+    tag_badges = page.locator('.recipe-badge--tag').count()
+    check('Sonderkategorien im Detail sichtbar', tag_badges >= 1, tag_badges)
 
     # 7) Portionen
     before = page.locator('.recipe-ingredient__amount').first.inner_text()

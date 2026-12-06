@@ -27,6 +27,14 @@ COLLECTIONS = {
 # Alle Fotos der App sind KI-generiert; PDF-Fotos sind bewusst ausgeschlossen.
 IMAGE_SOURCES = {'ai'}
 ORIGINS = {'pdf', 'eigen'}
+# Erlaubte Sonderkategorien (müssen mit scripts/recipes/tags.py übereinstimmen).
+TAGS = {
+    'vegetarisch', 'vegan', 'suppe', 'curry', 'ein-topf', 'beilage', 'dessert',
+    'frühstück', 'snack', 'sauce', 'dip', 'backen', 'blechgericht', 'grill',
+    'airfryer', 'slow-cooker', 'mikrowelle', 'pfanne', 'low-carb', 'protein',
+    'gemüse', 'huhn', 'vorrat', 'fermentiert', 'schnell', 'sandwich', 'glas',
+    'smoothie',
+}
 MIN_IMAGE_BYTES = 2000
 MARKER_ITEMS = {'en', 'aten', 'taten', 'fur', 'f', 'zutaten', ']]', 'zubereitung', 'g', 'ml'}
 URL_RE = re.compile(r'(https?://|www\.|\.html?$|\.de/|\.com/|goo\.gl|youtu)')
@@ -86,6 +94,14 @@ def main():
             fail(problems, rid + ': eigenes Rezept mit PDF-Seiten')
         elif origin == 'pdf' and not r.get('sourcePages'):
             fail(problems, rid + ': PDF-Rezept ohne Seitenangabe')
+
+        tags = r.get('tags')
+        if not isinstance(tags, list) or not tags:
+            fail(problems, rid + ': keine Sonderkategorie')
+            tags = []
+        for tag in tags:
+            if tag not in TAGS:
+                fail(problems, rid + ': unbekannte Sonderkategorie ' + repr(tag))
 
         servings = r.get('servings')
         if not isinstance(servings, int) or not 1 <= servings <= 24:
@@ -152,10 +168,14 @@ def main():
             if name not in used_images:
                 fail(problems, 'verwaiste Bilddatei: ' + name)
 
+    tag_counts = {}
+    for r in recipes:
+        for tag in r.get('tags') or []:
+            tag_counts[tag] = tag_counts.get(tag, 0) + 1
     total_ingredients = sum(len(r.get('ingredients') or []) for r in recipes)
     total_steps = sum(len(r.get('steps') or []) for r in recipes)
-    print('Rezepte: %d | Zutaten: %d | Schritte: %d | Bilder: %d'
-          % (len(recipes), total_ingredients, total_steps, len(used_images)))
+    print('Rezepte: %d | Zutaten: %d | Schritte: %d | Bilder: %d | Sonderkategorien: %d'
+          % (len(recipes), total_ingredients, total_steps, len(used_images), len(tag_counts)))
 
     if problems:
         print('FEHLER: %d Probleme' % len(problems))

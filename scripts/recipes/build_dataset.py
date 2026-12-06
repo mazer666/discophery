@@ -12,6 +12,13 @@ from zone_e2a import ZONE_E2A
 from zone_e2b import ZONE_E2B
 from zone_e3 import ZONE_E3
 from zone_f1 import ZONE_F1
+from tags import tags_for, ALLOWED_TAGS
+import importlib
+
+try:
+    from zone_h1 import ZONE_H1
+except ImportError:
+    ZONE_H1 = []
 import os as _os
 HERE = _os.path.dirname(_os.path.abspath(__file__))
 ROOT = _os.path.dirname(_os.path.dirname(HERE))
@@ -20,6 +27,16 @@ GEN = _os.environ.get('RECIPES_GEN') or _os.path.join(HERE, 'gen')
 PDF = _os.environ.get('RECIPES_PDF') or ''
 _os.makedirs(WORK, exist_ok=True)
 
+
+
+# --- Zone G: die neuen Rezepte mit Sonderkategorien
+ZONE_G = []
+for _index in range(1, 11):
+    try:
+        _module = importlib.import_module('zone_g%d' % _index)
+    except ImportError:
+        continue
+    ZONE_G.extend(getattr(_module, 'ZONE_G%d' % _index, []))
 
 
 SRC = os.path.join(WORK, 'recipes_v6.json')
@@ -624,6 +641,72 @@ def build():
             'steps': [{'text': s['text'], 'group': s.get('group')} for s in r['steps']],
         })
 
+    # --- Zone G: Rezepte mit Sonderkategorien (Airfryer, vegetarisch, Suppen ...)
+    for r in ZONE_G:
+        rid = add_id(slugify(r['id']))
+        path = os.path.join(GEN_DIR, rid + '.jpg')
+        if not os.path.exists(path):
+            missing_photos.append((rid, r['title']))
+            continue
+        image = {'type': 'ai', 'slug': rid, 'file': rid + '.webp', 'source': 'ai'}
+        plan[rid] = image
+        recipes.append({
+            'id': rid,
+            'title': r['title'],
+            'collection': collection_for(r['region']),
+            'region': r['region'],
+            'category': r['category'],
+            'servings': r['servings'],
+            'servingsEstimated': bool(r.get('servingsEstimated', True)),
+            'servingsNote': r.get('servingsNote'),
+            'image': image['file'],
+            'imageSource': image['source'],
+            'description': r.get('description'),
+            'tip': r.get('tip'),
+            'details': r.get('details', []),
+            'tags': list(r.get('tags', [])),
+            'dataNotes': r.get('dataNotes', []),
+            'origin': 'eigen',
+            'sourcePages': [],
+            'ingredients': [clean_ingredient(i) for i in r['ingredients']],
+            'steps': [{'text': s['text'], 'group': s.get('group')} for s in r['steps']],
+        })
+
+    # --- Zone H: weitere Einzelrezepte
+    for r in ZONE_H1:
+        rid = add_id(slugify(r['id']))
+        path = os.path.join(GEN_DIR, rid + '.jpg')
+        if not os.path.exists(path):
+            missing_photos.append((rid, r['title']))
+            continue
+        image = {'type': 'ai', 'slug': rid, 'file': rid + '.webp', 'source': 'ai'}
+        plan[rid] = image
+        recipes.append({
+            'id': rid,
+            'title': r['title'],
+            'collection': 'einzelrezepte',
+            'region': r['region'],
+            'category': r['category'],
+            'servings': r['servings'],
+            'servingsEstimated': bool(r.get('servingsEstimated', True)),
+            'servingsNote': r.get('servingsNote'),
+            'image': image['file'],
+            'imageSource': image['source'],
+            'description': r.get('description'),
+            'tip': r.get('tip'),
+            'details': r.get('details', []),
+            'tags': list(r.get('tags', [])),
+            'dataNotes': r.get('dataNotes', []),
+            'origin': 'eigen',
+            'sourcePages': [],
+            'ingredients': [clean_ingredient(i) for i in r['ingredients']],
+            'steps': [{'text': s['text'], 'group': s.get('group')} for s in r['steps']],
+        })
+
+    # --- Sonderkategorien vergeben (eigene Angaben plus Ableitung aus dem Text)
+    for r in recipes:
+        r['tags'] = tags_for(r)
+
     # --- Validierung
     problems = []
     for r in recipes:
@@ -645,6 +728,11 @@ def build():
         for s in r['steps']:
             if not s['text'].strip():
                 problems.append('Leerer Schritt: %s' % r['id'])
+        if not r.get('tags'):
+            problems.append('Keine Sonderkategorie: %s' % r['id'])
+        for tag in r.get('tags', []):
+            if tag not in ALLOWED_TAGS:
+                problems.append('Unbekannte Sonderkategorie %s: %s' % (tag, r['id']))
     files = {}
     for rid, img in plan.items():
         files.setdefault(img['file'], []).append(rid)
@@ -676,6 +764,12 @@ def build():
         for rid, title in missing_photos:
             print('  -', rid, '|', title)
     print('Rezepte mit Datenhinweis:', sum(1 for r in recipes if r['dataNotes']))
+    tag_counts = {}
+    for r in recipes:
+        for tag in r['tags']:
+            tag_counts[tag] = tag_counts.get(tag, 0) + 1
+    print('Sonderkategorien:', ', '.join('%s %d' % (t, tag_counts[t])
+                                         for t in sorted(tag_counts, key=lambda k: -tag_counts[k])))
     print('Einheiten:', sorted({i['unit'] for r in recipes for i in r['ingredients']}))
     print('Probleme:', len(problems))
     for p in problems:

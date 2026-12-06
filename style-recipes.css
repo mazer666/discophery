@@ -201,7 +201,7 @@
 .recipes-toolbar {
   display: flex;
   flex-direction: column;
-  gap: var(--space-2);
+  gap: var(--space-3);
   margin-bottom: var(--space-4);
 }
 
@@ -226,8 +226,9 @@
     grid-template-columns: minmax(240px, 1fr) auto;
     grid-template-areas:
       'search selects'
-      'chips  chips';
-    gap: var(--space-2) var(--space-3);
+      'chips  chips'
+      'tags   tags';
+    gap: var(--space-4) var(--space-3);
     align-items: center;
   }
 
@@ -242,6 +243,10 @@
 
   .recipe-chips {
     grid-area: chips;
+  }
+
+  .recipe-tagbar {
+    grid-area: tags;
   }
 }
 
@@ -340,6 +345,73 @@
   text-align: center;
 }
 
+
+/* ── Sonderkategorien (Tags) ─────────────────────────────────────────── */
+
+.recipe-tagbar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.recipe-chips--tags {
+  flex: 1 1 auto;
+  min-width: 0;
+  /* Nicht von der Reihenfolge-Regel der Werkzeugleiste betroffen. */
+  order: 0;
+}
+
+.recipe-chip--tag {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+.recipe-chip__count {
+  min-width: 18px;
+  padding: 0 5px;
+  border-radius: 999px;
+  background: var(--color-surface-2);
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+  line-height: 18px;
+  text-align: center;
+}
+
+.recipe-chip[aria-pressed='true'] .recipe-chip__count {
+  background: rgba(255, 255, 255, 0.25);
+  color: var(--color-on-accent);
+}
+
+.recipe-tagmode {
+  flex: 0 0 auto;
+  min-height: 36px;
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  background: var(--color-surface);
+  color: var(--color-text-secondary);
+  font-family: inherit;
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+}
+
+.recipe-tagmode:hover {
+  background: var(--color-surface-2);
+  color: var(--color-text-primary);
+}
+
+.recipe-tagmode:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+.recipe-badge--tag {
+  background: var(--color-surface-2);
+  color: var(--color-text-secondary);
+}
 /* ── Rezeptkarten ───────────────────────────────────────────────────────── */
 
 .recipe-grid {

@@ -4,9 +4,20 @@ Alle nennenswerten Änderungen an diesem Projekt werden in dieser Datei dokument
 
 ## [Unreleased] - Dezember 2026
 
+### 133 neue Rezepte
+- **120 Rezepte mit Sonderkategorien:** Airfryer (15), vegetarisch & vegan (20), Suppen & Currys (15), Frühstück, Snacks & Aufstriche (20), Blechgerichte (10), Slow Cooker (8), Grill (8), Beilagen (8), Desserts & Backen (8) sowie Vorrat & Einkochen (8). Alle als eigene Kompositionen im Stil des Referenzrezepts „Süß-saures Schweinefleisch" – jeder Schritt beginnt mit einem Thema, danach fließender Text mit Mengen im Satz.
+- **13 weitere Einzelrezepte:** Zwiebelrostbraten, Cevapčići, Vanillerostbraten, knusprige Ente, Storchenschnitzel (Putenschnitzel mit Cornflakes paniert), Cordon bleu, Knoblauchcremesuppe, Marillen- und Erdbeerködel, Selchfleischknödel, Tortellini alla mamma rosa, Peking duck (Gan Bian Beer), Palatschinken und Cannelloni.
+- **Fotos:** 133 neue KI-generierte Fotos (36 MB WebP für alle 490 Rezepte).
+- **Bestand:** Europa 168, Asien 92, Nordamerika 82, Lateinamerika 31, Afrika 20, Australien & Ozeanien 16, Naher Osten 11, Klassiker 4, US-Klassiker 40, Einzelrezepte 26.
+
+### Sonderkategorien und Filterleiste
+- **Neues Feld `tags`:** Jedes Rezept trägt jetzt Schlagwörter wie vegetarisch, vegan, Suppe, Curry, Beilage, Dessert, Frühstück, Snack, Sauce, Dip, Backen, Blechgericht, Grill, Airfryer, Slow Cooker, Pfanne, Protein, Gemüse, Vorrat, Schnell oder Low Carb. Die 133 neuen Rezepte bringen ihre Kategorien selbst mit, bei den älteren Rezepten leitet `scripts/recipes/tags.py` sie aus Titel, Zutaten, Schritten und Zeitangabe ab.
+- **Filterleiste:** Unter den Sammlungs-Chips steht eine eigene Leiste mit den Sonderkategorien und den Trefferzahlen. Mehrere Kategorien wirken wahlweise gemeinsam („Beliebig") oder alle zusammen („Alle Tags"); die Auswahl bleibt im `localStorage` erhalten.
+- **Sichtbarkeit:** Das Detail zeigt die Kategorien als Abzeichen, die Rezeptkarten nennen die beiden wichtigsten.
+
 ### Rezepte-Bereich (neu)
 - **Zweiter Bereich:** Umschalter zwischen News-Feed und Rezepten, erreichbar auch über `#rezepte`.
-- **Datensatz:** 357 Rezepte (13 Einzelrezepte, 304 Weltküche, 40 US-Klassiker) mit 2894 Zutaten und 1438 Zubereitungsschritten in `public/data/recipes.json`.
+- **Datensatz:** 490 Rezepte (26 Einzelrezepte, 424 regionale Rezepte, 40 US-Klassiker) mit 4156 Zutaten und 2079 Zubereitungsschritten in `public/data/recipes.json`.
 - **Tagesrezept:** deterministischer Vorschlag pro Tag mit „Neu würfeln"-Button.
 - **Liste:** Suche, Sammlungsfilter und Sortierung; Detailansicht mit Portionen-Stepper sowie abhakbaren Zutaten und Schritten.
 - **Fotos:** jedes Rezept hat ein Foto; alle Fotos sind KI-generiert und werden in der App gekennzeichnet. Die Fotos aus der Quell-PDF werden nicht veröffentlicht.

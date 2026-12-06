@@ -16,6 +16,8 @@ import {
   COLLECTION_LABELS,
   COLLECTION_ORDER,
   MAX_SERVINGS,
+  TAG_ORDER,
+  countTags,
   describeRecipe,
   filterRecipes,
   formatAmount,
@@ -35,6 +37,7 @@ import {
   setServings,
   sortRecipes,
   stepProgress,
+  tagLabel,
   toggleIngredient,
   toggleStep,
 } from './recipes';
@@ -59,7 +62,14 @@ const HASH_RECIPE_PREFIX = 'rezept/';
 let recipes: Recipe[] = [];
 let loaded = false;
 let loading = false;
-let filter: RecipeFilter = { query: '', collection: 'all', region: 'all', sort: 'category' };
+let filter: RecipeFilter = {
+  query: '',
+  collection: 'all',
+  region: 'all',
+  sort: 'category',
+  tags: [],
+  tagMode: 'any',
+};
 let activeView: string = VIEW_NEWS;
 let openRecipe: Recipe | null = null;
 let lastTrigger: HTMLElement | null = null;
@@ -212,6 +222,7 @@ function ensureLoaded(): void {
       renderDaily();
       renderChips();
       renderRegionOptions();
+      renderTagChips();
       renderGrid();
       const raw = window.location.hash;
       const hash = raw.charAt(0) === '#' ? raw.slice(1) : raw;
@@ -297,6 +308,7 @@ function renderChips(): void {
       filter.region = 'all';
       renderChips();
       renderRegionOptions();
+      renderTagChips();
       renderGrid();
       persistFilter();
     });
@@ -304,6 +316,39 @@ function renderChips(): void {
   }
 }
 
+/** Filterleiste der Sonderkategorien mit Trefferzahlen. */
+function renderTagChips(): void {
+  const box = byId('recipe-tag-chips');
+  const modeButton = byId('recipe-tag-mode');
+  if (!box) return;
+  clear(box);
+
+  const counts = countTags(recipes, filter);
+  for (const tag of TAG_ORDER) {
+    const total = counts[tag] || 0;
+    if (total === 0 && filter.tags.indexOf(tag) === -1) continue;
+    const chip = el('button', 'recipe-chip recipe-chip--tag');
+    chip.type = 'button';
+    chip.dataset.tag = tag;
+    chip.setAttribute('aria-pressed', String(filter.tags.indexOf(tag) !== -1));
+    chip.appendChild(el('span', 'recipe-chip__label', tagLabel(tag)));
+    chip.appendChild(el('span', 'recipe-chip__count', String(total)));
+    chip.addEventListener('click', () => {
+      const index = filter.tags.indexOf(tag);
+      if (index === -1) filter.tags.push(tag);
+      else filter.tags.splice(index, 1);
+      renderTagChips();
+      renderGrid();
+      persistFilter();
+    });
+    box.appendChild(chip);
+  }
+
+  if (modeButton) {
+    modeButton.textContent = filter.tagMode === 'all' ? 'Alle Tags' : 'Beliebig';
+    modeButton.setAttribute('aria-pressed', String(filter.tagMode === 'all'));
+  }
+}
 function renderRegionOptions(): void {
   const select = byId('recipe-region') as HTMLSelectElement | null;
   if (!select) return;
@@ -330,6 +375,8 @@ function persistFilter(): void {
       collection: filter.collection,
       region: filter.region,
       sort: filter.sort,
+      tags: filter.tags,
+      tagMode: filter.tagMode,
     }));
   } catch {
     // Speicher nicht verfügbar — die Auswahl gilt dann nur für diese Sitzung.
@@ -348,6 +395,12 @@ function restoreFilter(): void {
     if (typeof parsed.region === 'string') filter.region = parsed.region;
     if (parsed.sort === 'category' || parsed.sort === 'title') {
       filter.sort = parsed.sort as RecipeSort;
+    }
+    if (Array.isArray(parsed.tags)) {
+      filter.tags = parsed.tags.filter((t) => typeof t === 'string' && TAG_ORDER.indexOf(t) !== -1);
+    }
+    if (parsed.tagMode === 'any' || parsed.tagMode === 'all') {
+      filter.tagMode = parsed.tagMode;
     }
   } catch {
     // Beschädigter Eintrag — Standardwerte bleiben aktiv.
@@ -378,7 +431,9 @@ function buildCard(recipe: Recipe): HTMLButtonElement {
 
   const body = el('span', 'recipe-card__body');
   body.appendChild(el('span', 'recipe-card__title', recipe.title));
-  body.appendChild(el('span', 'recipe-card__meta', describeRecipe(recipe)));
+  const meta = describeRecipe(recipe);
+  const shown = (recipe.tags || []).slice(0, 2).map(tagLabel).join(' · ');
+  body.appendChild(el('span', 'recipe-card__meta', shown ? meta + ' · ' + shown : meta));
 
   const footer = el('span', 'recipe-card__footer');
   const servings = el('span', 'recipe-card__servings', servingsLabel(recipe, getServings(recipe)));
@@ -666,6 +721,9 @@ function renderDetailBody(): void {
     chips.appendChild(el('span', 'recipe-badge', collectionLabel));
   }
   chips.appendChild(el('span', 'recipe-badge', describeRecipe(recipe)));
+  for (const tag of recipe.tags || []) {
+    chips.appendChild(el('span', 'recipe-badge recipe-badge--tag', tagLabel(tag)));
+  }
   if (recipe.imageSource === 'ai') {
     chips.appendChild(el('span', 'recipe-badge recipe-badge--ai', 'KI-generiertes Foto'));
   }
@@ -998,12 +1056,14 @@ export function initRecipes(): void {
   const search = byId('recipe-search') as HTMLInputElement | null;
   search?.addEventListener('input', () => {
     filter.query = search.value;
+    renderTagChips();
     renderGrid();
   });
 
   const regionSelect = byId('recipe-region') as HTMLSelectElement | null;
   regionSelect?.addEventListener('change', () => {
     filter.region = regionSelect.value;
+    renderTagChips();
     renderGrid();
     persistFilter();
   });
@@ -1015,10 +1075,25 @@ export function initRecipes(): void {
   });
 
   byId('btn-recipe-reset')?.addEventListener('click', () => {
-    filter = { query: '', collection: 'all', region: 'all', sort: filter.sort };
+    filter = {
+      query: '',
+      collection: 'all',
+      region: 'all',
+      sort: filter.sort,
+      tags: [],
+      tagMode: filter.tagMode,
+    };
     if (search) search.value = '';
     renderChips();
     renderRegionOptions();
+    renderTagChips();
+    renderGrid();
+    persistFilter();
+  });
+
+  byId('recipe-tag-mode')?.addEventListener('click', () => {
+    filter.tagMode = filter.tagMode === 'all' ? 'any' : 'all';
+    renderTagChips();
     renderGrid();
     persistFilter();
   });

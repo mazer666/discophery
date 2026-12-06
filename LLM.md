@@ -51,6 +51,7 @@ Der Rezepte-Bereich ist ein eigenständiges Modul neben dem Feed.
 - `src/assets/fonts/`: Noto Sans (SIL OFL, siehe `OFL.txt`), damit Umlaute und Sonderzeichen wie ł, ą, ő im PDF stimmen.
 - `src/recipe-highlight.ts`: leitet aus der Zutatenliste die Stichwörter ab (ohne Adjektiv, Singular/Plural, Kürzungen wie Mehl/Kartoffelmehl) und markiert deren Vorkommen in den Schritten. Die App setzt sie als `.recipe-step__mark`, das PDF setzt sie fett und in der Akzentfarbe.
 - `src/types.ts`: Typen für Rezepte, Zutaten und Schritte.
+- `src/recipes.ts` kennt zusätzlich `TAG_ORDER` und `TAG_LABELS` (Sonderkategorien wie vegetarisch, airfryer oder dessert) sowie `matchesTags()` und `countTags()` für die Filterleiste.
 - `style-recipes.css`: Styles des Bereichs.
 - `scripts/validate-recipes.py`: Gate für Rezeptdaten und Fotos (ohne Abhängigkeiten).
 - `scripts/smoke-recipes.py`: optionaler Browser-Test (braucht Playwright, kein CI-Gate).
@@ -66,12 +67,15 @@ Der Rezepte-Bereich ist ein eigenständiges Modul neben dem Feed.
 - `discophery_recipe_ingredients`: abgehakte Zutaten je Rezept.
 - `discophery_recipe_servings`: gewählte Personenzahl je Rezept.
 - `discophery_recipe_daily`: Tagesrezept und Datum.
-- `discophery_recipe_filter`: Suchbegriff, Sammlung und Sortierung.
+- `discophery_recipe_filter`: Suchbegriff, Sammlung, Sortierung und gewählte Sonderkategorien.
 
 ### Besonderheiten
 - Alle Fotos sind KI-generiert; `imageSource` ist daher immer `ai`. Der Validator erzwingt das.
 - `origin` unterscheidet die Herkunft: `pdf` = aus „Meine Rezeptsammlung 2026" (mit `sourcePages`),
   `eigen` = eigene Komposition (ohne Seitenangabe, Quellenzeile „Quelle: eigene Rezeptsammlung (Discophery)").
+- `tags` nennt die Sonderkategorien eines Rezepts (z. B. `vegetarisch`, `airfryer`, `suppe`).
+  Neue Rezepte bringen sie selbst mit, bei älteren Rezepten leitet `scripts/recipes/tags.py` sie
+  aus Titel, Zutaten, Schritten und Zeitangabe ab. Die App filtert danach in der Filterleiste.
 - Die eigenen Rezepte liegen in `scripts/recipes/zone_e1.py`, `zone_e2.py` (Europa) und `zone_e3.py` (Asien)
   und werden in `build_dataset.py` zur Sammlung `weltkueche` hinzugefügt.
 - Der Service Worker (`public/sw.js`) wird beim Build über das Plugin `serviceWorkerAssetList` in

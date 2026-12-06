@@ -13,6 +13,7 @@ import type {
   RecipeFilter,
   RecipeIngredient,
   RecipeSort,
+  RecipeTagMode,
 } from './types';
 
 // ── Konstanten ───────────────────────────────────────────────────────────────
@@ -45,6 +46,51 @@ export const COLLECTION_ORDER: RecipeCollection[] = [
   'us-klassiker',
 ];
 
+/** Reihenfolge der Sonderkategorien in der Filterleiste. */
+export const TAG_ORDER: string[] = [
+  'vegetarisch', 'vegan', 'suppe', 'curry', 'ein-topf', 'beilage', 'dessert',
+  'frühstück', 'snack', 'sauce', 'dip', 'backen', 'blechgericht', 'grill',
+  'airfryer', 'slow-cooker', 'mikrowelle', 'pfanne', 'low-carb', 'protein',
+  'gemüse', 'huhn', 'vorrat', 'fermentiert', 'schnell', 'sandwich', 'glas',
+  'smoothie',
+];
+
+/** Anzeigenamen der Sonderkategorien. */
+export const TAG_LABELS: Record<string, string> = {
+  vegetarisch: 'Vegetarisch',
+  vegan: 'Vegan',
+  suppe: 'Suppe',
+  curry: 'Curry',
+  'ein-topf': 'Ein Topf',
+  beilage: 'Beilage',
+  dessert: 'Dessert',
+  frühstück: 'Frühstück',
+  snack: 'Snack',
+  sauce: 'Sauce',
+  dip: 'Dip',
+  backen: 'Backen',
+  blechgericht: 'Blechgericht',
+  grill: 'Grill',
+  airfryer: 'Airfryer',
+  'slow-cooker': 'Slow Cooker',
+  mikrowelle: 'Mikrowelle',
+  pfanne: 'Pfanne',
+  'low-carb': 'Low Carb',
+  protein: 'Protein',
+  gemüse: 'Gemüse',
+  huhn: 'Huhn',
+  vorrat: 'Vorrat',
+  fermentiert: 'Fermentiert',
+  schnell: 'Schnell',
+  sandwich: 'Sandwich',
+  glas: 'Im Glas',
+  smoothie: 'Smoothie',
+};
+
+/** Anzeigename einer Sonderkategorie (mit Rückfall auf den Schlüssel). */
+export function tagLabel(tag: string): string {
+  return TAG_LABELS[tag] || tag;
+}
 /** Einheiten, die als Gewicht oder Volumen gerundet werden. */
 const MEASURE_UNITS = ['g', 'kg', 'ml', 'l', 'cm', 'mm'];
 
@@ -190,18 +236,54 @@ export function matchesQuery(recipe: Recipe, query: string): boolean {
     recipe.category || '',
     COLLECTION_LABELS[recipe.collection],
   ];
+  for (const tag of recipe.tags || []) haystack.push(tagLabel(tag));
   for (const ing of recipe.ingredients) haystack.push(ing.item);
   const joined = normalize(haystack.join(' | '));
   return joined.indexOf(q) !== -1;
 }
 
-/** Wendet Suchanfrage, Sammlung und Region an. */
+/** Prueft, ob ein Rezept die gewaehlten Sonderkategorien erfuellt. */
+export function matchesTags(recipe: Recipe, tags: string[], mode: RecipeTagMode): boolean {
+  if (!tags || tags.length === 0) return true;
+  const own = recipe.tags || [];
+  if (mode === 'all') {
+    for (const tag of tags) {
+      if (own.indexOf(tag) === -1) return false;
+    }
+    return true;
+  }
+  for (const tag of tags) {
+    if (own.indexOf(tag) !== -1) return true;
+  }
+  return false;
+}
+
+/** Wendet Suchanfrage, Sammlung, Region und Sonderkategorien an. */
 export function filterRecipes(recipes: Recipe[], filter: RecipeFilter): Recipe[] {
   return recipes.filter((r) => {
     if (filter.collection !== 'all' && r.collection !== filter.collection) return false;
     if (filter.region !== 'all' && r.region !== filter.region) return false;
+    if (!matchesTags(r, filter.tags, filter.tagMode)) return false;
     return matchesQuery(r, filter.query);
   });
+}
+
+/** Zaehlt die Rezepte je Sonderkategorie – ohne den Tagfilter selbst. */
+export function countTags(recipes: Recipe[], filter: RecipeFilter): Record<string, number> {
+  const counts: Record<string, number> = {};
+  for (const tag of TAG_ORDER) counts[tag] = 0;
+  const base = recipes.filter((r) => {
+    if (filter.collection !== 'all' && r.collection !== filter.collection) return false;
+    if (filter.region !== 'all' && r.region !== filter.region) return false;
+    return matchesQuery(r, filter.query);
+  });
+  for (const r of base) {
+    for (const tag of r.tags || []) {
+      if (counts[tag] === undefined) counts[tag] = 0;
+      counts[tag] += 1;
+    }
+  }
+  return counts;
 }
 
 /** Sortiert nach Kategorie (Sammlung → Region → Kategorie → Titel) oder alphabetisch. */
