@@ -228,6 +228,17 @@ with sync_playwright() as p:
               'eigene Rezeptsammlung' in source_text, source_text)
         page.keyboard.press('Escape')
 
+    # Rezepte ohne Quellenangabe
+    without_source = [r for r in DATA['recipes'] if r.get('sourceLabel') is None]
+    check('Rezepte ohne Quellenangabe vorhanden', len(without_source) >= 8, len(without_source))
+    if without_source:
+        page.goto(BASE + '#rezept/' + without_source[0]['id'])
+        page.wait_for_selector('#recipe-detail-backdrop.modal-backdrop--open')
+        page.wait_for_timeout(200)
+        has_source = page.locator('.recipe-source').count()
+        check('Rezept ohne Quellenangabe zeigt keine Quelle', has_source == 0, has_source)
+        page.keyboard.press('Escape')
+
     # 13) PDF und Teilen
     page.goto(BASE + '#rezept/peking-ente')
     page.wait_for_selector('#recipe-detail-backdrop.modal-backdrop--open')

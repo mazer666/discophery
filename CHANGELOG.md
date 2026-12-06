@@ -4,6 +4,13 @@ Alle nennenswerten Änderungen an diesem Projekt werden in dieser Datei dokument
 
 ## [Unreleased] - Dezember 2026
 
+### 24 Rezepte aus abfotografierten Seiten
+- **Eigenständig formuliert:** Aus 20 fotografierten Seiten der Sammlung (Kochbuch, PDF, Magazin und handschriftliche Notizen) wurden 24 Rezepte neu geschrieben — eigene Zutatenlisten, eigene Reihenfolge, eigene Begründungen im Hausstil („Thema: …“).
+- **Ergänzt zu ganzen Gerichten:** Was auf den Seiten nur ein Teilstück war, wurde vervollständigt: das gefüllte Brot wurde zum Focaccia mit Tomatensalat, die Bananenbrot-Notiz bekam einen Chiasamen-Pudding, das Chili con Carne Reis und Käse, das Curry eine Beilage.
+- **Ohne Quellenangabe:** Die 24 Rezepte nennen keine Quelle — im Detail und im PDF steht für sie keine Quellenzeile.
+- **Bilder:** 24 neue KI-generierte Fotos.
+- **Bestand:** 514 Rezepte, 4478 Zutaten, 2216 Schritte, 514 KI-Fotos.
+
 ### 133 neue Rezepte
 - **120 Rezepte mit Sonderkategorien:** Airfryer (15), vegetarisch & vegan (20), Suppen & Currys (15), Frühstück, Snacks & Aufstriche (20), Blechgerichte (10), Slow Cooker (8), Grill (8), Beilagen (8), Desserts & Backen (8) sowie Vorrat & Einkochen (8). Alle als eigene Kompositionen im Stil des Referenzrezepts „Süß-saures Schweinefleisch" – jeder Schritt beginnt mit einem Thema, danach fließender Text mit Mengen im Satz.
 - **13 weitere Einzelrezepte:** Zwiebelrostbraten, Cevapčići, Vanillerostbraten, knusprige Ente, Storchenschnitzel (Putenschnitzel mit Cornflakes paniert), Cordon bleu, Knoblauchcremesuppe, Marillen- und Erdbeerködel, Selchfleischknödel, Tortellini alla mamma rosa, Peking duck (Gan Bian Beer), Palatschinken und Cannelloni.

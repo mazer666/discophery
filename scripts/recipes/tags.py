@@ -105,7 +105,7 @@ TITLE_RULES = [
                  'polenta', 'rosti', 'roesti', 'kartoffelsalat', 'bratkartoffeln',
                  'pommes', 'frites', 'gemüsegratin']),
     ('vorrat', ['marmelade', 'konfitüre', 'chutney', 'einkochen', 'eingelegt',
-                'gewürzgurken', 'vorrat', 'rel', 'kraut']),
+                'gewürzgurken', 'vorrat']),
     ('grill', ['grill', 'gegrillt', 'barbecue', 'bbq', 'am rost']),
     ('blechgericht', ['blech', 'backblech', 'sheet pan', 'blechgerichte']),
     ('pfanne', ['pfanne']),
@@ -115,6 +115,15 @@ TITLE_RULES = [
     ('smoothie', ['smoothie', 'shake']),
     ('fermentiert', ['kimchi', 'sauerkraut', 'ferment', 'miso', 'kombucha']),
 ]
+
+# Ausnahmen, bei denen ein Wort nicht fuer sich genommen wird.
+TITLE_PATTERNS = {
+    # 'Tortellini' ist keine Torte.
+    'torte': r'torte(?!ll)',
+    'tart': r'\btart(?!e)',
+    'pie': r'\bpie\b',
+    'rel': r'rels?\b',
+}
 
 # Hauptgerichte: bei diesen Titeln ist die Beilage nur eine Beilage.
 MAIN_MARKERS = [
@@ -202,7 +211,7 @@ def infer_tags(title, ingredients, steps, details):
     tags = set()
 
     for tag, terms in TITLE_RULES:
-        if not _has(title_text, terms):
+        if not _has_pattern(title_text, terms, TITLE_PATTERNS):
             continue
         if tag == 'beilage' and _has(title_text, MAIN_MARKERS):
             continue
@@ -219,7 +228,12 @@ def infer_tags(title, ingredients, steps, details):
         if not dairy:
             tags.add('vegan')
 
-    if _has_pattern(item_text, PROTEIN_TERMS, MEAT_PATTERNS) or EGG_PATTERN.search(item_text):
+    is_sweet = 'dessert' in tags or 'backen' in tags
+    meat_like = _has_pattern(item_text, MEAT_TERMS, MEAT_PATTERNS)
+    legume_like = _has(item_text, ['tofu', 'tempeh', 'kichererbsen', 'bohne', 'linse'])
+    egg_like = bool(EGG_PATTERN.search(item_text))
+    dairy_protein = _has(item_text, ['quark', 'joghurt'])
+    if meat_like or legume_like or (egg_like and not is_sweet) or (dairy_protein and not is_sweet):
         tags.add('protein')
 
     vegetables = [t for t in VEGETABLE_TERMS

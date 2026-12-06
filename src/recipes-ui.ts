@@ -767,10 +767,15 @@ function renderDetailBody(): void {
     body.appendChild(noteBox('Hinweise zur Datenlage', recipe.dataNotes));
   }
 
-  const sourceText = recipe.origin === 'eigen'
-    ? 'Quelle: eigene Rezeptsammlung (Discophery)'
-    : 'Quelle: Meine Rezeptsammlung 2026, Seite ' + recipe.sourcePages.join(', ');
-  body.appendChild(el('p', 'recipe-source', sourceText));
+  let sourceText: string | null = null;
+  if (typeof recipe.sourceLabel === 'string') {
+    sourceText = recipe.sourceLabel;
+  } else if (recipe.sourceLabel === undefined) {
+    sourceText = recipe.origin === 'eigen'
+      ? 'Quelle: eigene Rezeptsammlung (Discophery)'
+      : 'Quelle: Meine Rezeptsammlung 2026, Seite ' + recipe.sourcePages.join(', ');
+  }
+  if (sourceText) body.appendChild(el('p', 'recipe-source', sourceText));
 
   // Aktionen stehen unterhalb des Rezepts.
   body.appendChild(renderRecipeActions(recipe));

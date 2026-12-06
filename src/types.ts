@@ -91,6 +91,8 @@ export interface Recipe {
   dataNotes: string[];
   /** Herkunft: 'pdf' aus der PDF, 'eigen' als eigene Komposition. */
   origin: RecipeOrigin;
+  /** Quellenzeile im Detail. null = das Rezept nennt bewusst keine Quelle. */
+  sourceLabel: string | null;
   sourcePages: number[];
   ingredients: RecipeIngredient[];
   steps: RecipeStep[];

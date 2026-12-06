@@ -19,6 +19,15 @@ try:
     from zone_h1 import ZONE_H1
 except ImportError:
     ZONE_H1 = []
+
+# Zone I: Rezepte aus abfotografierten Seiten, ohne Quellenangabe.
+ZONE_I = []
+for _index in range(1, 4):
+    try:
+        _module = importlib.import_module('zone_i%d' % _index)
+    except ImportError:
+        continue
+    ZONE_I.extend(getattr(_module, 'ZONE_I%d' % _index, []))
 import os as _os
 HERE = _os.path.dirname(_os.path.abspath(__file__))
 ROOT = _os.path.dirname(_os.path.dirname(HERE))
@@ -703,9 +712,47 @@ def build():
             'steps': [{'text': s['text'], 'group': s.get('group')} for s in r['steps']],
         })
 
+    # --- Zone I: Rezepte aus abfotografierten Seiten (ohne Quellenangabe)
+    for r in ZONE_I:
+        rid = add_id(slugify(r['id']))
+        path = os.path.join(GEN_DIR, rid + '.jpg')
+        if not os.path.exists(path):
+            missing_photos.append((rid, r['title']))
+            continue
+        image = {'type': 'ai', 'slug': rid, 'file': rid + '.webp', 'source': 'ai'}
+        plan[rid] = image
+        recipes.append({
+            'id': rid,
+            'title': r['title'],
+            'collection': collection_for(r['region']),
+            'region': r['region'],
+            'category': r['category'],
+            'servings': r['servings'],
+            'servingsEstimated': bool(r.get('servingsEstimated', True)),
+            'servingsNote': r.get('servingsNote'),
+            'image': image['file'],
+            'imageSource': image['source'],
+            'description': r.get('description'),
+            'tip': r.get('tip'),
+            'details': r.get('details', []),
+            'tags': list(r.get('tags', [])),
+            'dataNotes': [],
+            'origin': 'eigen',
+            'sourcePages': [],
+            'sourceLabel': None,
+            'ingredients': [clean_ingredient(i) for i in r['ingredients']],
+            'steps': [{'text': s['text'], 'group': s.get('group')} for s in r['steps']],
+        })
+
     # --- Sonderkategorien vergeben (eigene Angaben plus Ableitung aus dem Text)
     for r in recipes:
         r['tags'] = tags_for(r)
+        if 'sourceLabel' not in r:
+            if r['origin'] == 'pdf':
+                r['sourceLabel'] = ('Quelle: Meine Rezeptsammlung 2026, Seite '
+                                    + ', '.join(str(p) for p in r['sourcePages']))
+            else:
+                r['sourceLabel'] = 'Quelle: eigene Rezeptsammlung (Discophery)'
 
     # --- Validierung
     problems = []

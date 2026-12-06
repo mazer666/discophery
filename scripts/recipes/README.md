@@ -47,6 +47,7 @@ python3 scripts/validate-recipes.py         # Pruefung des Ergebnisses
 | `zone_e1.py`, `zone_e2a.py`, `zone_e2b.py`, `zone_e3.py`, `zone_f1.py` | eigene Rezepte für die Unterregionen |
 | `zone_g1.py` … `zone_g10.py` | 120 eigene Rezepte mit Sonderkategorien (Airfryer, vegetarisch/vegan, Suppen & Currys, Frühstück/Snacks/Aufstriche, Blechgerichte, Slow Cooker, Grill, Beilagen, Desserts & Backen, Vorrat) |
 | `zone_h1.py` | weitere Einzelrezepte (Wiener Rostbraten, Cevapčići, Storchenschnitzel, Cordon bleu, Palatschinken, Peking duck …) |
+| `zone_i1.py`, `zone_i2.py`, `zone_i3.py` | 24 Rezepte aus abfotografierten Seiten der Sammlung, eigenständig formuliert und ohne Quellenangabe (`sourceLabel: None`) |
 | `tags.py` | vergibt die Sonderkategorien: eigene Angaben der neuen Rezepte plus Ableitung aus Titel, Zutaten, Schritten und Zeitangabe für die älteren Rezepte |
 
 Der Builder liest alle Zonen ein und schreibt das Ergebnis nach `public/data/recipes.json`.
