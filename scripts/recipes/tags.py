@@ -17,23 +17,38 @@ TAG_ORDER = [
 
 ALLOWED_TAGS = set(TAG_ORDER)
 
+MEAT_PATTERNS = {
+    # 'gehackt' enthaelt 'hack' - deshalb der Blick nach vorn.
+    'hack': r'(?<!ge)hack',
+    # 'Entenbraten' zaehlt, 'Zwiebel' nicht.
+    'ente': r'\bente',
+}
+
 MEAT_TERMS = [
     'schwein', 'rind', 'hack', 'huhn', 'hähnchen', 'hahn',
     'kalb', 'lamm', 'ente', 'gans', 'truthahn', 'speck', 'schinken', 'salami',
     'wurst', 'würst', 'brät', 'bacon', 'fleisch', 'rippen', 'spareribs',
     'lachs', 'thunfisch', 'garnele', 'garnelen', 'shrimp', 'krebs', 'fisch',
     'scampi', 'zander', 'forelle', 'kabeljau', 'wolfsbarsch', 'seeteufel',
-    'seelachs', 'tilapia', 'schellfisch', 'sardine', 'anchovis',
+    'seelachs', 'tilapia', 'schellfisch', 'sardine', 'anchovis', 'hühner',
+    'aal', 'calamarett', 'tintenfisch', 'wels', 'karpfen', 'butterfisch',
+    'egelpfisch', 'scholle', 'pangasius',
 ]
 
 DAIRY_TERMS = [
     'milch', 'sahne', 'rahm', 'butter', 'käse', 'joghurt', 'yogurt', 'quark',
     'creme', 'cremé', 'parmesan', 'mozzarella', 'feta', 'ricotta', 'mascarpone',
     'buttermilch', 'schlagobers', 'halloumi', 'gruyère', 'brie', 'camembert',
-    'cheddar', 'gouda', 'ziger', 'tomme', 'pecorino',
+    'cheddar', 'gouda', 'ziger', 'tomme', 'pecorino', 'honig', 'gelatine',
+    'brühe', 'bouillon', 'fond', 'stock',
 ]
 
 EGG_PATTERN = re.compile(r'\b(ei|eier|eigelb|eiweiß|eiweiss)\b')
+
+VEG_PATTERNS = {
+    # 'Knoblauch' enthaelt 'lauch' - der Lauch muss eigenstaendig vorkommen.
+    'lauch': r'(?<!b)lauch',
+}
 
 VEGETABLE_TERMS = [
     'tomate', 'zwiebel', 'karotte', 'paprika', 'gurke', 'zucchini', 'aubergine',
@@ -58,6 +73,8 @@ CARB_TERMS = [
     'reis', 'nudeln', 'pasta', 'spaghetti', 'kartoffel', 'brot', 'mehl',
     'grieß', 'polenta', 'couscous', 'bulgur', 'zucker', 'stärke', 'lasagne',
     'risotto', 'teig', 'semmel', 'panade', 'honig', 'sirup', 'süßung',
+    'spätzle', 'spaetzle', 'klöße', 'kloesse', 'knödel', 'knoedel', 'püree',
+    'nockerl',
 ]
 
 TITLE_RULES = [
@@ -99,6 +116,13 @@ TITLE_RULES = [
     ('fermentiert', ['kimchi', 'sauerkraut', 'ferment', 'miso', 'kombucha']),
 ]
 
+# Hauptgerichte: bei diesen Titeln ist die Beilage nur eine Beilage.
+MAIN_MARKERS = [
+    'braten', 'schnitzel', 'steak', 'gulasch', 'eintopf', 'curry', 'suppe',
+    'huhn', 'hähnchen', 'rind', 'schwein', 'fisch', 'lachs', 'garnele', 'shrimp',
+    'roulade', 'filet', 'hack', 'bällchen', 'pastrami', 'brat',
+]
+
 DEVICE_TAGS = [
     ('airfryer', ['airfryer', 'air fryer', 'heißluftfritteuse']),
     ('slow-cooker', ['slow cooker', 'slowcooker', 'schmorhocker']),
@@ -114,6 +138,18 @@ def _norm(text):
 def _has(text, terms):
     for term in terms:
         if term in text:
+            return True
+    return False
+
+
+def _has_pattern(text, terms, patterns):
+    """Wie _has, aber mit Sonderregeln fuer Woerter, die in anderen stecken."""
+    for term in terms:
+        pattern = patterns.get(term)
+        if pattern:
+            if re.search(pattern, text):
+                return True
+        elif term in text:
             return True
     return False
 
@@ -166,24 +202,28 @@ def infer_tags(title, ingredients, steps, details):
     tags = set()
 
     for tag, terms in TITLE_RULES:
-        if _has(title_text, terms):
-            tags.add(tag)
+        if not _has(title_text, terms):
+            continue
+        if tag == 'beilage' and _has(title_text, MAIN_MARKERS):
+            continue
+        tags.add(tag)
 
     for tag, terms in DEVICE_TAGS:
         if _has(device_text, terms):
             tags.add(tag)
 
-    meat = _has(item_text, MEAT_TERMS)
+    meat = _has_pattern(item_text, MEAT_TERMS, MEAT_PATTERNS)
     dairy = _has(item_text, DAIRY_TERMS) or bool(EGG_PATTERN.search(item_text))
     if not meat:
         tags.add('vegetarisch')
         if not dairy:
             tags.add('vegan')
 
-    if _has(item_text, PROTEIN_TERMS) or EGG_PATTERN.search(item_text):
+    if _has_pattern(item_text, PROTEIN_TERMS, MEAT_PATTERNS) or EGG_PATTERN.search(item_text):
         tags.add('protein')
 
-    vegetables = [t for t in VEGETABLE_TERMS if t in item_text]
+    vegetables = [t for t in VEGETABLE_TERMS
+                  if (re.search(VEG_PATTERNS[t], item_text) if t in VEG_PATTERNS else t in item_text)]
     herbs = [t for t in HERB_TERMS if t in item_text]
     if len(vegetables) >= 3 and len(vegetables) > len(herbs):
         tags.add('gemüse')
