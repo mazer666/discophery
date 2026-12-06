@@ -17,6 +17,7 @@ import {
   COLLECTION_ORDER,
   MAX_SERVINGS,
   TAG_ORDER,
+  categoriesFor,
   countTags,
   describeRecipe,
   filterRecipes,
@@ -42,7 +43,14 @@ import {
   toggleStep,
 } from './recipes';
 import { ingredientTermMap, ingredientTerms, preferredTerms, splitHighlights } from './recipe-highlight';
-import { setSidesEnabled, sideItems, sidesEnabled } from './recipe-sides';
+import {
+  accessoryByTitle,
+  accessoryFor,
+  setSidesEnabled,
+  sideItems,
+  sidesEnabled,
+  usedIn,
+} from './recipe-sides';
 import {
   buildShareText,
   copyToClipboard,
@@ -67,6 +75,7 @@ let filter: RecipeFilter = {
   query: '',
   collection: 'all',
   region: 'all',
+  category: 'all',
   sort: 'category',
   tags: [],
   tagMode: 'any',
@@ -80,6 +89,10 @@ let stepsBox: HTMLElement | null = null;
 let stepsActionsBox: HTMLElement | null = null;
 let shareMenu: HTMLElement | null = null;
 let shareMenuButton: HTMLElement | null = null;
+// Verlauf der besuchten Rezepte — damit gibt es einen Weg vorwaerts und zurueck.
+let navStack: string[] = [];
+// Zubehoer-Rezepte (Beilagen, Saucen, Salate) nach Titel.
+let accessories: Map<string, Recipe> = new Map();
 
 // ── DOM-Helfer ───────────────────────────────────────────────────────────────
 
@@ -200,6 +213,42 @@ function openRecipeFromHash(id: string): void {
   openDetail(recipe);
 }
 
+// ── Zurueck-Navigation ──────────────────────────────────────────────────────────
+
+/** Blendet den Zurueck-Knopf je nach Verlauf ein oder aus. */
+function updateBackButton(): void {
+  const back = byId('btn-recipe-back');
+  if (!back) return;
+  back.hidden = navStack.length === 0;
+  const previous = navStack.length > 0
+    ? recipes.find((r) => r.id === navStack[navStack.length - 1])
+    : null;
+  const label = previous ? 'Zurueck zu ' + previous.title : 'Zurueck zum vorherigen Rezept';
+  back.setAttribute('aria-label', label);
+  back.setAttribute('title', label);
+}
+
+/** Springt zum letzten besuchten Rezept zurueck. */
+function goBack(): void {
+  const id = navStack.pop();
+  if (!id) {
+    closeDetail();
+    return;
+  }
+  const recipe = recipes.find((r) => r.id === id);
+  if (!recipe) {
+    updateBackButton();
+    return;
+  }
+  openDetail(recipe, undefined, { keepHistory: true });
+}
+
+/** Oeffnet ein Rezept aus der Detailansicht (Beilage oder Hauptgericht). */
+function navigateToRecipe(recipe: Recipe): void {
+  if (openRecipe && openRecipe.id === recipe.id) return;
+  openDetail(recipe);
+}
+
 // ── Laden ────────────────────────────────────────────────────────────────────
 
 function ensureLoaded(): void {
@@ -216,6 +265,7 @@ function ensureLoaded(): void {
   loadRecipes()
     .then((data) => {
       recipes = data.recipes;
+      accessories = accessoryByTitle(recipes);
       loaded = true;
       loading = false;
       if (loadingBox) loadingBox.hidden = true;
@@ -223,6 +273,7 @@ function ensureLoaded(): void {
       renderDaily();
       renderChips();
       renderRegionOptions();
+      renderCategoryOptions();
       renderTagChips();
       renderGrid();
       const raw = window.location.hash;
@@ -307,8 +358,10 @@ function renderChips(): void {
     chip.addEventListener('click', () => {
       filter.collection = value as RecipeCollection | 'all';
       filter.region = 'all';
+      filter.category = 'all';
       renderChips();
       renderRegionOptions();
+      renderCategoryOptions();
       renderTagChips();
       renderGrid();
       persistFilter();
@@ -370,11 +423,36 @@ function renderRegionOptions(): void {
   select.value = filter.region;
 }
 
+/**
+ * Fuellt die Kategorie-Auswahl (Burger, Tapas, Fingerfood, ...).
+ * Die Liste richtet sich nach Sammlung und Region.
+ */
+function renderCategoryOptions(): void {
+  const select = byId('recipe-category') as HTMLSelectElement | null;
+  if (!select) return;
+  const categories = categoriesFor(recipes, filter.collection, filter.region);
+  if (filter.category !== 'all' && categories.indexOf(filter.category) === -1) {
+    filter.category = 'all';
+  }
+  clear(select);
+
+  const all = el('option', '', 'Alle Kategorien');
+  all.value = 'all';
+  select.appendChild(all);
+  for (const category of categories) {
+    const option = el('option', '', category);
+    option.value = category;
+    select.appendChild(option);
+  }
+  select.value = filter.category;
+}
+
 function persistFilter(): void {
   try {
     localStorage.setItem(CONFIG.STORAGE_KEYS.RECIPE_FILTER, JSON.stringify({
       collection: filter.collection,
       region: filter.region,
+      category: filter.category,
       sort: filter.sort,
       tags: filter.tags,
       tagMode: filter.tagMode,
@@ -394,6 +472,7 @@ function restoreFilter(): void {
       filter.collection = parsed.collection;
     }
     if (typeof parsed.region === 'string') filter.region = parsed.region;
+    if (typeof parsed.category === 'string') filter.category = parsed.category;
     if (parsed.sort === 'category' || parsed.sort === 'title') {
       filter.sort = parsed.sort as RecipeSort;
     }
@@ -657,7 +736,17 @@ function renderRecipeActions(recipe: Recipe): HTMLElement {
 
 // ── Detailansicht ────────────────────────────────────────────────────────────
 
-function openDetail(recipe: Recipe, trigger?: HTMLElement): void {
+function openDetail(
+  recipe: Recipe,
+  trigger?: HTMLElement,
+  options?: { keepHistory?: boolean },
+): void {
+  // Beim Vorwaerts-Navigieren wird das bisherige Rezept gemerkt,
+  // damit der User ueber den Zurueck-Knopf wieder zurueckkommt.
+  if (!options?.keepHistory && openRecipe && openRecipe.id !== recipe.id) {
+    navStack.push(openRecipe.id);
+  }
+
   openRecipe = recipe;
   lastTrigger = trigger || (document.activeElement as HTMLElement | null);
 
@@ -665,6 +754,7 @@ function openDetail(recipe: Recipe, trigger?: HTMLElement): void {
   if (title) title.textContent = recipe.title;
 
   renderDetailBody();
+  updateBackButton();
 
   const backdrop = byId('recipe-detail-backdrop');
   if (backdrop) {
@@ -681,6 +771,7 @@ function openDetail(recipe: Recipe, trigger?: HTMLElement): void {
 
 function closeDetail(): void {
   closeShareMenu();
+  navStack = [];
   const backdrop = byId('recipe-detail-backdrop');
   if (backdrop) {
     backdrop.classList.remove('modal-backdrop--open');
@@ -766,6 +857,9 @@ function renderDetailBody(): void {
 
   // Beilagen und Saucen — der User blendet sie im Rezept ein oder aus.
   renderSidesBox(recipe);
+
+  // Zubehör-Rezepte zeigen, wo sie verwendet werden.
+  renderUsedInBox(recipe);
 
   if (recipe.dataNotes.length > 0) {
     body.appendChild(noteBox('Hinweise zur Datenlage', recipe.dataNotes));
@@ -968,8 +1062,57 @@ function renderSidesBox(recipe: Recipe): void {
 
   if (!sidesEnabled()) return;
   const list = el('ul', 'recipe-sides');
-  for (const item of items) list.appendChild(el('li', 'recipe-sides__item', item));
+  for (const item of items) {
+    const entry = el('li', 'recipe-sides__item');
+    const accessory = accessoryFor(item, accessories);
+    if (accessory) {
+      // Beilagen, die es auch als eigenes Rezept gibt, sind anklickbar.
+      const link = el('button', 'recipe-sides__link', item);
+      link.type = 'button';
+      link.setAttribute('title', 'Rezept öffnen: ' + accessory.title);
+      link.addEventListener('click', () => navigateToRecipe(accessory));
+      entry.appendChild(link);
+    } else {
+      entry.textContent = item;
+    }
+    list.appendChild(entry);
+  }
   body.appendChild(list);
+}
+
+/**
+ * Zeigt, in welchen Rezepten dieses Zubehoer als Beilage genannt wird.
+ * Damit gibt es vom Beilagen-Rezept zurueck zum Hauptgericht.
+ */
+function renderUsedInBox(recipe: Recipe): void {
+  if ((recipe.tags || []).indexOf('zubehör') === -1) return;
+  const parents = usedIn(recipe, recipes);
+  if (parents.length === 0) return;
+
+  const body = byId('recipe-detail-body');
+  if (!body) return;
+
+  body.appendChild(el('h3', 'recipe-section-title', 'Wird verwendet in'));
+  const list = el('ul', 'recipe-usedin');
+  // Sehr häufige Beilagen stehen in vielen Rezepten — dort reichen die ersten.
+  const shown = parents.slice(0, 8);
+  for (const parent of shown) {
+    const entry = el('li', 'recipe-usedin__item');
+    const link = el('button', 'recipe-usedin__link', parent.title);
+    link.type = 'button';
+    link.setAttribute('title', 'Rezept öffnen: ' + parent.title);
+    link.addEventListener('click', () => navigateToRecipe(parent));
+    entry.appendChild(link);
+    list.appendChild(entry);
+  }
+  body.appendChild(list);
+  if (parents.length > shown.length) {
+    body.appendChild(el(
+      'p',
+      'recipe-usedin__more',
+      'und ' + (parents.length - shown.length) + ' weitere',
+    ));
+  }
 }
 
 function renderStepsBox(): void {
@@ -1116,6 +1259,7 @@ export function initRecipes(): void {
   });
 
   byId('btn-close-recipe')?.addEventListener('click', closeDetail);
+  byId('btn-recipe-back')?.addEventListener('click', goBack);
 
   byId('recipe-detail-backdrop')?.addEventListener('click', (e) => {
     if (e.target === e.currentTarget) closeDetail();
@@ -1128,9 +1272,19 @@ export function initRecipes(): void {
     renderGrid();
   });
 
+  const categorySelect = byId('recipe-category') as HTMLSelectElement | null;
+  categorySelect?.addEventListener('change', () => {
+    filter.category = categorySelect.value;
+    renderTagChips();
+    renderGrid();
+    persistFilter();
+  });
+
   const regionSelect = byId('recipe-region') as HTMLSelectElement | null;
   regionSelect?.addEventListener('change', () => {
     filter.region = regionSelect.value;
+    filter.category = 'all';
+    renderCategoryOptions();
     renderTagChips();
     renderGrid();
     persistFilter();
@@ -1147,6 +1301,7 @@ export function initRecipes(): void {
       query: '',
       collection: 'all',
       region: 'all',
+      category: 'all',
       sort: filter.sort,
       tags: [],
       tagMode: filter.tagMode,
@@ -1154,6 +1309,7 @@ export function initRecipes(): void {
     if (search) search.value = '';
     renderChips();
     renderRegionOptions();
+    renderCategoryOptions();
     renderTagChips();
     renderGrid();
     persistFilter();

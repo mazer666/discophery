@@ -3,13 +3,13 @@
  "generated": "2026-12-05",
  "source": "Meine_Rezeptsammlung_2026.pdf",
  "counts": {
-  "total": 730,
+  "total": 772,
   "afrika": 22,
   "asien": 157,
   "australien": 18,
   "einzelrezepte": 26,
-  "europa": 293,
-  "klassiker": 4,
+  "europa": 298,
+  "klassiker": 41,
   "lateinamerika": 42,
   "naher-osten": 11,
   "nordamerika": 117,
@@ -226,7 +226,7 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Ofengemüse",
+      "Geröstetes Gemüse aus dem Ofen",
       "Grüner Salat mit Vinaigrette"
      ]
     }
@@ -640,7 +640,7 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Röstgemüse aus dem Ofen",
+      "Geröstetes Gemüse aus dem Ofen",
       "Klassischer Kartoffelsalat"
      ]
     }
@@ -1560,6 +1560,7 @@
    ],
    "tags": [
     "vegetarisch",
+    "zubehör",
     "backen",
     "low-carb"
    ],
@@ -2899,7 +2900,7 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Ofengemüse",
+      "Geröstetes Gemüse aus dem Ofen",
       "Grüner Salat mit Vinaigrette"
      ]
     }
@@ -3688,7 +3689,7 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Ofengemüse",
+      "Geröstetes Gemüse aus dem Ofen",
       "Grüner Salat mit Vinaigrette"
      ]
     }
@@ -12506,7 +12507,7 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Ofengemüse",
+      "Geröstetes Gemüse aus dem Ofen",
       "Grüner Salat mit Vinaigrette"
      ]
     }
@@ -15801,7 +15802,7 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Röstgemüse aus dem Ofen",
+      "Geröstetes Gemüse aus dem Ofen",
       "Klassischer Kartoffelsalat"
      ]
     }
@@ -25299,7 +25300,14 @@
     "gemüse"
    ],
    "sourceLabel": "Quelle: eigene Rezeptsammlung (Discophery)",
-   "sides": []
+   "sides": [
+    {
+     "label": "Dazu passt",
+     "items": [
+      "Tsatsiki"
+     ]
+    }
+   ]
   },
   {
    "id": "souvlaki",
@@ -25499,19 +25507,12 @@
    ],
    "tags": [
     "vegetarisch",
+    "zubehör",
     "low-carb",
     "protein"
    ],
    "sourceLabel": "Quelle: eigene Rezeptsammlung (Discophery)",
-   "sides": [
-    {
-     "label": "Dazu passt",
-     "items": [
-      "Geröstetes Gemüse aus dem Ofen",
-      "Frischer Salat mit Dressing"
-     ]
-    }
-   ]
+   "sides": []
   },
   {
    "id": "gefuellte-paprika",
@@ -33219,7 +33220,7 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Röstgemüse aus dem Ofen",
+      "Geröstetes Gemüse aus dem Ofen",
       "Klassischer Kartoffelsalat"
      ]
     }
@@ -34052,7 +34053,7 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Ofengemüse",
+      "Geröstetes Gemüse aus dem Ofen",
       "Grüner Salat mit Vinaigrette"
      ]
     }
@@ -39956,7 +39957,7 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Ofengemüse",
+      "Geröstetes Gemüse aus dem Ofen",
       "Grüner Salat mit Vinaigrette"
      ]
     }
@@ -42231,7 +42232,14 @@
     }
    ],
    "sourceLabel": "Quelle: eigene Rezeptsammlung (Discophery)",
-   "sides": []
+   "sides": [
+    {
+     "label": "Dazu passt",
+     "items": [
+      "Kräuterbutter"
+     ]
+    }
+   ]
   },
   {
    "id": "honig-senf-haehnchen-airfryer",
@@ -49990,6 +49998,7 @@
    "tags": [
     "vegetarisch",
     "vegan",
+    "zubehör",
     "snack",
     "dip",
     "low-carb",
@@ -54172,6 +54181,12 @@
       "Frischer Salat mit Dressing",
       "Gegrilltes Gemüse mit Kräuteröl"
      ]
+    },
+    {
+     "label": "Dazu passt",
+     "items": [
+      "Kräuteröl"
+     ]
     }
    ]
   },
@@ -58150,7 +58165,7 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Röstgemüse aus dem Ofen",
+      "Geröstetes Gemüse aus dem Ofen",
       "Klassischer Kartoffelsalat"
      ]
     }
@@ -72510,7 +72525,7 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Röstgemüse aus dem Ofen",
+      "Geröstetes Gemüse aus dem Ofen",
       "Klassischer Kartoffelsalat",
       "Jasminreis"
      ]
@@ -72698,7 +72713,7 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Röstgemüse aus dem Ofen",
+      "Geröstetes Gemüse aus dem Ofen",
       "Klassischer Kartoffelsalat"
      ]
     }
@@ -74552,7 +74567,7 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Röstgemüse aus dem Ofen",
+      "Geröstetes Gemüse aus dem Ofen",
       "Klassischer Kartoffelsalat"
      ]
     }
@@ -75916,7 +75931,7 @@
      "label": "Dazu passt",
      "items": [
       "Grüner Salat mit Vinaigrette",
-      "Bratkartoffeln aus der Pfanne"
+      "Bratkartoffeln mit Rosmarin"
      ]
     }
    ]
@@ -76081,7 +76096,7 @@
      "label": "Dazu passt",
      "items": [
       "Rotkohl aus dem Topf",
-      "Balsamico-Kartoffeln aus dem Ofen"
+      "Kräuter-Kartoffeln aus dem Ofen"
      ]
     }
    ]
@@ -76229,8 +76244,8 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Geröstetes Landbrot",
-      "Kleiner grüner Salat"
+      "Geröstetes Brot mit Kräutern",
+      "Grüner Salat mit Vinaigrette"
      ]
     }
    ]
@@ -76372,7 +76387,7 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Roggenbrot mit Butter",
+      "Geröstetes Brot mit Kräutern",
       "Gebratene Zwiebelringe"
      ]
     }
@@ -76533,7 +76548,7 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Grüner Salat mit Kernen",
+      "Grüner Salat mit Vinaigrette",
       "Gebratene Polenta"
      ]
     }
@@ -76691,8 +76706,8 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Reis aus dem Topf",
-      "Kleiner Salat mit Sesamöl"
+      "Jasminreis",
+      "Grüner Salat mit Vinaigrette"
      ]
     }
    ]
@@ -76862,7 +76877,7 @@
      "label": "Dazu passt",
      "items": [
       "Grüner Salat mit Vinaigrette",
-      "Brot aus dem Ofen"
+      "Geröstetes Brot mit Kräutern"
      ]
     }
    ]
@@ -77201,7 +77216,7 @@
      "label": "Dazu passt",
      "items": [
       "Warmes Apfelmus aus dem Topf",
-      "Zucker über die Vanillesauce"
+      "Vanillesauce aus dem Topf"
      ]
     }
    ]
@@ -77361,7 +77376,7 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Geröstete Kartoffeln aus dem Ofen",
+      "Kräuter-Kartoffeln aus dem Ofen",
       "Rucola mit Zitronenöl"
      ]
     }
@@ -77703,7 +77718,7 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Warmes Fladenbrot aus dem Ofen",
+      "Fladenbrot aus dem Ofen",
       "Gebackene Paprikaspalten"
      ]
     }
@@ -78031,8 +78046,8 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Warmes Fladenbrot aus dem Ofen",
-      "Salat mit Zitronenöl"
+      "Fladenbrot aus dem Ofen",
+      "Grüner Salat mit Vinaigrette"
      ]
     }
    ]
@@ -78201,7 +78216,7 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Geschmorter Rotkohl aus dem Ofen",
+      "Rotkohl aus dem Topf",
       "Geröstete Semmeln"
      ]
     }
@@ -78534,7 +78549,7 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Bratkartoffeln aus der Pfanne",
+      "Bratkartoffeln mit Rosmarin",
       "Kopfsalat mit Essig-Öl-Dressing"
      ]
     }
@@ -78713,8 +78728,8 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Rukola-Tomaten-Salat mit Essig-Öl",
-      "Preiselbeeren aus dem Glas"
+      "Grüner Salat mit Vinaigrette",
+      "Jasminreis"
      ]
     }
    ]
@@ -78866,7 +78881,7 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Essiggurken aus dem Glas",
+      "Gepickelte Gurken",
       "Kopfsalat mit Essig-Öl-Dressing"
      ]
     }
@@ -79327,8 +79342,8 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Gebratenes Rosenkohlgemüse aus dem Ofen",
-      "Kartoffelknödel aus dem Topf"
+      "Geröstetes Gemüse aus dem Ofen",
+      "Krustige Bratkartoffeln"
      ]
     }
    ]
@@ -79643,7 +79658,7 @@
      "label": "Dazu passt",
      "items": [
       "Grüner Salat mit Vinaigrette",
-      "Kräuterige Kartoffeln aus dem Ofen"
+      "Kräuter-Kartoffeln aus dem Ofen"
      ]
     }
    ]
@@ -79796,7 +79811,7 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Reis mit Estragon",
+      "Jasminreis",
       "Grüner Salat mit Vinaigrette"
      ]
     }
@@ -79960,7 +79975,7 @@
      "label": "Dazu passt",
      "items": [
       "Nockerl mit Petersilie",
-      "Grüner Salat mit Kernöl"
+      "Grüner Salat mit Vinaigrette"
      ]
     }
    ]
@@ -80269,7 +80284,7 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Kartoffelpüree",
+      "Krustige Bratkartoffeln",
       "Grüner Salat mit Vinaigrette"
      ]
     }
@@ -80418,7 +80433,7 @@
      "label": "Dazu passt",
      "items": [
       "Geschmorte Zucchini mit Thymian",
-      "Grüner Salat mit Essig und Öl"
+      "Grüner Salat mit Vinaigrette"
      ]
     }
    ]
@@ -80563,8 +80578,8 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Kartoffelgratin",
-      "Grüner Salat mit Kernöl"
+      "Krustige Bratkartoffeln",
+      "Grüner Salat mit Vinaigrette"
      ]
     }
    ]
@@ -80719,8 +80734,8 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Geröstetes Sauerteigbrot",
-      "Blattsalat mit Essig und Öl"
+      "Geröstetes Brot mit Kräutern",
+      "Blattsalat mit Kernöl"
      ]
     }
    ]
@@ -80869,7 +80884,7 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Reis mit Petersilie",
+      "Jasminreis",
       "Grüner Salat mit Vinaigrette"
      ]
     }
@@ -81022,7 +81037,7 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Reis mit Petersilie",
+      "Jasminreis",
       "Fladenbrot aus dem Ofen"
      ]
     }
@@ -81194,7 +81209,7 @@
      "label": "Dazu passt",
      "items": [
       "Grüner Salat mit Vinaigrette",
-      "Geröstetes Knoblauchbrot"
+      "Knoblauchbrot"
      ]
     }
    ]
@@ -81502,7 +81517,7 @@
      "label": "Dazu passt",
      "items": [
       "Knusprige Frühlingsrollen",
-      "Chilisauce zum Nachwürzen"
+      "Süß-saure Chilisauce"
      ]
     }
    ]
@@ -81664,7 +81679,7 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Grüner Salat mit Kernöl",
+      "Grüner Salat mit Vinaigrette",
       "Geschmolzene Käseplatten"
      ]
     }
@@ -81810,8 +81825,8 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Grüner Salat",
-      "Tomatensalat"
+      "Grüner Salat mit Vinaigrette",
+      "Tomatensalat mit Olivenöl"
      ]
     }
    ]
@@ -81972,8 +81987,8 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Grüner Salat",
-      "Geröstetes Brot"
+      "Grüner Salat mit Vinaigrette",
+      "Geröstetes Brot mit Kräutern"
      ]
     }
    ]
@@ -82119,7 +82134,7 @@
      "label": "Dazu passt",
      "items": [
       "Wildschweinsauce aus dem Bratenansatz",
-      "Rosmarinkartoffeln aus dem Ofen"
+      "Kräuter-Kartoffeln aus dem Ofen"
      ]
     }
    ]
@@ -82281,8 +82296,8 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Maisbrot aus dem Ofen",
-      "Grüner Salat"
+      "Geröstetes Brot mit Kräutern",
+      "Grüner Salat mit Vinaigrette"
      ]
     }
    ]
@@ -82418,7 +82433,7 @@
      "label": "Dazu passt",
      "items": [
       "Eingelegte Oliven",
-      "Grüner Salat mit Zitrone"
+      "Grüner Salat mit Vinaigrette"
      ]
     }
    ]
@@ -82582,8 +82597,8 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Geröstete Brotscheiben",
-      "Blattsalat"
+      "Geröstetes Brot mit Kräutern",
+      "Blattsalat mit Kernöl"
      ]
     }
    ]
@@ -82738,8 +82753,8 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Jasminreis aus dem Dampf",
-      "Frischer Gurkensalat mit Sesam"
+      "Jasminreis",
+      "Grüner Salat mit Vinaigrette"
      ]
     }
    ]
@@ -83014,7 +83029,7 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Gebratenes Fladenbrot mit Limette"
+      "Fladenbrot aus dem Ofen"
      ]
     }
    ]
@@ -83157,22 +83172,22 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Kokosreis aus dem Topf",
-      "Geröstete Fladenbrotstücke"
+      "Jasminreis",
+      "Fladenbrot aus dem Ofen"
      ]
     }
    ]
   },
   {
-   "id": "strassenfilet-mit-mango-chutney-und-koriander",
-   "title": "Straßenfilet mit Mango-Chutney und Koriander",
+   "id": "straussenfilet-mit-mango-chutney-und-koriander",
+   "title": "Straußenfilet mit Mango-Chutney und Koriander",
    "collection": "asien",
    "region": "Asien",
    "category": "Wokgerichte",
    "servings": 4,
    "servingsEstimated": true,
    "servingsNote": "Portionsangabe als Richtwert.",
-   "image": "strassenfilet-mit-mango-chutney-und-koriander.webp",
+   "image": "straussenfilet-mit-mango-chutney-und-koriander.webp",
    "imageSource": "ai",
    "description": "Scharf angebratene Rinderstreifen aus dem Wok mit süßem Mango-Chutney und frischem Koriander.",
    "tip": "Das Chutney vor dem Anbraten kochen, damit es beim Wenden nicht verbrennt.",
@@ -83309,8 +83324,8 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Jasminreis aus dem Dampf",
-      "Chilisauce in einer Schale"
+      "Jasminreis",
+      "Süß-saure Chilisauce"
      ]
     }
    ]
@@ -83451,7 +83466,7 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Gedämpfte Reisnudeln mit Sojasauce"
+      "Jasminreis"
      ]
     }
    ]
@@ -83598,7 +83613,7 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Jasminreis aus dem Topf",
+      "Jasminreis",
       "Gebratene Gemschoten mit Sesam"
      ]
     }
@@ -83917,7 +83932,7 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Jasminreis aus dem Dampf",
+      "Jasminreis",
       "Gebratener Bok-Choy mit Sojasauce"
      ]
     }
@@ -84066,7 +84081,7 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Jasminreis aus dem Dampf",
+      "Jasminreis",
       "Geröstete Erdnüsse mit Salz"
      ]
     }
@@ -84222,8 +84237,8 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Minz-Chutney mit Joghurt",
-      "Frischer Mangosalat"
+      "Mangochutney",
+      "Grüner Salat mit Vinaigrette"
      ]
     }
    ]
@@ -84480,7 +84495,7 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Gebratene Reisnudeln",
+      "Jasminreis",
       "Frische Melonenscheiben"
      ]
     }
@@ -84626,7 +84641,7 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Jasminreis aus dem Dampf",
+      "Jasminreis",
       "Gebratener Bok-Choy mit Sesam"
      ]
     }
@@ -84775,8 +84790,8 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Jasminreis aus dem Dampf",
-      "Frischer Gurkensalat mit Limette"
+      "Jasminreis",
+      "Grüner Salat mit Vinaigrette"
      ]
     }
    ]
@@ -84923,7 +84938,7 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Jasminreis aus dem Dampf",
+      "Jasminreis",
       "Gebratener Bok-Choy mit Sesam"
      ]
     }
@@ -85060,7 +85075,7 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Kokosreis mit Kräutern",
+      "Jasminreis",
       "Limettenecken zum Ausdrücken"
      ]
     }
@@ -85211,8 +85226,8 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Kokosreis mit Zitrone",
-      "Frisches Fladenbrot"
+      "Jasminreis",
+      "Fladenbrot aus dem Ofen"
      ]
     }
    ]
@@ -85660,8 +85675,8 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Reis mit Zitrone",
-      "Frischer grüner Salat"
+      "Jasminreis",
+      "Grüner Salat mit Vinaigrette"
      ]
     }
    ]
@@ -85795,7 +85810,7 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Kokos-Reis",
+      "Jasminreis",
       "Geröstete Bananenchips"
      ]
     }
@@ -85947,8 +85962,8 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Reis mit Kräutern",
-      "Kokos-Krautsalat"
+      "Jasminreis",
+      "Grüner Salat mit Vinaigrette"
      ]
     }
    ]
@@ -86082,8 +86097,8 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Erdnusssauce mit Limette",
-      "Reis oder Kartoffelwedges"
+      "Erdnusssauce",
+      "Krustige Bratkartoffeln"
      ]
     }
    ]
@@ -86229,7 +86244,7 @@
      "label": "Dazu passt",
      "items": [
       "Scharfe Tomatensauce",
-      "Grüner Salat mit Zitrone"
+      "Grüner Salat mit Vinaigrette"
      ]
     }
    ]
@@ -86386,8 +86401,8 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Frühlingssalat mit Limette",
-      "Kokos-Reis"
+      "Grüner Salat mit Vinaigrette",
+      "Jasminreis"
      ]
     }
    ]
@@ -86537,7 +86552,7 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Geschmorter Basmatireis",
+      "Basmati-Reis",
       "Geröstete Cashewkerne"
      ]
     }
@@ -86684,8 +86699,8 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Gurken-Chutney aus dem Glas",
-      "Gekochter Jasminreis mit Zitrone"
+      "Gepickelte Gurken",
+      "Jasminreis"
      ]
     }
    ]
@@ -86836,8 +86851,8 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Grünes Chutney aus dem Glas",
-      "Jasminreis mit Zitrone"
+      "Mangochutney",
+      "Jasminreis"
      ]
     }
    ]
@@ -86991,7 +87006,7 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Dip aus Sojasauce und Sesamöl",
+      "Cremiger Dip aus Joghurt und Kräutern",
       "Gebratener Pak Choi mit Knoblauch"
      ]
     }
@@ -87141,7 +87156,7 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Gedämpfte Dim Sum mit Chili",
+      "Süß-saure Chilisauce",
       "Gebratene Pak Choi mit Knoblauch"
      ]
     }
@@ -87296,7 +87311,7 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Dip aus Chilisauce und Limette",
+      "Cremiger Dip aus Joghurt und Kräutern",
       "Gebratene Süßkartoffelstreifen"
      ]
     }
@@ -87451,8 +87466,8 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Cremige Erdnusssauce zum Tauchen",
-      "Gebratener Reis mit Kräutern"
+      "Erdnusssauce",
+      "Jasminreis"
      ]
     }
    ]
@@ -87593,8 +87608,8 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Gekochter Jasminreis mit Zitrone",
-      "Frischer Kokossalat"
+      "Jasminreis",
+      "Grüner Salat mit Vinaigrette"
      ]
     }
    ]
@@ -87743,8 +87758,8 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Süß-Saucen-Dip aus Chilisauce",
-      "Gebratener Reis mit Sesam"
+      "Cremiger Dip aus Joghurt und Kräutern",
+      "Jasminreis"
      ]
     }
    ]
@@ -87884,7 +87899,7 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Dip aus Sojasauce und Essig",
+      "Cremiger Dip aus Joghurt und Kräutern",
       "Gebratene Süßkartoffelstreifen"
      ]
     }
@@ -88039,8 +88054,8 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Kräuter-Dip aus Joghurt",
-      "Gebratener Reis mit Kardamom"
+      "Cremiger Dip aus Joghurt und Kräutern",
+      "Jasminreis"
      ]
     }
    ]
@@ -88326,7 +88341,7 @@
      "label": "Dazu passt",
      "items": [
       "Tomatensauce mit frischem Basilikum",
-      "Rucola-Salat mit Balsamico"
+      "Rucola mit Zitronenöl"
      ]
     }
    ]
@@ -88492,8 +88507,8 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Gerösteter Paprika-Dip aus Paprikaschoten",
-      "Grüner Salat mit Sonnenblumenkernen"
+      "Dip aus gerösteter Paprika",
+      "Grüner Salat mit Vinaigrette"
      ]
     }
    ]
@@ -88630,7 +88645,7 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Bunter Blattsalat mit Zitronendressing"
+      "Blattsalat mit Kernöl"
      ]
     }
    ]
@@ -88769,7 +88784,7 @@
      "label": "Dazu passt",
      "items": [
       "Dicke Erbsensuppe",
-      "Kräuterquark mit Schnittlauch"
+      "Kräuterquark"
      ]
     }
    ]
@@ -88896,7 +88911,7 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Geröstetes Weißbrot mit Kräuteröl",
+      "Geröstetes Brot mit Kräutern",
       "Focaccia mit Rosmarin"
      ]
     }
@@ -89155,7 +89170,7 @@
      "label": "Dazu passt",
      "items": [
       "Misosuppe mit Tofu",
-      "Reis mit Sesam und Nori"
+      "Jasminreis"
      ]
     }
    ]
@@ -89312,8 +89327,8 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Pommes frites aus dem Ofen",
-      "Eisbergsalat mit Ranch-Dressing"
+      "Pommes frites",
+      "Frischer Salat mit Dressing"
      ]
     }
    ]
@@ -89453,8 +89468,8 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Salsa Verde mit Koriander",
-      "Schwarze Bohnen mit Reis"
+      "Salsa",
+      "Jasminreis"
      ]
     }
    ]
@@ -89743,7 +89758,7 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Geröstetes Brot",
+      "Geröstetes Brot mit Kräutern",
       "Dip aus gerösteter Paprika"
      ]
     }
@@ -90104,7 +90119,7 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Geröstetes Brot",
+      "Geröstetes Brot mit Kräutern",
       "Grüner Salat mit Vinaigrette"
      ]
     }
@@ -90371,7 +90386,7 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Cremige Kartoffelsuppe aus dem Topf",
+      "Krustige Bratkartoffeln",
       "Gefüllte Oliven aus dem Glas"
      ]
     }
@@ -90501,8 +90516,8 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Süße Kartoffelwedges aus dem Ofen",
-      "Eingelegte Chilies im Glas"
+      "Kräuter-Kartoffeln aus dem Ofen",
+      "Süß-saure Chilisauce"
      ]
     }
    ]
@@ -90632,7 +90647,7 @@
      "label": "Dazu passt",
      "items": [
       "Kräuter-Kartoffeln aus dem Ofen",
-      "Chili-Cheese-Sauce im Schälchen"
+      "Süß-saure Chilisauce"
      ]
     }
    ]
@@ -90771,7 +90786,7 @@
      "label": "Dazu passt",
      "items": [
       "Tomatensuppe mit Basilikum",
-      "Kräuterquark mit frischem Dill"
+      "Kräuterquark"
      ]
     }
    ]
@@ -90892,8 +90907,8 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Ofengemüse mit Rosmarin",
-      "Tomaten-Fenchel-Salat aus dem Topf"
+      "Geröstetes Gemüse aus dem Ofen",
+      "Grüner Salat mit Vinaigrette"
      ]
     }
    ]
@@ -91023,7 +91038,13 @@
      "label": "Dazu passt",
      "items": [
       "Süße Maisschoten aus dem Ofen",
-      "Salsa-Sauce mit Koriander"
+      "Salsa"
+     ]
+    },
+    {
+     "label": "Dazu passt",
+     "items": [
+      "Guacamole"
      ]
     }
    ]
@@ -91160,8 +91181,8 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Gebackene Süßkartoffelwedges",
-      "Gurkensalat mit Dill"
+      "Krustige Bratkartoffeln",
+      "Grüner Salat mit Vinaigrette"
      ]
     }
    ]
@@ -91289,8 +91310,14 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Kartoffelsalat mit Schnittlauch",
+      "Klassischer Kartoffelsalat",
       "Dicke Bohnen aus dem Topf"
+     ]
+    },
+    {
+     "label": "Dazu passt",
+     "items": [
+      "Cole Slaw"
      ]
     }
    ]
@@ -91427,8 +91454,8 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Röstgemüse aus dem Ofen",
-      "Möhren-Salat mit Ingwer"
+      "Geröstetes Gemüse aus dem Ofen",
+      "Grüner Salat mit Vinaigrette"
      ]
     }
    ]
@@ -91560,8 +91587,8 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Kokosreis mit Kurkuma",
-      "Avocado-Salat mit Limette"
+      "Jasminreis",
+      "Grüner Salat mit Vinaigrette"
      ]
     }
    ]
@@ -91815,7 +91842,7 @@
      "label": "Dazu passt",
      "items": [
       "Brezeln aus dem Ofen",
-      "Klassischer Kartoffelsalat mit Essig"
+      "Klassischer Kartoffelsalat"
      ]
     }
    ]
@@ -91944,7 +91971,7 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Kichererbsen-Salat mit Zitrone",
+      "Grüner Salat mit Vinaigrette",
       "Maisgrütze mit Limette"
      ]
     }
@@ -92078,7 +92105,7 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Kartoffelsalat",
+      "Klassischer Kartoffelsalat",
       "Grüner Salat mit Vinaigrette"
      ]
     }
@@ -92212,8 +92239,8 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Ofenkartoffeln mit Kräutern",
-      "Gurkensalat mit Essig"
+      "Kräuter-Kartoffeln aus dem Ofen",
+      "Grüner Salat mit Vinaigrette"
      ]
     }
    ]
@@ -92349,8 +92376,8 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Kokos-Reis aus dem Dampfgarer",
-      "Cremiger Gurkensalat mit Dill"
+      "Jasminreis",
+      "Grüner Salat mit Vinaigrette"
      ]
     }
    ]
@@ -92496,7 +92523,7 @@
      "label": "Dazu passt",
      "items": [
       "Maischips aus dem Ofen",
-      "Frischer Krautsalat"
+      "Grüner Salat mit Vinaigrette"
      ]
     }
    ]
@@ -92630,7 +92657,7 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Pommes frites aus dem Ofen",
+      "Pommes frites",
       "Rote Bete aus dem Ofen"
      ]
     }
@@ -92761,8 +92788,8 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Kartoffelsalat mit Schnittlauch",
-      "Eisbergsalat mit Balsamico"
+      "Klassischer Kartoffelsalat",
+      "Grüner Salat mit Vinaigrette"
      ]
     }
    ]
@@ -92895,7 +92922,7 @@
      "label": "Dazu passt",
      "items": [
       "Cremige Bohnensuppe aus dem Topf",
-      "Tomatensalat mit Basilikum"
+      "Tomatensalat mit Olivenöl"
      ]
     }
    ]
@@ -93049,7 +93076,7 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Kräuterkartoffeln aus dem Ofen",
+      "Kräuter-Kartoffeln aus dem Ofen",
       "Tomatensalat mit Olivenöl"
      ]
     }
@@ -93192,8 +93219,8 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Rucola-Salat mit Zitrone",
-      "Ofenkartoffeln mit Dill"
+      "Rucola mit Zitronenöl",
+      "Kräuter-Kartoffeln aus dem Ofen"
      ]
     }
    ]
@@ -93333,8 +93360,8 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Basmatireis aus dem Dampfgarer",
-      "Gurkensalat mit Sesam"
+      "Basmati-Reis",
+      "Grüner Salat mit Vinaigrette"
      ]
     }
    ]
@@ -93488,7 +93515,13 @@
      "label": "Dazu passt",
      "items": [
       "Frittierte Auberginen aus dem Ofen",
-      "Rucola-Salat mit Balsamico"
+      "Rucola mit Zitronenöl"
+     ]
+    },
+    {
+     "label": "Dazu passt",
+     "items": [
+      "Hummus"
      ]
     }
    ]
@@ -93647,7 +93680,7 @@
      "label": "Dazu passt",
      "items": [
       "Pastinaken aus dem Ofen",
-      "Kartoffelsalat mit Zitrone"
+      "Klassischer Kartoffelsalat"
      ]
     }
    ]
@@ -93808,7 +93841,7 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Grüner Salat mit Balsamico",
+      "Grüner Salat mit Vinaigrette",
       "Geröstete Cherrytomaten"
      ]
     }
@@ -93976,8 +94009,8 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Eisbergsalat mit Limette",
-      "Kartoffelsalat aus dem Kühlschrank"
+      "Grüner Salat mit Vinaigrette",
+      "Klassischer Kartoffelsalat"
      ]
     }
    ]
@@ -94135,7 +94168,7 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Geröstetes Weißbrot",
+      "Geröstetes Brot mit Kräutern",
       "Kleine grüne Oliven"
      ]
     }
@@ -94302,7 +94335,7 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Beerenobstsalat",
+      "Grüner Salat mit Vinaigrette",
       "Caramelbonbons"
      ]
     }
@@ -94467,8 +94500,8 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Chili-Dip aus dem Glas",
-      "Gebratener Reis"
+      "Cremiger Dip aus Joghurt und Kräutern",
+      "Jasminreis"
      ]
     }
    ]
@@ -94623,7 +94656,7 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Mais-Salsa mit Avocado",
+      "Salsa",
       "Geröstete Bohnen"
      ]
     }
@@ -94796,8 +94829,8 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Geröstetes Weißbrot",
-      "Große Salatblätter"
+      "Geröstetes Brot mit Kräutern",
+      "Grüner Salat mit Vinaigrette"
      ]
     }
    ]
@@ -95087,7 +95120,7 @@
      "label": "Dazu passt",
      "items": [
       "Grüner Salat mit Vinaigrette",
-      "Eingelegte Gurken"
+      "Gepickelte Gurken"
      ]
     }
    ]
@@ -95400,7 +95433,7 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Geröstetes Knoblauchbrot",
+      "Knoblauchbrot",
       "Grüner Salat mit Vinaigrette"
      ]
     }
@@ -95717,6 +95750,5133 @@
      "items": [
       "Geröstete Erdnüsse",
       "Frische Sommerrollen"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gruener-salat-mit-vinaigrette",
+   "title": "Grüner Salat mit Vinaigrette",
+   "collection": "klassiker",
+   "region": "Internationale Klassiker",
+   "category": "Beilagen & Saucen",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "gruener-salat-mit-vinaigrette.webp",
+   "imageSource": "ai",
+   "description": "Frischer Rucola mit Gurke und Tomaten, gewürzt mit einer kräftigen Vinaigrette aus Olivenöl und Balsamico.",
+   "tip": "Die Vinaigrette erst kurz vor dem Servieren anrühren, damit die Blätter nicht zu weich werden.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 10 Minuten"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "vegan",
+    "zubehör",
+    "low-carb",
+    "gemüse",
+    "schnell"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 300.0,
+     "unit": "g",
+     "item": "Rucola (gewaschen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Salatgurke (in Scheiben geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "g",
+     "item": "Tomaten (in Spalten geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Zwiebel (rot, fein gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Olivenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Balsamicoessig",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Senf",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Pfeffer (gemahlen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rucola waschen: Die 300 g Rucola in kaltem Wasser waschen, abtropfen lassen und in eine Schale geben.",
+     "group": null
+    },
+    {
+     "text": "Gemüse schneiden: Die Salatgurke in Scheiben und die 200 g Tomaten in Spalten schneiden, die Zwiebel fein hacken.",
+     "group": null
+    },
+    {
+     "text": "Vinaigrette anrühren: 2 EL Olivenöl mit 1 EL Balsamicoessig, 1 TL Senf, dem Salz und dem Pfeffer verrühren.",
+     "group": null
+    },
+    {
+     "text": "Salat anrichten: Den Rucola mit der Salatgurke und den 200 g Tomaten in einer Schale anrichten und die Zwiebel darüber streuen.",
+     "group": null
+    },
+    {
+     "text": "Vinaigrette giessen: Die Vinaigrette über den Salat gießen und die 300 g Rucola zügig unterheben.",
+     "group": null
+    }
+   ],
+   "sides": []
+  },
+  {
+   "id": "blattsalat-mit-kernoel",
+   "title": "Blattsalat mit Kernöl",
+   "collection": "klassiker",
+   "region": "Internationale Klassiker",
+   "category": "Beilagen & Saucen",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "blattsalat-mit-kernoel.webp",
+   "imageSource": "ai",
+   "description": "Zarter Blattsalat mit einer Vinaigrette aus kernigem Sonnenblumenöl, Balsamico und gerösteten Sonnenblumenkernen.",
+   "tip": "Die Sonnenblumenkerne erst kurz vor dem Servieren rösten, damit sie knusprig bleiben.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 10 Minuten"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "vegan",
+    "beilage",
+    "zubehör",
+    "low-carb",
+    "schnell"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 300.0,
+     "unit": "g",
+     "item": "Salat (Kopfsalat, in Blätter gerissen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 50.0,
+     "unit": "g",
+     "item": "Sonnenblumenkerne (geröstet)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Sonnenblumenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Balsamicoessig",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Senf",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Zwiebel (rot, in feine Ringe geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Pfeffer (gemahlen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Salat vorbereiten: Die 300 g Salat in Blätter teilen, waschen und trocken in eine Schale legen.",
+     "group": null
+    },
+    {
+     "text": "Kerne rösten: Die 50 g Sonnenblumenkerne in einer trockenen Pfanne ohne Fett anrösten und herausnehmen.",
+     "group": null
+    },
+    {
+     "text": "Vinaigrette anrühren: 2 EL Sonnenblumenöl mit 1 EL Balsamicoessig, 1 TL Senf, dem Salz und dem Pfeffer verrühren.",
+     "group": null
+    },
+    {
+     "text": "Salat anrichten: Die 300 g Salat in der Schale verteilen, die Zwiebelringe darauflegen und die 50 g Sonnenblumenkerne darüber streuen.",
+     "group": null
+    },
+    {
+     "text": "Dressing giessen: Die Vinaigrette über die 300 g Salat gießen und die Blätter vorsichtig wenden.",
+     "group": null
+    }
+   ],
+   "sides": []
+  },
+  {
+   "id": "rucola-mit-zitronenoel",
+   "title": "Rucola mit Zitronenöl",
+   "collection": "klassiker",
+   "region": "Internationale Klassiker",
+   "category": "Beilagen & Saucen",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "rucola-mit-zitronenoel.webp",
+   "imageSource": "ai",
+   "description": "Pfeffrig frischer Rucola, angemacht mit einem Dressing aus Zitronensaft, Olivenöl, Honig und Senf.",
+   "tip": "Ein wenig Parmesan erst nach dem Anrichten über den Salat streuen, damit er nicht zergeht.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 8 Minuten"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "zubehör",
+    "schnell"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 200.0,
+     "unit": "g",
+     "item": "Rucola (gewaschen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "",
+     "item": "Zitronen (unbehandelt, Saft ausgepresst)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "EL",
+     "item": "Olivenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Honig",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Senf",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 10.0,
+     "unit": "g",
+     "item": "Parmesan (gerieben)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Pfeffer (gemahlen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rucola waschen: Die 200 g Rucola in kaltem Wasser waschen, abtropfen lassen und in eine Schale geben.",
+     "group": null
+    },
+    {
+     "text": "Zitronen auspressen: Die 2 Zitronen halbieren und den Saft auspressen.",
+     "group": null
+    },
+    {
+     "text": "Dressing anrühren: Den Zitronensaft mit 3 EL Olivenöl, 1 TL Honig, 1 TL Senf, dem Salz und dem Pfeffer verrühren.",
+     "group": null
+    },
+    {
+     "text": "Salat anrichten: Das Dressing über die 200 g Rucola gießen, die 10 g Parmesan darüber streuen und alles kurz unterheben.",
+     "group": null
+    }
+   ],
+   "sides": []
+  },
+  {
+   "id": "kopfsalat-mit-essig-oel-dressing",
+   "title": "Kopfsalat mit Essig-Öl-Dressing",
+   "collection": "klassiker",
+   "region": "Internationale Klassiker",
+   "category": "Beilagen & Saucen",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "kopfsalat-mit-essig-oel-dressing.webp",
+   "imageSource": "ai",
+   "description": "Ein klassischer Kopfsalat mit einem dressing aus Essig, Öl, Senf und etwas Zucker.",
+   "tip": "Der Zucker löst sich nur in warmem Essig, das Dressing daher kurz mit heißem Wasser anrühren.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 12 Minuten"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "vegan",
+    "beilage",
+    "zubehör",
+    "sauce",
+    "schnell"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 300.0,
+     "unit": "g",
+     "item": "Salat (Kopfsalat, in Streifen geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Essig (Weißweinessig)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 5.0,
+     "unit": "EL",
+     "item": "Sonnenblumenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Senf",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Zucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Zwiebel (rot, in Ringe geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Pfeffer (gemahlen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Salat waschen: Die 300 g Salat in Streifen schneiden, in kaltem Wasser waschen und abtropfen lassen.",
+     "group": null
+    },
+    {
+     "text": "Dressing anrühren: 2 EL Essig mit 5 EL Sonnenblumenöl, 1 TL Senf, 1 TL Zucker, dem Salz und dem Pfeffer verrühren.",
+     "group": null
+    },
+    {
+     "text": "Salat anrichten: Den 300 g Salat mit den Zwiebelringen in einer Schale anrichten.",
+     "group": null
+    },
+    {
+     "text": "Dressing giessen: Das Dressing über die 300 g Salat gießen und die Streifen vorsichtig wenden.",
+     "group": null
+    }
+   ],
+   "sides": []
+  },
+  {
+   "id": "frischer-salat-mit-dressing",
+   "title": "Frischer Salat mit Dressing",
+   "collection": "klassiker",
+   "region": "Internationale Klassiker",
+   "category": "Beilagen & Saucen",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "frischer-salat-mit-dressing.webp",
+   "imageSource": "ai",
+   "description": "Ein bunter Salat aus Eissalat, Tomaten, Gurken und Paprika mit einem ausgewogenen Dressing aus Olivenöl und Balsamico.",
+   "tip": "Paprika und Gurke erst kurz vor dem Servieren würfeln, damit der Salat knusprig bleibt.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 15 Minuten"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "vegan",
+    "beilage",
+    "zubehör",
+    "sauce",
+    "low-carb",
+    "gemüse",
+    "schnell"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 200.0,
+     "unit": "g",
+     "item": "Salat (Eissalat, gewaschen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 150.0,
+     "unit": "g",
+     "item": "Tomaten (in Würfel geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "g",
+     "item": "Gurken (in Scheiben geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Paprika (rot, gewürfelt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 10.0,
+     "unit": "g",
+     "item": "Kräuter (frisch, gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Olivenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Balsamicoessig",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Senf",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Pfeffer (gemahlen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Salat vorbereiten: Die 200 g Salat waschen, in Stücke zupfen und in eine große Schale geben.",
+     "group": null
+    },
+    {
+     "text": "Gemüse schneiden: Die 150 g Tomaten würfeln, die 100 g Gurken in Scheiben schneiden und die Paprika würfeln.",
+     "group": null
+    },
+    {
+     "text": "Dressing anrühren: 1 EL Olivenöl mit 1 EL Balsamicoessig, 1 TL Senf, dem Salz und dem Pfeffer verrühren.",
+     "group": null
+    },
+    {
+     "text": "Salat anrichten: Die 150 g Tomaten, die 100 g Gurken und die Paprika zum 200 g Salat geben, die 10 g Kräuter darüber streuen und das Dressing angießen.",
+     "group": null
+    }
+   ],
+   "sides": []
+  },
+  {
+   "id": "tomatensalat-mit-olivenoel",
+   "title": "Tomatensalat mit Olivenöl",
+   "collection": "klassiker",
+   "region": "Internationale Klassiker",
+   "category": "Beilagen & Saucen",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "tomatensalat-mit-olivenoel.webp",
+   "imageSource": "ai",
+   "description": "Saftige Tomaten mit roten Zwiebeln, grünen Oliven und einem Dressing aus Olivenöl, Balsamico und Oregano.",
+   "tip": "Die Tomaten in dicke Scheiben schneiden und vor dem Salzen kurz abtropfen lassen, dann wird der Saft nicht wässrig.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 15 Minuten"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "vegan",
+    "beilage",
+    "zubehör",
+    "snack",
+    "low-carb",
+    "gemüse",
+    "schnell"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 500.0,
+     "unit": "g",
+     "item": "Tomaten (in Scheiben geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "g",
+     "item": "Oliven (grün, entsteint)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Zwiebel (rot, in feine Ringe geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "EL",
+     "item": "Olivenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Balsamicoessig",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Oregano (getrocknet)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 10.0,
+     "unit": "g",
+     "item": "Basilikum (frisch, Blätter)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Pfeffer (gemahlen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Tomaten schneiden: Die 500 g Tomaten in dicke Scheiben schneiden und in eine Schale legen.",
+     "group": null
+    },
+    {
+     "text": "Zwiebel und Oliven: Die Zwiebel in feine Ringe schneiden und mit den 100 g Oliven zu den Tomaten geben.",
+     "group": null
+    },
+    {
+     "text": "Dressing anrühren: 3 EL Olivenöl mit 1 EL Balsamicoessig, 1 TL Oregano, dem Salz und dem Pfeffer verrühren.",
+     "group": null
+    },
+    {
+     "text": "Salat anrichten: Das Dressing über die 500 g Tomaten gießen, die 10 g Basilikum darüber streuen und alles kurz wenden.",
+     "group": null
+    }
+   ],
+   "sides": []
+  },
+  {
+   "id": "klassischer-kartoffelsalat",
+   "title": "Klassischer Kartoffelsalat",
+   "collection": "klassiker",
+   "region": "Internationale Klassiker",
+   "category": "Beilagen & Saucen",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "klassischer-kartoffelsalat.webp",
+   "imageSource": "ai",
+   "description": "Salzige Kartoffeln mit Mayonnaise, Senf, Eiern und Essiggurken, wie man ihn von Büfetts und Grillabenden kennt.",
+   "tip": "Die gekochten Kartoffeln noch warm schneiden, dann nehmen sie die Sauce besser auf.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 35 Minuten"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "beilage",
+    "zubehör",
+    "protein",
+    "gemüse"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 800.0,
+     "unit": "g",
+     "item": "Kartoffeln (festkochend, gekocht und geschält)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "",
+     "item": "Eier (gekocht, gewürfelt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 4.0,
+     "unit": "EL",
+     "item": "Mayonnaise",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Senf",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Essiggurken (in Scheiben geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Zwiebel (rot, fein gewürfelt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Sonnenblumenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Paprikapulver",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Pfeffer (gemahlen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Kartoffeln kochen: Die 800 g Kartoffeln in Salzwasser etwa 20 Minuten weich kochen, abgießen und schälen.",
+     "group": null
+    },
+    {
+     "text": "Eier kochen: Die 3 Eier zehn Minuten kochen, kalt abgießen und in Würfel schneiden.",
+     "group": null
+    },
+    {
+     "text": "Kartoffeln schneiden: Die warmen 800 g Kartoffeln in grobe Würfel schneiden und in eine Schale geben.",
+     "group": null
+    },
+    {
+     "text": "Sauce anrühren: 4 EL Mayonnaise mit 1 TL Senf, 2 EL Sonnenblumenöl, 1 TL Paprikapulver, dem Salz und dem Pfeffer verrühren.",
+     "group": null
+    },
+    {
+     "text": "Salat anrühren: Die Kartoffeln mit den 3 Eiern, den 2 EL Essiggurken und der Zwiebel zur Sauce geben und vorsichtig unterheben.",
+     "group": null
+    },
+    {
+     "text": "Kühlen und servieren: Den Kartoffelsalat etwa 20 Minuten kühl stellen und dann mit einer Prise Salz abschmecken.",
+     "group": null
+    }
+   ],
+   "sides": []
+  },
+  {
+   "id": "krautsalat",
+   "title": "Krautsalat",
+   "collection": "klassiker",
+   "region": "Internationale Klassiker",
+   "category": "Beilagen & Saucen",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "krautsalat.webp",
+   "imageSource": "ai",
+   "description": "Krauter Weißkohl mit Karotte und Zwiebel, angemacht mit einer hellen Vinaigrette aus Essig, Öl und Senf.",
+   "tip": "Den gehobelten Kohl leicht mit Salz kneten und kurz stehen lassen, dann wird er weicher und saftiger.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 20 Minuten"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "vegan",
+    "beilage",
+    "zubehör",
+    "gemüse",
+    "schnell"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 500.0,
+     "unit": "g",
+     "item": "Weißkohl (frisch, fein gehobelt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Karotte (in feine Streifen geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Zwiebel (rot, fein geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 50.0,
+     "unit": "g",
+     "item": "Schnittlauch (frisch, gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Essig (Weißweinessig)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "EL",
+     "item": "Sonnenblumenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Senf",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Zucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Pfeffer (gemahlen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Kohl hobeln: Die 500 g Weißkohl fein hobeln, die Karotte in Streifen und die Zwiebel fein schneiden.",
+     "group": null
+    },
+    {
+     "text": "Salat anrichten: Den 500 g Weißkohl, die Karotte und die Zwiebel in einer Schale anrichten und die 50 g Schnittlauch darüber streuen.",
+     "group": null
+    },
+    {
+     "text": "Dressing anrühren: 2 EL Essig mit 3 EL Sonnenblumenöl, 1 TL Senf, 1 TL Zucker, dem Salz und dem Pfeffer verrühren.",
+     "group": null
+    },
+    {
+     "text": "Salat anmischen: Das Dressing über den 500 g Krautsalat gießen und alles gründlich, aber behutsam unterheben.",
+     "group": null
+    }
+   ],
+   "sides": []
+  },
+  {
+   "id": "cole-slaw",
+   "title": "Cole Slaw",
+   "collection": "klassiker",
+   "region": "Internationale Klassiker",
+   "category": "Beilagen & Saucen",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "cole-slaw.webp",
+   "imageSource": "ai",
+   "description": "Cremiger Weißkohl- und Möhrensalat mit Joghurt und Mayonnaise, gewürzt mit Senf und etwas Zitronensaft.",
+   "tip": "Das Dressing erst kurz vor dem Servieren untermischen, dann bleibt der Cole Slaw tagelang knackig.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 20 Minuten"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "beilage",
+    "zubehör",
+    "protein",
+    "gemüse",
+    "schnell"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 400.0,
+     "unit": "g",
+     "item": "Weißkohl (fein gehobelt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 150.0,
+     "unit": "g",
+     "item": "Möhren (in dünnen Streifen gerieben)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Zwiebel (klein, fein gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 30.0,
+     "unit": "g",
+     "item": "Dill (frisch, gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "EL",
+     "item": "Mayonnaise",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Naturjoghurt",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Senf",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Zitronensaft",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Zucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Pfeffer (gemahlen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Gemüse vorbereiten: Die 400 g Weißkohl fein hobeln, die Möhren in dünne Streiben reiben und die Zwiebel fein hacken.",
+     "group": null
+    },
+    {
+     "text": "Dressing anrühren: 3 EL Mayonnaise mit 2 EL Naturjoghurt, 1 TL Senf, 1 EL Zitronensaft, 1 TL Zucker, dem Salz und dem Pfeffer verrühren.",
+     "group": null
+    },
+    {
+     "text": "Salat anmischen: Den 400 g Weißkohl, die 150 g Möhren und die Zwiebel mit dem Dressing vermengen, bis alles gleichmäßig benetzt ist.",
+     "group": null
+    },
+    {
+     "text": "Kräuter unterheben: Den Dill unterheben und den Cole Slaw mindestens 15 Minuten kühl stellen.",
+     "group": null
+    }
+   ],
+   "sides": []
+  },
+  {
+   "id": "rote-bete-aus-dem-ofen",
+   "title": "Rote Bete aus dem Ofen",
+   "collection": "klassiker",
+   "region": "Internationale Klassiker",
+   "category": "Beilagen & Saucen",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "rote-bete-aus-dem-ofen.webp",
+   "imageSource": "ai",
+   "description": "Geschmorte Rote Bete aus dem Backofen mit Balsamico, Knoblauch und Kräutern, saftig und intensiv.",
+   "tip": "Die Rüben nicht schälen, das Wässerstichige dunkelrote Aroma bleibt so besser erhalten.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 60 Minuten"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "beilage",
+    "zubehör",
+    "low-carb",
+    "gemüse"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 600.0,
+     "unit": "g",
+     "item": "Rote Bete (frisch, ungeschält)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Olivenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Balsamicoessig",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Knoblauchzehe (zerdrückt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 50.0,
+     "unit": "g",
+     "item": "Kräuter (frisch, gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "g",
+     "item": "Feta (in Würfel geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Pfeffer (gemahlen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rüben vorbereiten: Die 600 g Rote Bete bürsten, ungeschält in eine Schale legen und die Knoblauchzehe dazwischen pressen.",
+     "group": null
+    },
+    {
+     "text": "Rüben würzen: Die Rüben mit 2 EL Olivenöl, 1 TL Balsamicoessig, dem Salz und dem Pfeffer einreiben.",
+     "group": null
+    },
+    {
+     "text": "Rüben garen: Die Schale in den Ofen schieben und die Rüben bei 190 °C etwa 50 Minuten schmoren lassen, bis sie weich sind.",
+     "group": null
+    },
+    {
+     "text": "Schälen und schneiden: Die 600 g Rüben aus der Schale nehmen, schälen und in dicke Halbmonde schneiden.",
+     "group": null
+    },
+    {
+     "text": "Rote Bete anrichten: Die Scheiben mit dem Kochsaft beträufeln, die 50 g Kräuter und die 100 g Feta darüber streuen und servieren.",
+     "group": null
+    }
+   ],
+   "sides": []
+  },
+  {
+   "id": "rotkohl-aus-dem-topf",
+   "title": "Rotkohl aus dem Topf",
+   "collection": "klassiker",
+   "region": "Internationale Klassiker",
+   "category": "Beilagen & Saucen",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "rotkohl-aus-dem-topf.webp",
+   "imageSource": "ai",
+   "description": "Sanft geschmorter Rotkohl mit Apfel, Zwiebel und Lorbeer, gewürzt mit Balsamico und etwas Zimt.",
+   "tip": "Ein kleines Lorbeerblatt und etwas Zimt geben dem Rotkohl Tiefe, ohne ihn zu überwürzen.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 70 Minuten"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "vegan",
+    "beilage",
+    "zubehör",
+    "low-carb",
+    "gemüse"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 800.0,
+     "unit": "g",
+     "item": "Rotkohl (frisch, in Streifen geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Apfel (braun, gewürfelt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Zwiebel (rot, gewürfelt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Sonnenblumenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "ml",
+     "item": "Gemüsebrühe",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Balsamicoessig",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Zimt (gemahlen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Lorbeerblatt",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Pfeffer (gemahlen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Gemüse vorbereiten: Die 800 g Rotkohl in feine Streifen schneiden, den Apfel und die Zwiebel würfeln.",
+     "group": null
+    },
+    {
+     "text": "Zwiebel anbraten: Die Zwiebel in 2 EL Sonnenblumenöl glasig braten, dann den Rotkohl und den Apfel dazugeben.",
+     "group": null
+    },
+    {
+     "text": "Rotkohl schmoren: 200 ml Gemüsebrühe angießen, das Lorbeerblatt und den Zimt hinzufügen und den Rotkohl etwa 50 Minuten schmoren lassen.",
+     "group": null
+    },
+    {
+     "text": "Rotkohl abschmecken: Den Rotkohl mit 1 TL Balsamicoessig, dem Salz und dem Pfeffer abschmecken und das Lorbeerblatt entfernen.",
+     "group": null
+    }
+   ],
+   "sides": []
+  },
+  {
+   "id": "geroestetes-gemuese-aus-dem-ofen",
+   "title": "Geröstetes Gemüse aus dem Ofen",
+   "collection": "klassiker",
+   "region": "Internationale Klassiker",
+   "category": "Beilagen & Saucen",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "geroestetes-gemuese-aus-dem-ofen.webp",
+   "imageSource": "ai",
+   "description": "Bunte Gemüsewürfel, die im Ofen karamellisieren und mit Balsamico und Rosmarin eine aromatische Beilage ergeben.",
+   "tip": "Das Gemüse nicht wenden, während es im Ofen gart, so bleibt es auf den Seiten knusprig.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 40 Minuten"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "vegan",
+    "beilage",
+    "zubehör",
+    "protein",
+    "gemüse"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 600.0,
+     "unit": "g",
+     "item": "Gemüse (Mischung aus Kürbis, Karotte und Süßkartoffel, gewürfelt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "g",
+     "item": "Kichererbsen (gekocht)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "EL",
+     "item": "Olivenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Balsamicoessig",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Rosmarin (getrocknet)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Thymian (getrocknet)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Knoblauchgranulat",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Pfeffer (gemahlen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Gemüse vorbereiten: Die 600 g Gemüse in grobe Würfel schneiden und mit den Kichererbsen in eine Schale geben.",
+     "group": null
+    },
+    {
+     "text": "Gemüse würzen: Alles mit 3 EL Olivenöl, 2 EL Balsamicoessig, 1 TL Rosmarin, 1 TL Thymian, 1 TL Knoblauchgranulat, dem Salz und dem Pfeffer vermengen.",
+     "group": null
+    },
+    {
+     "text": "Gemüse garen: Die Schale in den Ofen schieben und das Gemüse bei 200 °C etwa 35 Minuten rösten, bis es goldbraun ist.",
+     "group": null
+    },
+    {
+     "text": "Gemüse servieren: Das geröstete Gemüse aus der Schale auf eine Platte geben, mit 1 Prise Salz abschmecken und warm servieren.",
+     "group": null
+    }
+   ],
+   "sides": []
+  },
+  {
+   "id": "gegrilltes-gemuese-mit-kraeuteroel",
+   "title": "Gegrilltes Gemüse mit Kräuteröl",
+   "collection": "klassiker",
+   "region": "Internationale Klassiker",
+   "category": "Beilagen & Saucen",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "gegrilltes-gemuese-mit-kraeuteroel.webp",
+   "imageSource": "ai",
+   "description": "Geröstetes Grillgemüse aus Zucchini, Paprika und Aubergine, übergossen mit einem frischen Kräuteröl.",
+   "tip": "Das Gemüle in dicken Scheiben schneiden, sonst verbrennt es, bevor es weich wird.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 30 Minuten"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "vegan",
+    "beilage",
+    "zubehör",
+    "grill",
+    "low-carb",
+    "gemüse"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 2.0,
+     "unit": "",
+     "item": "Zucchini (in dicke Scheiben geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Paprika (rot, in Stücke geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Aubergine (in dicke Scheiben geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 4.0,
+     "unit": "EL",
+     "item": "Olivenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 20.0,
+     "unit": "g",
+     "item": "Kräuter (frisch, gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Knoblauchzehe (gerieben)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Balsamicoessig",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Zitronensaft",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Pfeffer (gemahlen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Gemüse schneiden: Die 2 Zucchini und die Aubergine in dicke Scheiben schneiden, die Paprika in Stücke teilen.",
+     "group": null
+    },
+    {
+     "text": "Gemüse ölen: Das Gemüse mit 2 EL Olivenöl, dem Salz und dem Pfeffer vermengen und in einer beschichteten Pfanne anbraten.",
+     "group": null
+    },
+    {
+     "text": "Gemüse grillen: Die 2 Zucchini, die Paprika und die Aubergine von beiden Seiten goldbraun grillen und herausnehmen.",
+     "group": null
+    },
+    {
+     "text": "Kräuteröl anrühren: 2 EL Olivenöl mit den Kräutern, der geriebenen Knoblauchzehe, 2 EL Balsamicoessig und 1 TL Zitronensaft verrühren.",
+     "group": null
+    },
+    {
+     "text": "Gemüse anrichten: Das gegrillte Gemüse auf einer Platte anrichten, das Kräuteröl darüber gießen und mit 1 Prise Salz abschmecken.",
+     "group": null
+    }
+   ],
+   "sides": []
+  },
+  {
+   "id": "gebratener-bok-choy-mit-sesam",
+   "title": "Gebratener Bok-Choy mit Sesam",
+   "collection": "klassiker",
+   "region": "Internationale Klassiker",
+   "category": "Beilagen & Saucen",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "gebratener-bok-choy-mit-sesam.webp",
+   "imageSource": "ai",
+   "description": "Knusprig gebratener Bok-Choy mit Sojasauce, gerösteten Sesamsamen und Frühlingszwiebeln.",
+   "tip": "Den Bok-Choy nach dem Braten mit etwas Sojasauce direkt in der Pfanne wenden, das nimmt die Sauce besser auf.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 20 Minuten"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "beilage",
+    "zubehör",
+    "gemüse",
+    "schnell"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 4.0,
+     "unit": "",
+     "item": "Bok-Choy (halbiert, gewaschen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Sesamöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Sojasauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Sesamsamen (geröstet)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Knoblauchzehe (gerieben)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Frühlingszwiebel (in Ringe geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Honig",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Chiliflocken",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Bok-Choy vorbereiten: Die 4 Bok-Choy in Längsrichtung halbieren, den Stiel entfernen und die Hälften trocken tupfen.",
+     "group": null
+    },
+    {
+     "text": "Bok-Choy anbraten: Den Bok-Choy in 2 EL Sesamöl von beiden Seiten goldbraun braten.",
+     "group": null
+    },
+    {
+     "text": "Sauce anrühren: 2 EL Sojasauce mit der geriebenen Knoblauchzehe, dem Honig und den Chiliflocken verrühren.",
+     "group": null
+    },
+    {
+     "text": "Bok-Choy wenden: Die Sauce über die 4 Bok-Choy gießen und alles kurz in der Pfanne wenden.",
+     "group": null
+    },
+    {
+     "text": "Bok-Choy servieren: Den Bok-Choy mit den Frühlingszwiebelringen bestreuen, die 1 TL Sesamsamen darüber streuen und warm servieren.",
+     "group": null
+    }
+   ],
+   "sides": []
+  },
+  {
+   "id": "gepickelte-gurken",
+   "title": "Gepickelte Gurken",
+   "collection": "klassiker",
+   "region": "Internationale Klassiker",
+   "category": "Beilagen & Saucen",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "gepickelte-gurken.webp",
+   "imageSource": "ai",
+   "description": "Knackige Gurkenscheiben mit Zwiebel, Dill und Senfsamen in einer klaren Essiglake.",
+   "tip": "Die Gurken erst am Vortag einschneiden, dann geben sie schneller und gleichmäßiger Essig ab.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 25 Minuten"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "vegan",
+    "beilage",
+    "zubehör",
+    "gemüse"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 500.0,
+     "unit": "g",
+     "item": "Salatgurken (in Scheiben geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Zwiebel (rot, in Ringe geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "ml",
+     "item": "Wasser",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Essig (Weißweinessig)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Zucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Senfsamen",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Dill (frisch, gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Gurken schneiden: Die 500 g Salatgurken in dünne Scheiben schneiden und die Zwiebel in feine Ringe schneiden.",
+     "group": null
+    },
+    {
+     "text": "Lake anrühren: 200 ml Wasser mit 2 EL Essig, 1 TL Zucker, 1 TL Salz und 1 TL Senfsamen verrühren.",
+     "group": null
+    },
+    {
+     "text": "Gurken einlegen: Die 500 g Gurken und die Zwiebel mit dem Dill in ein Glas geben und die Lake darübergießen.",
+     "group": null
+    },
+    {
+     "text": "Ziehen lassen: Das Glas verschlossen kühl stellen und die Gepickelten Gurken mindestens 20 Minuten ziehen lassen.",
+     "group": null
+    }
+   ],
+   "sides": []
+  },
+  {
+   "id": "cremiger-dip-aus-joghurt-und-kraeutern",
+   "title": "Cremiger Dip aus Joghurt und Kräutern",
+   "collection": "klassiker",
+   "region": "Internationale Klassiker",
+   "category": "Beilagen & Saucen",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "cremiger-dip-aus-joghurt-und-kraeutern.webp",
+   "imageSource": "ai",
+   "description": "Ein weicher Dip aus Naturjoghurt mit Dill, Petersilie, Knoblauch und etwas Zitronensaft.",
+   "tip": "Wer einen dickeren Dip mag, rührt statt Naturjoghurt einen Schuss dickes Naturjoghurt unter.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 10 Minuten"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "zubehör",
+    "snack",
+    "dip",
+    "low-carb",
+    "protein",
+    "schnell"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 250.0,
+     "unit": "g",
+     "item": "Naturjoghurt",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 10.0,
+     "unit": "g",
+     "item": "Dill (frisch, gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 10.0,
+     "unit": "g",
+     "item": "Petersilie (frisch, gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Knoblauchzehe (gerieben)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Senf",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Olivenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Zitronensaft",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Pfeffer (gemahlen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Kräuter vorbereiten: Die 10 g Dill und die 10 g Petersilie fein hacken und die Knoblauchzehe reiben.",
+     "group": null
+    },
+    {
+     "text": "Dip anrühren: 250 g Naturjoghurt mit 1 TL Senf, der geriebenen Knoblauchzehe, 1 EL Olivenöl und 1 EL Zitronensaft verrühren.",
+     "group": null
+    },
+    {
+     "text": "Dip abschmecken: Den Dip mit 1 Prise Salz und dem Pfeffer abschmecken und die Kräuter unterheben.",
+     "group": null
+    },
+    {
+     "text": "Dip servieren: Den Dip in einer kleinen Schale anrichten und mit frischem Brot oder Gemüse für 4 Portionen servieren.",
+     "group": null
+    }
+   ],
+   "sides": []
+  },
+  {
+   "id": "dip-aus-geroesteter-paprika",
+   "title": "Dip aus gerösteter Paprika",
+   "collection": "klassiker",
+   "region": "Internationale Klassiker",
+   "category": "Beilagen & Saucen",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "dip-aus-geroesteter-paprika.webp",
+   "imageSource": "ai",
+   "description": "Ein röstiger Paprikadip aus dem Backofen, cremig gerührt mit Joghurt und etwas Balsamico.",
+   "tip": "Die gerösteten Paprikastreifen in eine Schüssel legen und kurz mit Folie abdecken, dann löst sich die Haut.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 40 Minuten"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "zubehör",
+    "snack",
+    "dip",
+    "low-carb",
+    "protein",
+    "gemüse"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 300.0,
+     "unit": "g",
+     "item": "Paprika (rot, in Stücke geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "",
+     "item": "Tomaten (in Stücke geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Zwiebel (in Stücke geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Olivenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Knoblauchzehe (gerieben)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Balsamicoessig",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Paprikapulver",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 50.0,
+     "unit": "g",
+     "item": "Naturjoghurt",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 20.0,
+     "unit": "g",
+     "item": "Petersilie (frisch, gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Gemüse vorbereiten: Die 300 g Paprika, die 2 Tomaten und die Zwiebel in Stücke schneiden und in eine Schale geben.",
+     "group": null
+    },
+    {
+     "text": "Gemüse rösten: Das Gemüse mit 2 EL Olivenöl, der geriebenen Knoblauchzehe, 1 TL Paprikapulver und dem Salz vermengen und bei 200 °C etwa 30 Minuten rösten.",
+     "group": null
+    },
+    {
+     "text": "Häute abziehen: Das geröstete Gemüse aus dem Ofen nehmen, die Häute abziehen und die 300 g Paprika mit der Gabel zerdrücken.",
+     "group": null
+    },
+    {
+     "text": "Dip anrühren: Die Masse mit 1 EL Balsamicoessig und 50 g Naturjoghurt cremig rühren.",
+     "group": null
+    },
+    {
+     "text": "Dip servieren: Den Dip abschmecken, die 20 g Petersilie unterheben und in einer Schale servieren.",
+     "group": null
+    }
+   ],
+   "sides": []
+  },
+  {
+   "id": "erdnusssauce",
+   "title": "Erdnusssauce",
+   "collection": "klassiker",
+   "region": "Internationale Klassiker",
+   "category": "Beilagen & Saucen",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "erdnusssauce.webp",
+   "imageSource": "ai",
+   "description": "Eine cremige Erdnusssauce aus gerösteten Erdnüssen, Kokosmilch, Sojasauce und Limette.",
+   "tip": "Für eine dünnere Sauce rührt man nach und nach mehr Kokosmilch oder kaltes Wasser unter.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 20 Minuten"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "zubehör",
+    "snack",
+    "sauce",
+    "dip"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 150.0,
+     "unit": "g",
+     "item": "Erdnüsse (geröstet, ohne Salz)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "ml",
+     "item": "Kokosmilch",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Sojasauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Limette (Saft ausgepresst)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Honig",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Knoblauchzehe (gerieben)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Sesamöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Chiliflocken",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Erdnüsse rösten: Die 150 g Erdnüsse in einer trockenen Pfanne rösten und mit dem Sesamöl kurz mörsern.",
+     "group": null
+    },
+    {
+     "text": "Sauce anrühren: Die Erdnüsse mit 200 ml Kokosmilch, 2 EL Sojasauce, der geriebenen Knoblauchzehe und dem Honig cremig mixen.",
+     "group": null
+    },
+    {
+     "text": "Sauce abschmecken: Den Saft der Limette und die 1 TL Chiliflocken dazugeben und die Sauce mit Salz abschmecken.",
+     "group": null
+    },
+    {
+     "text": "Sauce servieren: Die Erdnusssauce in einer Schale anrichten, mit 1 Prise Chiliflocken bestreuen und mit warmem Fladenbrot servieren.",
+     "group": null
+    }
+   ],
+   "sides": []
+  },
+  {
+   "id": "kraeuterquark",
+   "title": "Kräuterquark",
+   "collection": "klassiker",
+   "region": "Internationale Klassiker",
+   "category": "Beilagen & Saucen",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "kraeuterquark.webp",
+   "imageSource": "ai",
+   "description": "Ein pikant angemachter Quark mit Schnittlauch, Dill, Frühlingszwiebeln und etwas Senf.",
+   "tip": "Quark vor dem Anrichten gut glatt rühren, dann lässt sich das Grün gleichmäßig einarbeiten.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 10 Minuten"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "zubehör",
+    "snack",
+    "dip",
+    "low-carb",
+    "protein",
+    "schnell"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 500.0,
+     "unit": "g",
+     "item": "Quark (Magerquark)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 10.0,
+     "unit": "g",
+     "item": "Dill (frisch, gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 20.0,
+     "unit": "g",
+     "item": "Schnittlauch (frisch, gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "",
+     "item": "Frühlingszwiebeln (in Ringe geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Senf",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Sonnenblumenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Essig (Weißweinessig)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Pfeffer (gemahlen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Kräuter vorbereiten: Die 10 g Dill und die 20 g Schnittlauch fein hacken und die 2 Frühlingszwiebeln in Ringe schneiden.",
+     "group": null
+    },
+    {
+     "text": "Quark anrühren: 500 g Quark mit 1 TL Senf, 2 EL Sonnenblumenöl und 1 TL Essig glatt rühren.",
+     "group": null
+    },
+    {
+     "text": "Kräuter einarbeiten: Den Dill und den Schnittlauch unterheben und die 2 Frühlingszwiebeln untermischen.",
+     "group": null
+    },
+    {
+     "text": "Abschmecken und servieren: Den 500 g Kräuterquark mit 1 Prise Salz und dem Pfeffer abschmecken und in einer Schale anrichten.",
+     "group": null
+    }
+   ],
+   "sides": []
+  },
+  {
+   "id": "mangochutney",
+   "title": "Mangochutney",
+   "collection": "klassiker",
+   "region": "Internationale Klassiker",
+   "category": "Beilagen & Saucen",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "mangochutney.webp",
+   "imageSource": "ai",
+   "description": "Süß-saures Chutney aus reifer Mango mit Zwiebel, Ingwer, Chili und etwas Zimt.",
+   "tip": "Das Chutney am Ende noch einmal aufkochen, dann dickt es besser an und hält sich länger.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 30 Minuten"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "zubehör",
+    "snack",
+    "sauce",
+    "dip",
+    "vorrat"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Mango (reif, geschält, gewürfelt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Zwiebel (rot, fein gewürfelt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "",
+     "item": "Rote Chili (in feine Ringe geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Ingwer (frisch, gerieben)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Essig (Weißweinessig)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Honig",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Zucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Senfsamen",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Zimt (gemahlen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Gemüse vorbereiten: Die Mango würfeln, die Zwiebel fein hacken und den 1 TL Ingwer fein reiben.",
+     "group": null
+    },
+    {
+     "text": "Zwiebel anbraten: Die Zwiebel und die 2 Rote Chili in einer Pfanne weich braten, bis die Zwiebel durchsichtig ist.",
+     "group": null
+    },
+    {
+     "text": "Mango kochen: Die Mango, den Ingwer, 2 EL Essig, 1 EL Honig, 2 EL Zucker, die Senfsamen und den Zimt hinzufügen.",
+     "group": null
+    },
+    {
+     "text": "Chutney einkochen: Das Chutney unter ständigem Rühren etwa 15 Minuten einkochen, bis es dickflüssig ist.",
+     "group": null
+    },
+    {
+     "text": "Chutney abschmecken: Das Mangochutney mit 1 TL Salz abschmecken, kurz abkühlen und in ein Glas füllen.",
+     "group": null
+    }
+   ],
+   "sides": []
+  },
+  {
+   "id": "salsa",
+   "title": "Salsa",
+   "collection": "klassiker",
+   "region": "Internationale Klassiker",
+   "category": "Beilagen & Saucen",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "salsa.webp",
+   "imageSource": "ai",
+   "description": "Frische Salsa aus gewürfelten Tomaten mit Zwiebel, Knoblauch, Chili und Koriander.",
+   "tip": "Die Tomaten entkernen und den Saft vor dem Schneiden entfernen, dann wird die Salsa nicht zu wässrig.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 15 Minuten"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "vegan",
+    "zubehör",
+    "snack",
+    "sauce",
+    "dip",
+    "gemüse",
+    "schnell"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 500.0,
+     "unit": "g",
+     "item": "Tomaten (in Würfel geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Zwiebel (fein gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Knoblauchzehe (gerieben)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "",
+     "item": "Rote Chili (in feine Ringe geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 10.0,
+     "unit": "g",
+     "item": "Koriander (frisch, gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Olivenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Essig (Weißweinessig)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Zucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Tomaten vorbereiten: Die 500 g Tomaten entkernen, in Würfel schneiden und den überschüssigen Saft abgießen.",
+     "group": null
+    },
+    {
+     "text": "Gemüse hacken: Die Zwiebel fein hacken, die Knoblauchzehe reiben und die 2 Rote Chili in feine Ringe schneiden.",
+     "group": null
+    },
+    {
+     "text": "Salsa mischen: Alles mit 1 EL Olivenöl, 1 EL Essig, 1 TL Zucker und dem Salz vermengen.",
+     "group": null
+    },
+    {
+     "text": "Salsa servieren: Die 10 g Koriander unterheben und die Salsa in einer Schale anrichten.",
+     "group": null
+    }
+   ],
+   "sides": []
+  },
+  {
+   "id": "guacamole",
+   "title": "Guacamole",
+   "collection": "klassiker",
+   "region": "Internationale Klassiker",
+   "category": "Beilagen & Saucen",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "guacamole.webp",
+   "imageSource": "ai",
+   "description": "Cremige Guacamole aus reifen Avocados mit Tomate, Zwiebel, Limette und etwas Chili.",
+   "tip": "Eine Avocado mit etwas Kern und etwas unreife Avocado unterarbeiten, das bindet die Sauce besser.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 12 Minuten"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "vegan",
+    "zubehör",
+    "snack",
+    "dip",
+    "low-carb",
+    "gemüse",
+    "schnell"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 2.0,
+     "unit": "",
+     "item": "Avocado (reif, halbiert)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Tomate (in Würfel geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Zwiebel (rot, fein gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Limette (Saft ausgepresst)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Knoblauchzehe (gerieben)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 10.0,
+     "unit": "g",
+     "item": "Koriander (frisch, gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Chiliflocken",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Avocados vorbereiten: Die 2 Avocados halbieren, entkernen und das Fruchtfleisch mit einer Gabel zerdrücken.",
+     "group": null
+    },
+    {
+     "text": "Gemüse schneiden: Die Tomate würfeln, die Zwiebel fein hacken und die 10 g Koriander hacken.",
+     "group": null
+    },
+    {
+     "text": "Avocado anrühren: Den Limettensaft, die geriebene Knoblauchzehe, 1 TL Chiliflocken und das Salz zur Avocado geben.",
+     "group": null
+    },
+    {
+     "text": "Guacamole servieren: Die Tomate und den Koriander unterheben, mit 1 Prise Salz abschmecken und in einer Schale servieren.",
+     "group": null
+    }
+   ],
+   "sides": []
+  },
+  {
+   "id": "krustige-bratkartoffeln",
+   "title": "Krustige Bratkartoffeln",
+   "collection": "klassiker",
+   "region": "Internationale Klassiker",
+   "category": "Beilagen & Saucen",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "krustige-bratkartoffeln.webp",
+   "imageSource": "ai",
+   "description": "Halbierte Kartoffeln, die in der Pfanne goldbraun und kross gebraten werden.",
+   "tip": "Die Kartoffeln vor dem Braten gut abtrocknen, dann bekommen sie eine knusprige Kruste.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 35 Minuten"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "beilage",
+    "zubehör"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 800.0,
+     "unit": "g",
+     "item": "Kartoffeln (festkochend, gewaschen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 4.0,
+     "unit": "EL",
+     "item": "Sonnenblumenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 50.0,
+     "unit": "g",
+     "item": "Butter",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 0.5,
+     "unit": "TL",
+     "item": "Pfeffer (frisch gemahlen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Paprikapulver (edelsüß)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Kartoffeln vorbereiten: Die 800 g Kartoffeln waschen, halbieren und mit 1 TL Salz in eine Schale legen.",
+     "group": null
+    },
+    {
+     "text": "Kartoffeln kochen: Die Kartoffeln in Wasser zum Kochen bringen und 15 Minuten garen.",
+     "group": null
+    },
+    {
+     "text": "Kartoffeln braten: Die abgegossenen Kartoffeln mit 4 EL Sonnenblumenöl in einer beschwerten Pfanne anbraten.",
+     "group": null
+    },
+    {
+     "text": "Knusprig braten: Die 50 g Butter in Stückchen zugeben und die Kartoffeln von allen Seiten goldbraun braten.",
+     "group": null
+    },
+    {
+     "text": "Würzen und servieren: Die Bratkartoffeln mit 0.5 TL Pfeffer und 1 TL Paprikapulver abschmecken und heiß servieren.",
+     "group": null
+    }
+   ],
+   "sides": []
+  },
+  {
+   "id": "bratkartoffeln-mit-rosmarin",
+   "title": "Bratkartoffeln mit Rosmarin",
+   "collection": "klassiker",
+   "region": "Internationale Klassiker",
+   "category": "Beilagen & Saucen",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "bratkartoffeln-mit-rosmarin.webp",
+   "imageSource": "ai",
+   "description": "Scheibenkartoffeln, die zusammen mit frischem Rosmarin und Knoblauch knusprig gebraten werden.",
+   "tip": "Den Rosmarin erst in den letzten Minuten hinzufügen, damit die Nadeln nicht verbrennen.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 30 Minuten"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "vegan",
+    "beilage",
+    "zubehör"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 800.0,
+     "unit": "g",
+     "item": "Kartoffeln (festkochend, gewaschen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "EL",
+     "item": "Sonnenblumenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Rosmarin (frisch, Nadeln)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Stück",
+     "item": "Knoblauchzehe (zerdrückt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 0.5,
+     "unit": "TL",
+     "item": "Pfeffer (frisch gemahlen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Kartoffeln vorbereiten: Die 800 g Kartoffeln waschen, in fingerdicke Scheiben schneiden und mit 1 TL Salz bestreuen.",
+     "group": null
+    },
+    {
+     "text": "Kartoffeln braten: Die Kartoffeln in 3 EL Sonnenblumenöl bei mittlerer Hitze beidseitig goldbraun braten.",
+     "group": null
+    },
+    {
+     "text": "Rosmarin anbraten: Die 2 EL Rosmarin und die 1 Knoblauchzehe in den letzten Minuten dazugeben und knusprig braten.",
+     "group": null
+    },
+    {
+     "text": "Würzen und servieren: Die Bratkartoffeln mit 0.5 TL Pfeffer abschmecken und warm servieren.",
+     "group": null
+    }
+   ],
+   "sides": []
+  },
+  {
+   "id": "kraeuter-kartoffeln-aus-dem-ofen",
+   "title": "Kräuter-Kartoffeln aus dem Ofen",
+   "collection": "klassiker",
+   "region": "Internationale Klassiker",
+   "category": "Beilagen & Saucen",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "kraeuter-kartoffeln-aus-dem-ofen.webp",
+   "imageSource": "ai",
+   "description": "Halbierte Kartoffeln, die mit Rosmarin, Thymian und Knoblauch im Ofen goldbraun werden.",
+   "tip": "Die Kartoffeln vor dem Backen gut in Öl wenden, dann bekommen sie rundum eine knusprige Oberfläche.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 55 Minuten"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "vegan",
+    "beilage",
+    "zubehör"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 1000.0,
+     "unit": "g",
+     "item": "Kartoffeln (festkochend, gewaschen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "EL",
+     "item": "Olivenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Rosmarin (frisch)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Thymian (frisch)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Stück",
+     "item": "Knoblauchzehe (zerdrückt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Pfeffer (frisch gemahlen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Kartoffeln vorbereiten: Die 1000 g Kartoffeln waschen, halbieren und mit 3 EL Olivenöl bestreichen.",
+     "group": null
+    },
+    {
+     "text": "Kartoffeln würzen: Die Kartoffeln mit 1 TL Salz, 1 TL Pfeffer, 2 EL Rosmarin, 2 EL Thymian und 1 Knoblauchzehe kräftig mischen.",
+     "group": null
+    },
+    {
+     "text": "Kartoffeln backen: Die Kartoffeln auf ein Blech legen und bei 200 Grad etwa 45 Minuten backen.",
+     "group": null
+    },
+    {
+     "text": "Kartoffeln wenden: Die Kartoffeln nach der Hälfte der Backzeit wenden, damit sie überall knusprig werden.",
+     "group": null
+    },
+    {
+     "text": "Fertig servieren: Die Kräuter-Kartoffeln aus dem Ofen warm zu Fleisch oder Salat servieren.",
+     "group": null
+    }
+   ],
+   "sides": []
+  },
+  {
+   "id": "gebratene-suesskartoffelstreifen",
+   "title": "Gebratene Süßkartoffelstreifen",
+   "collection": "klassiker",
+   "region": "Internationale Klassiker",
+   "category": "Beilagen & Saucen",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "gebratene-suesskartoffelstreifen.webp",
+   "imageSource": "ai",
+   "description": "Süßkartoffelstreifen, die gewürzt in der Pfanne knusprig karamellisiert werden.",
+   "tip": "Den Honig erst spät zugeben, sonst verbrennt er, bevor die Streifen innen weich sind.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 25 Minuten"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "vegan",
+    "beilage",
+    "zubehör",
+    "snack",
+    "gemüse"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 800.0,
+     "unit": "g",
+     "item": "Süßkartoffeln (geschält)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 4.0,
+     "unit": "EL",
+     "item": "Sonnenblumenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Paprikapulver (edelsüß)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 0.5,
+     "unit": "TL",
+     "item": "Cayennepfeffer",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Knoblauchpulver",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Agavensirup",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Süßkartoffeln schneiden: Die 800 g Süßkartoffeln schälen und in fingerdicke Streifen schneiden.",
+     "group": null
+    },
+    {
+     "text": "Streifen wenden: Die Streifen in einer Schale mit 1 EL Paprikapulver, 1 TL Salz, 0.5 TL Cayennepfeffer und 1 TL Knoblauchpulver wenden.",
+     "group": null
+    },
+    {
+     "text": "Süßkartoffeln braten: Die Streifen in 4 EL Sonnenblumenöl bei mittlerer Hitze 12 Minuten braten.",
+     "group": null
+    },
+    {
+     "text": "Sirup karamellisieren: Die 1 EL Agavensirup über die Streifen geben und weitere 5 Minuten knusprig braten.",
+     "group": null
+    },
+    {
+     "text": "Fertig servieren: Die gebratenen Streifen heiß als Beilage oder Snack servieren.",
+     "group": null
+    }
+   ],
+   "sides": []
+  },
+  {
+   "id": "jasminreis",
+   "title": "Jasminreis",
+   "collection": "klassiker",
+   "region": "Internationale Klassiker",
+   "category": "Beilagen & Saucen",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "jasminreis.webp",
+   "imageSource": "ai",
+   "description": "Locker gekochter Jasminreis mit leicht buttrigem Geschmack, der zu Fleisch und Currys passt.",
+   "tip": "Den Reis nach dem Kochen 5 Minuten ziehen lassen, dann wird er schön flockig.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 25 Minuten"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "beilage",
+    "zubehör",
+    "schnell"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 300.0,
+     "unit": "g",
+     "item": "Jasminreis",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 600.0,
+     "unit": "ml",
+     "item": "Wasser (kochend)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 0.5,
+     "unit": "TL",
+     "item": "Pfeffer (weiß)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Sonnenblumenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 30.0,
+     "unit": "g",
+     "item": "Butter",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Reis waschen: Den 300 g Jasminreis in kaltem Wasser mehrmals waschen, bis das Wasser klar bleibt.",
+     "group": null
+    },
+    {
+     "text": "Reis ansetzen: Den Reis mit 600 ml kochendem Wasser, 1 TL Salz und 0.5 TL Pfeffer in einen Topf geben.",
+     "group": null
+    },
+    {
+     "text": "Reis garen: Den Reis bei kleiner Hitze 12 Minuten kochen und dann 5 Minuten ohne Hitze ziehen lassen.",
+     "group": null
+    },
+    {
+     "text": "Reis auflockern: Den Reis mit 1 EL Sonnenblumenöl und 30 g Butter auflockern und mit einer Gabel locker rühren.",
+     "group": null
+    },
+    {
+     "text": "Fertig servieren: Den Jasminreis warm als Beilage servieren.",
+     "group": null
+    }
+   ],
+   "sides": []
+  },
+  {
+   "id": "basmati-reis",
+   "title": "Basmati-Reis",
+   "collection": "klassiker",
+   "region": "Internationale Klassiker",
+   "category": "Beilagen & Saucen",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "basmati-reis.webp",
+   "imageSource": "ai",
+   "description": "Duftender Basmati-Reis mit Kreuzkümmel, der langkornig und locker gegart wird.",
+   "tip": "Das Wasser vor dem Kochen abgießen, damit der Reis körnig bleibt und nicht zu Brei wird.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 25 Minuten"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "vegan",
+    "beilage",
+    "zubehör",
+    "schnell"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 300.0,
+     "unit": "g",
+     "item": "Basmati-Reis",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 600.0,
+     "unit": "ml",
+     "item": "Wasser (kochend)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Sonnenblumenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Kreuzkümmel (ganz)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Stück",
+     "item": "Lorbeerblatt",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Reis waschen: Den 300 g Basmati-Reis in kaltem Wasser wenden und das Wasser abgießen.",
+     "group": null
+    },
+    {
+     "text": "Reis ansetzen: Den Reis mit 600 ml kochendem Wasser, 1 TL Salz, 1 EL Sonnenblumenöl, 1 TL Kreuzkümmel und 1 Lorbeerblatt in einen Topf geben.",
+     "group": null
+    },
+    {
+     "text": "Reis garen: Den Reis 12 Minuten bei kleiner Hitze kochen und dann 5 Minuten ohne Hitze ziehen lassen.",
+     "group": null
+    },
+    {
+     "text": "Reis auflockern: Das Lorbeerblatt entfernen und den Reis mit einer Gabel locker auflockern.",
+     "group": null
+    },
+    {
+     "text": "Fertig servieren: Den Basmati-Reis warm als Beilage servieren.",
+     "group": null
+    }
+   ],
+   "sides": []
+  },
+  {
+   "id": "geroestetes-brot-mit-kraeutern",
+   "title": "Geröstetes Brot mit Kräutern",
+   "collection": "klassiker",
+   "region": "Internationale Klassiker",
+   "category": "Beilagen & Saucen",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "geroestetes-brot-mit-kraeutern.webp",
+   "imageSource": "ai",
+   "description": "Knusprig geröstete Brotstreifen mit Kräuteröl und geriebenem Parmesan.",
+   "tip": "Die Streifen nicht zu lange rösten, sonst werden sie hart statt kräftig.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 20 Minuten"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "zubehör",
+    "snack",
+    "backen"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 4.0,
+     "unit": "Stück",
+     "item": "Brot (Ciabatta, ohne Belag)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Olivenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Rosmarin (frisch)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Thymian (frisch)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Knoblauchgranulat",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Parmesan (gerieben)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Brot schneiden: Die 4 Scheiben Ciabatta in 2 cm breite Streifen schneiden.",
+     "group": null
+    },
+    {
+     "text": "Kräuteröl anrühren: Die 2 EL Olivenöl mit 1 EL Rosmarin, 1 EL Thymian, 1 TL Knoblauchgranulat und 1 TL Salz verrühren.",
+     "group": null
+    },
+    {
+     "text": "Brot wenden: Die Streifen mit der Mischung wenden und auf einem Backblech verteilen.",
+     "group": null
+    },
+    {
+     "text": "Brot rösten: Die Streifen bei 200 Grad 10 Minuten rösten, bis sie goldbraun und knusprig sind.",
+     "group": null
+    },
+    {
+     "text": "Fertig servieren: Das geröstete Brot mit 2 EL Parmesan bestreuen und heiß servieren.",
+     "group": null
+    }
+   ],
+   "sides": []
+  },
+  {
+   "id": "fladenbrot-aus-dem-ofen",
+   "title": "Fladenbrot aus dem Ofen",
+   "collection": "klassiker",
+   "region": "Internationale Klassiker",
+   "category": "Beilagen & Saucen",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "fladenbrot-aus-dem-ofen.webp",
+   "imageSource": "ai",
+   "description": "Weicher Hefeteig, der flach ausgezogen im Ofen zu knusprigem Fladenbrot wird.",
+   "tip": "Den Teig gut gehen lassen und erst dann ausziehen, sonst bleibt das Fladenbrot dick und fest.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 90 Minuten"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "vegan",
+    "beilage",
+    "zubehör",
+    "backen"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 500.0,
+     "unit": "g",
+     "item": "Weizenmehl (Type 550)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Trockenhefe",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 300.0,
+     "unit": "ml",
+     "item": "Wasser (lauwarm)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Olivenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Sesam (geröstet)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Teig ansetzen: 500 g Weizenmehl mit 1 TL Trockenhefe, 1 TL Salz und 300 ml lauwarmem Wasser zu einem weichen Teig verkneten.",
+     "group": null
+    },
+    {
+     "text": "Teig gehen lassen: Den Teig abgedeckt 60 Minuten gehen lassen und danach kurz durchkneten.",
+     "group": null
+    },
+    {
+     "text": "Fladen formen: Den Teig teilen, zu runden Fladen flach ausziehen und mit 2 EL Olivenöl bestreichen.",
+     "group": null
+    },
+    {
+     "text": "Fladen backen: Die Fladen bei 250 Grad 8 bis 10 Minuten backen, bis sie goldbraun und knusprig sind.",
+     "group": null
+    },
+    {
+     "text": "Sesam streuen: Die fertigen Fladen mit 1 EL Sesam bestreuen und warm servieren.",
+     "group": null
+    }
+   ],
+   "sides": []
+  },
+  {
+   "id": "pommes-frites",
+   "title": "Pommes frites",
+   "collection": "klassiker",
+   "region": "Internationale Klassiker",
+   "category": "Beilagen & Saucen",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "pommes-frites.webp",
+   "imageSource": "ai",
+   "description": "Knusprig gebratene Kartoffelstreifen mit Essigwürzung und Ketchup.",
+   "tip": "Die Streifen nach dem Vorkochen gründlich abtrocknen, nur dann werden sie richtig knusprig.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 45 Minuten"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "vegan",
+    "beilage",
+    "zubehör",
+    "snack",
+    "gemüse"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 1.0,
+     "unit": "kg",
+     "item": "Kartoffeln (festkochend, geschält)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Essig",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "EL",
+     "item": "Sonnenblumenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Paprikapulver (edelsüß)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Tomatenketchup",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Kartoffeln vorbereiten: Die 1 kg Kartoffeln schälen und in 1 cm breite Streifen schneiden.",
+     "group": null
+    },
+    {
+     "text": "Streifen wenden: Die Streifen mit 2 EL Essig, 1 TL Salz und 1 TL Paprikapulver wenden und 30 Minuten ziehen lassen.",
+     "group": null
+    },
+    {
+     "text": "Pommes vorkochen: Die Streifen in kaltes Wasser legen, das Wasser wechseln und die Streifen 5 Minuten vorkochen.",
+     "group": null
+    },
+    {
+     "text": "Pommes braten: Die gut abgetrockneten Pommes in 3 EL Sonnenblumenöl etwa 8 Minuten goldbraun braten.",
+     "group": null
+    },
+    {
+     "text": "Pommes servieren: Die Pommes mit 1 EL Tomatenketchup und etwas Salz servieren.",
+     "group": null
+    }
+   ],
+   "sides": []
+  },
+  {
+   "id": "zitronen-sauce-mit-dill",
+   "title": "Zitronen-Sauce mit Dill",
+   "collection": "klassiker",
+   "region": "Internationale Klassiker",
+   "category": "Beilagen & Saucen",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "zitronen-sauce-mit-dill.webp",
+   "imageSource": "ai",
+   "description": "Frische Joghurtsauce mit Zitrone, Dill und Senf, die kalt zu Fleisch oder Gemüse serviert wird.",
+   "tip": "Die Sauce erst kurz vor dem Servieren anrühren, dann bleibt der Dill frisch und grün.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 10 Minuten"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "zubehör",
+    "sauce",
+    "dip",
+    "protein",
+    "schnell"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 200.0,
+     "unit": "g",
+     "item": "Joghurt (natur)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Stück",
+     "item": "Zitrone (unbehandelt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Dill (frisch, gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Senf (mittelscharf)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Honig",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Pfeffer (frisch gemahlen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Zitrone vorbereiten: Die Zitrone auspressen und den Saft sowie den Abrieb einer halben Zitrone abnehmen.",
+     "group": null
+    },
+    {
+     "text": "Sauce anrühren: 200 g Joghurt mit 1 TL Senf, 1 TL Honig, 1 Prise Salz und 1 Prise Pfeffer verrühren.",
+     "group": null
+    },
+    {
+     "text": "Dill unterheben: Den 2 EL Dill und den Zitronensaft unter den Joghurt heben.",
+     "group": null
+    },
+    {
+     "text": "Sauce abschmecken: Den Zitronenabrieb dazugeben, die Sauce abschmecken und bis zum Servieren kalt stellen.",
+     "group": null
+    }
+   ],
+   "sides": []
+  },
+  {
+   "id": "suess-saure-chilisauce",
+   "title": "Süß-saure Chilisauce",
+   "collection": "klassiker",
+   "region": "Internationale Klassiker",
+   "category": "Beilagen & Saucen",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "suess-saure-chilisauce.webp",
+   "imageSource": "ai",
+   "description": "Eingekochte Tomaten mit Essig, Zucker und Chili, die süß-sauer scharf schmeckt.",
+   "tip": "Den Zucker erst am Ende zugeben, dann lässt sich die Süße genau nachjustieren.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 25 Minuten"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "vegan",
+    "zubehör",
+    "sauce",
+    "dip",
+    "schnell"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 200.0,
+     "unit": "g",
+     "item": "Tomaten (frisch, gestückelt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Stück",
+     "item": "Zwiebel (fein gewürfelt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "ml",
+     "item": "Tomatenpassata",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Essig",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Zucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Chiliflocken",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Zwiebel anbraten: Die 1 Zwiebel in etwas Öl weich anbraten und leicht goldbraun färben.",
+     "group": null
+    },
+    {
+     "text": "Tomaten garen: Die 200 g Tomaten, das Tomatenpassata und die 1 TL Chiliflocken dazugeben und 10 Minuten einkochen.",
+     "group": null
+    },
+    {
+     "text": "Sauce würzen: Die Sauce mit 1 EL Essig, 1 EL Zucker und 1 TL Salz abschmecken.",
+     "group": null
+    },
+    {
+     "text": "Sauce abkühlen: Die Chilisauce etwas abkühlen lassen und kalt zu Grillfleisch oder Käse servieren.",
+     "group": null
+    }
+   ],
+   "sides": []
+  },
+  {
+   "id": "vanillesauce-aus-dem-topf",
+   "title": "Vanillesauce aus dem Topf",
+   "collection": "klassiker",
+   "region": "Internationale Klassiker",
+   "category": "Beilagen & Saucen",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "vanillesauce-aus-dem-topf.webp",
+   "imageSource": "ai",
+   "description": "Cremige Vanillesauce aus Milch, Eigelb und Vanille, warm zu Desserts serviert.",
+   "tip": "Die Eigelbmasse langsam in die heiße Milch einrühren, sonst gerinnen sie zu Eierspeis.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 20 Minuten"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "zubehör",
+    "sauce",
+    "protein"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 500.0,
+     "unit": "ml",
+     "item": "Milch",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Stück",
+     "item": "Vanilleschote (aufgeschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "Stück",
+     "item": "Eigelb",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 80.0,
+     "unit": "g",
+     "item": "Zucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 30.0,
+     "unit": "g",
+     "item": "Butter",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Milch erhitzen: Die 500 ml Milch mit der Vanilleschote und 30 g Butter bei kleiner Hitze erwärmen.",
+     "group": null
+    },
+    {
+     "text": "Eigelb verrühren: Die 3 Eigelb mit 80 g Zucker und 1 Prise Salz dickcremig schlagen.",
+     "group": null
+    },
+    {
+     "text": "Sauce anrühren: Die Eigelbmasse in die warme Milch unter ständigem Rühren einrühren.",
+     "group": null
+    },
+    {
+     "text": "Sauce garen: Die Vanillesauce bei niedriger Hitze 5 bis 8 Minuten cremig rühren, bis sie dickflüssig ist.",
+     "group": null
+    },
+    {
+     "text": "Sauce servieren: Die Vanillesauce vom Herd nehmen und warm zu Desserts servieren.",
+     "group": null
+    }
+   ],
+   "sides": []
+  },
+  {
+   "id": "kraeuteroel",
+   "title": "Kräuteröl",
+   "collection": "klassiker",
+   "region": "Internationale Klassiker",
+   "category": "Beilagen & Saucen",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "kraeuteroel.webp",
+   "imageSource": "ai",
+   "description": "Frische Kräuter in Sonnenblumenöl, die als Dip oder Marinade verwendet werden.",
+   "tip": "Das Öl vor jeder Verwendung aufschütteln, damit sich die Kräuter wieder gleichmäßig verteilen.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 15 Minuten"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "vegan",
+    "zubehör",
+    "sauce",
+    "dip",
+    "low-carb"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 150.0,
+     "unit": "ml",
+     "item": "Sonnenblumenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Petersilie (frisch, gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Basilikum (frisch)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Rosmarin (frisch)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Knoblauchgranulat",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 0.5,
+     "unit": "TL",
+     "item": "Chiliflocken",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Kräuter vorbereiten: Die 2 EL Petersilie und den 1 EL Basilikum fein hacken und die 1 EL Rosmarin zupfen.",
+     "group": null
+    },
+    {
+     "text": "Öl ansetzen: Die Kräuter mit 150 ml Sonnenblumenöl, 1 TL Knoblauchgranulat und 0.5 TL Chiliflocken in einer Flasche ansetzen.",
+     "group": null
+    },
+    {
+     "text": "Öl ziehen lassen: Die verschlossene Flasche 4 Stunden bei Zimmertemperatur stehen lassen.",
+     "group": null
+    },
+    {
+     "text": "Öl abschmecken: Das Kräuteröl mit 1 TL Salz abschmecken und vor dem Gebrauch gut schütteln.",
+     "group": null
+    }
+   ],
+   "sides": []
+  },
+  {
+   "id": "sangria-mit-zitronen",
+   "title": "Sangria mit Zitronen",
+   "collection": "klassiker",
+   "region": "Internationale Klassiker",
+   "category": "Beilagen & Saucen",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "sangria-mit-zitronen.webp",
+   "imageSource": "ai",
+   "description": "Rotwein mit Zitrone, Orange und Honig, der als erfrischende Bowle serviert wird.",
+   "tip": "Die Sangria mindestens eine Stunde kalt stellen, dann ziehen die Früchte das Aroma gut an.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 15 Minuten"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "zubehör",
+    "glas"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 750.0,
+     "unit": "ml",
+     "item": "Rotwein (trocken)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "ml",
+     "item": "Orangensaft (frisch gepresst)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "ml",
+     "item": "Zitronensaft (frisch gepresst)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Stück",
+     "item": "Zitrone (in Scheiben)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 250.0,
+     "unit": "g",
+     "item": "Orangen (in Spitzen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Honig",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Zimt (gemahlen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Früchte vorbereiten: Die Zitrone in Scheiben und die Orangen in Spitzen schneiden.",
+     "group": null
+    },
+    {
+     "text": "Getränke mischen: Den Rotwein mit dem Orangensaft, dem Zitronensaft und 2 EL Honig verrühren.",
+     "group": null
+    },
+    {
+     "text": "Sangria ansetzen: Die Früchte, den 1 TL Zimt und die Mischung in ein großes Glas geben und kalt stellen.",
+     "group": null
+    },
+    {
+     "text": "Sangria servieren: Die Sangria vor dem Servieren gut umrühren und mit Eiswürfeln auffüllen.",
+     "group": null
+    }
+   ],
+   "sides": []
+  },
+  {
+   "id": "kraeuterbutter",
+   "title": "Kräuterbutter",
+   "collection": "klassiker",
+   "region": "Internationale Klassiker",
+   "category": "Beilagen & Saucen",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "kraeuterbutter.webp",
+   "imageSource": "ai",
+   "description": "Cremige Butter mit Petersilie, Schnittlauch und Zitrone, die kalt aufgeschnitten wird.",
+   "tip": "Die Butter kalt schlagen, dann bleibt sie cremig und läuft beim Servieren nicht aus.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 15 Minuten"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "beilage",
+    "zubehör",
+    "dip",
+    "low-carb"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 150.0,
+     "unit": "g",
+     "item": "Butter (weich)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Petersilie (frisch, gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Schnittlauch (frisch, geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Zitronensaft (frisch)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Senf",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Pfeffer (frisch gemahlen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Kräuter vorbereiten: Die Petersilie fein hacken und den Schnittlauch in feine Ringe schneiden.",
+     "group": null
+    },
+    {
+     "text": "Butter schlagen: Die 150 g weiche Butter mit 1 TL Senf, 1 Prise Salz und 1 Prise Pfeffer cremig schlagen.",
+     "group": null
+    },
+    {
+     "text": "Kräuter einrühren: Den 1 TL Zitronensaft, die Petersilie und den Schnittlauch in die Butter einrühren.",
+     "group": null
+    },
+    {
+     "text": "Butter kühlen: Die KräuterButter auf ein Backpapier legen, zu einer Rolle wickeln und 1 Stunde kühlen.",
+     "group": null
+    },
+    {
+     "text": "Butter servieren: Die KräuterButter in Scheiben schneiden und zu Grillkartoffeln oder Brot servieren.",
+     "group": null
+    }
+   ],
+   "sides": []
+  },
+  {
+   "id": "beef-tartar-klassisch",
+   "title": "Beef Tartar Klassisch",
+   "collection": "europa",
+   "region": "Europa",
+   "category": "Tapas",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "beef-tartar-klassisch.webp",
+   "imageSource": "ai",
+   "description": "Feines, sehr frisches Rinderhack mit Eigelb, Kapern, Zwiebeln und einer Sauce aus Senf, Essig und Olivenöl.",
+   "tip": "Das Hack gut kalt halten und erst kurz vor dem Servieren abschmecken, dann bleibt es sauer und fein.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 45 Minuten"
+    }
+   ],
+   "tags": [
+    "low-carb",
+    "protein",
+    "schnell"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 400.0,
+     "unit": "g",
+     "item": "Rinderhack (sehr frisch, vom Metzger)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "Stück",
+     "item": "Eigelb (frisch)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Kapern (gespült, fein gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Stück",
+     "item": "Zwiebel (rot, fein gewürfelt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "Stück",
+     "item": "Cornichons (klein, gewürfelt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Senf (mittelscharf)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Weißweinessig",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 4.0,
+     "unit": "EL",
+     "item": "Olivenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Salz (fein)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Pfeffer (gemahlen, frisch aufgemahlen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Hack kühlen: Die 400 g Rinderhack 30 Minuten kalt stellen und in eine Schale geben.",
+     "group": null
+    },
+    {
+     "text": "Gemüse schnippeln: 1 Stück Zwiebel und 2 Stück Cornichons fein würfeln sowie 1 EL Kapern hacken.",
+     "group": null
+    },
+    {
+     "text": "Dotter abtrennen: 2 Stück Eigelb von den Eiweißen trennen und in einer Schüssel anrühren.",
+     "group": null
+    },
+    {
+     "text": "Sauce anrühren: Die 2 Stück Eigelb mit 1 TL Senf, 1 EL Weißweinessig, 4 EL Olivenöl, 1 TL Salz und 1 TL Pfeffer glatt verrühren.",
+     "group": null
+    },
+    {
+     "text": "Würzen und mixen: Das Rinderhack mit der Sauce, der Zwiebel und 1 TL Pfeffer abschmecken und gründlich unterheben.",
+     "group": null
+    },
+    {
+     "text": "Anrichten und servieren: Das Rinderhack in dekorative Schalen verteilen, die 2 Stück Cornichons und 1 EL Kapern darüber streuen und sofort servieren.",
+     "group": null
+    }
+   ],
+   "sides": [
+    {
+     "label": "Dazu passt",
+     "items": [
+      "Geröstetes Brot mit Kräutern"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "beef-tartar-mit-avocado",
+   "title": "Beef Tartar mit Avocado",
+   "collection": "europa",
+   "region": "Europa",
+   "category": "Tapas",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "beef-tartar-mit-avocado.webp",
+   "imageSource": "ai",
+   "description": "Rinderhack mit gewürfeltem Avocado, Limette, frischer Schalotte und Koriander als cremige Tapas.",
+   "tip": "Die Avocado erst unmittelbar vor dem Anrichten würfeln, damit sie Farbe und Struktur behält.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 30 Minuten"
+    }
+   ],
+   "tags": [
+    "low-carb",
+    "protein",
+    "gemüse",
+    "schnell"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 400.0,
+     "unit": "g",
+     "item": "Rinderhack (sehr frisch, vom Metzger)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Stück",
+     "item": "Avocado (reif, entkernt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Stück",
+     "item": "Limette (ungespritzt, Saft ausgepresst)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 10.0,
+     "unit": "g",
+     "item": "Koriander (frisch, Blätter gerupft)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Stück",
+     "item": "Schalotte (rot, fein gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Stück",
+     "item": "Chili (rot, entkernt, fein gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Olivenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Senf (mild)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Salz (fein)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Pfeffer (gemahlen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Hack kühlen: Die 400 g Rinderhack 30 Minuten kalt stellen und mit 1 TL Salz und 1 TL Pfeffer abschmecken.",
+     "group": null
+    },
+    {
+     "text": "Avocado würfeln: 1 Stück Avocado entkernen und in kleine, gleichmäßige Würfel schneiden.",
+     "group": null
+    },
+    {
+     "text": "Gemüse hacken: 1 Stück Schalotte fein hacken, 1 Stück Chili entkernen und die 10 g Koriander grob schneiden.",
+     "group": null
+    },
+    {
+     "text": "Sauce anrühren: Den Saft der 1 Stück Limette mit 2 EL Olivenöl, 1 TL Senf und 1 TL Pfeffer verrühren.",
+     "group": null
+    },
+    {
+     "text": "Anrichten und servieren: Die 400 g Rinderhack mit der Sauce, den Würfeln der 1 Stück Avocado, der Schalotte, dem Chili und dem Koriander locker mischen und kalt servieren.",
+     "group": null
+    }
+   ],
+   "sides": [
+    {
+     "label": "Dazu passt",
+     "items": [
+      "Geröstetes Brot mit Kräutern"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "beef-tartar-mit-parmesan-und-rucola",
+   "title": "Beef Tartar mit Parmesan und Rucola",
+   "collection": "europa",
+   "region": "Europa",
+   "category": "Tapas",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "beef-tartar-mit-parmesan-und-rucola.webp",
+   "imageSource": "ai",
+   "description": "Rinderhack mit geriebenem Parmesan, gehacktem Rucola und einer scharfen Zitronen-Senf-Sauce.",
+   "tip": "Den Rucola erst nach dem Abschmecken unterheben, damit er knackig bleibt und nicht zu schnell welkt.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 30 Minuten"
+    }
+   ],
+   "tags": [
+    "low-carb",
+    "protein",
+    "schnell"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 400.0,
+     "unit": "g",
+     "item": "Rinderhack (sehr frisch, vom Metzger)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 40.0,
+     "unit": "g",
+     "item": "Parmesan (gerieben)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 60.0,
+     "unit": "g",
+     "item": "Rucola (gewaschen, grob gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 10.0,
+     "unit": "g",
+     "item": "Basilikum (frisch, gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Stück",
+     "item": "Zitrone (unbehandelt, Saft ausgepresst)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "EL",
+     "item": "Olivenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Senf (mittelscharf)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Stück",
+     "item": "Knoblauch (zehe, fein gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Salz (fein)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Pfeffer (gemahlen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Hack kühlen: Die 400 g Rinderhack 30 Minuten kalt stellen und mit 1 TL Salz abschmecken.",
+     "group": null
+    },
+    {
+     "text": "Zitrone auspressen: 1 Stück Zitrone halbieren und den Saft auspressen.",
+     "group": null
+    },
+    {
+     "text": "Dressing anrühren: Den Saft der 1 Stück Zitrone mit 3 EL Olivenöl, 1 TL Senf und 1 TL Pfeffer verrühren und 1 Stück Knoblauch fein dazugeben.",
+     "group": null
+    },
+    {
+     "text": "Kräuter hacken: Die 60 g Rucola waschen, trocken schleudern und grob hacken, dann mit 10 g Basilikum mischen.",
+     "group": null
+    },
+    {
+     "text": "Anrichten und servieren: Das Rinderhack mit dem Dressing abschmecken, auf Teller verteilen, mit 60 g Rucola und 40 g Parmesan bestreuen und servieren.",
+     "group": null
+    }
+   ],
+   "sides": [
+    {
+     "label": "Dazu passt",
+     "items": [
+      "Geröstetes Brot mit Kräutern"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "beef-tartar-mit-grillgemuese",
+   "title": "Beef Tartar mit Grillgemüse",
+   "collection": "europa",
+   "region": "Europa",
+   "category": "Tapas",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "beef-tartar-mit-grillgemuese.webp",
+   "imageSource": "ai",
+   "description": "Rinderhack auf gegrillter Paprika, Zucchini und Aubergine mit gerösteten Pinienkernen und frischen Kräutern.",
+   "tip": "Das Gemüse kräftig anrösten, damit es Röstaromen bekommt und dem Tartar nicht zu weich wird.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 40 Minuten"
+    }
+   ],
+   "tags": [
+    "grill",
+    "pfanne",
+    "low-carb",
+    "protein",
+    "gemüse"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 400.0,
+     "unit": "g",
+     "item": "Rinderhack (sehr frisch, vom Metzger)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Stück",
+     "item": "Paprika (rot, in Streifen geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Stück",
+     "item": "Zucchini (in Scheiben geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Stück",
+     "item": "Aubergine (in Scheiben geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 20.0,
+     "unit": "g",
+     "item": "Pinienkerne (geröstet)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Rosmarin (frisch, Nadeln abgezupft)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Thymian (frisch, Blättchen abgezupft)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Olivenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Stück",
+     "item": "Zitrone (Saft ausgepresst)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Salz (fein)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Pfeffer (gemahlen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Hack kühlen: Die 400 g Rinderhack 30 Minuten kalt stellen und mit 1 TL Salz und 1 TL Pfeffer abschmecken.",
+     "group": null
+    },
+    {
+     "text": "Gemüse schneiden: 1 Stück Paprika in Streifen sowie 1 Stück Zucchini und 1 Stück Aubergine in gleichmäßige Scheiben schneiden.",
+     "group": null
+    },
+    {
+     "text": "Gemüse grillen: Paprika, Zucchini und Aubergine mit 2 EL Olivenöl bestreichen und in einer heißen Pfanne von beiden Seiten anrösten.",
+     "group": null
+    },
+    {
+     "text": "Kerne rösten: Die 20 g Pinienkerne in einer trockenen Pfanne anrösten und mit 1 TL Rosmarin und 1 TL Thymian über das Gemüse streuen.",
+     "group": null
+    },
+    {
+     "text": "Anrichten und servieren: Das Rinderhack neben dem Grillgemüse setzen, mit dem Saft der 1 Stück Zitrone beträufeln und sofort servieren.",
+     "group": null
+    }
+   ],
+   "sides": [
+    {
+     "label": "Dazu passt",
+     "items": [
+      "Geröstetes Brot mit Kräutern"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "beef-tartar-mit-chilisauce-und-ei",
+   "title": "Beef Tartar mit Chilisauce und Ei",
+   "collection": "europa",
+   "region": "Europa",
+   "category": "Tapas",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "beef-tartar-mit-chilisauce-und-ei.webp",
+   "imageSource": "ai",
+   "description": "Rinderhack mit scharfer Chilisauce, gebeiztem Ei, Frühlingszwiebeln und einem Hauch Sesamöl.",
+   "tip": "Die Chilisauce erst kurz vor dem Anrichten untermischen, damit das Tartar scharf, aber nicht überwältigt bleibt.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 35 Minuten"
+    }
+   ],
+   "tags": [
+    "sauce",
+    "low-carb",
+    "protein",
+    "schnell"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 400.0,
+     "unit": "g",
+     "item": "Rinderhack (sehr frisch, vom Metzger)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "EL",
+     "item": "Chilisauce (scharf)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "Stück",
+     "item": "Ei (gebeizt, in Hälften geteilt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "Stück",
+     "item": "Frühlingszwiebeln (in Ringe geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Stück",
+     "item": "Knoblauch (zehe, fein gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Stück",
+     "item": "Limette (ungespritzt, Saft ausgepresst)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Sojasauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Sesamöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Sesam (geröstet, zum Streuen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Salz (fein)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Pfeffer (gemahlen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Hack kühlen: Die 400 g Rinderhack 30 Minuten kalt stellen und mit 1 TL Salz und 1 TL Pfeffer abschmecken.",
+     "group": null
+    },
+    {
+     "text": "Sauce anrühren: Die 3 EL Chilisauce mit dem Saft der 1 Stück Limette, 1 TL Sojasauce und 1 TL Sesamöl verrühren.",
+     "group": null
+    },
+    {
+     "text": "Gemüse vorbereiten: 3 Stück Frühlingszwiebeln in Ringe schneiden und 1 Stück Knoblauch fein hacken.",
+     "group": null
+    },
+    {
+     "text": "Mischen und abschmecken: Das Rinderhack mit der Chilisauce, dem Knoblauch und den Frühlingszwiebeln gründlich vermengen und mit 1 TL Salz abschmecken.",
+     "group": null
+    },
+    {
+     "text": "Anrichten und servieren: Das Rinderhack auf Teller verteilen, die 2 Stück Ei in Hälften daraufsetzen und 1 TL Sesam darüber streuen.",
+     "group": null
+    }
+   ],
+   "sides": [
+    {
+     "label": "Dazu passt",
+     "items": [
+      "Geröstetes Brot mit Kräutern"
      ]
     }
    ]
@@ -96533,8 +101693,8 @@
     {
      "label": "Dazu passt",
      "items": [
-      "Basmati-Reis aus dem Topf",
-      "Naan-Brot aus dem Ofen"
+      "Basmati-Reis",
+      "Geröstetes Brot mit Kräutern"
      ]
     }
    ]

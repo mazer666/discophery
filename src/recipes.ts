@@ -48,8 +48,8 @@ export const COLLECTION_ORDER: RecipeCollection[] = [
 
 /** Reihenfolge der Sonderkategorien in der Filterleiste. */
 export const TAG_ORDER: string[] = [
-  'vegetarisch', 'vegan', 'suppe', 'curry', 'ein-topf', 'beilage', 'dessert',
-  'frühstück', 'snack', 'sauce', 'dip', 'backen', 'blechgericht', 'grill',
+  'vegetarisch', 'vegan', 'suppe', 'curry', 'ein-topf', 'beilage', 'zubehör',
+  'dessert', 'frühstück', 'snack', 'sauce', 'dip', 'backen', 'blechgericht', 'grill',
   'airfryer', 'slow-cooker', 'mikrowelle', 'pfanne', 'low-carb', 'protein',
   'gemüse', 'huhn', 'vorrat', 'fermentiert', 'schnell', 'sandwich', 'glas',
   'smoothie', 'rock-cook', 'chinesisch',
@@ -63,6 +63,7 @@ export const TAG_LABELS: Record<string, string> = {
   curry: 'Curry',
   'ein-topf': 'Ein Topf',
   beilage: 'Beilage',
+  zubehör: 'Zubehör',
   dessert: 'Dessert',
   frühstück: 'Frühstück',
   snack: 'Snack',
@@ -265,6 +266,7 @@ export function filterRecipes(recipes: Recipe[], filter: RecipeFilter): Recipe[]
   return recipes.filter((r) => {
     if (filter.collection !== 'all' && r.collection !== filter.collection) return false;
     if (filter.region !== 'all' && r.region !== filter.region) return false;
+    if (filter.category !== 'all' && (r.category || '') !== filter.category) return false;
     if (!matchesTags(r, filter.tags, filter.tagMode)) return false;
     return matchesQuery(r, filter.query);
   });
@@ -277,6 +279,7 @@ export function countTags(recipes: Recipe[], filter: RecipeFilter): Record<strin
   const base = recipes.filter((r) => {
     if (filter.collection !== 'all' && r.collection !== filter.collection) return false;
     if (filter.region !== 'all' && r.region !== filter.region) return false;
+    if (filter.category !== 'all' && (r.category || '') !== filter.category) return false;
     return matchesQuery(r, filter.query);
   });
   for (const r of base) {
@@ -316,6 +319,28 @@ export function regionsFor(recipes: Recipe[], collection: RecipeCollection | 'al
   for (const r of recipes) {
     if (collection !== 'all' && r.collection !== collection) continue;
     set.add(r.region);
+  }
+  return Array.from(set).sort((a, b) => a.localeCompare(b, 'de'));
+}
+
+/**
+ * Alle Kategorien einer Sammlung, alphabetisch.
+ *
+ * Damit lassen sich eigene Kategorien wie 'Burger', 'Tapas' oder
+ * 'Beilagen & Saucen' gezielt auswaehlen.
+ */
+export function categoriesFor(
+  recipes: Recipe[],
+  collection: RecipeCollection | 'all',
+  region: string | 'all',
+): string[] {
+  const set = new Set<string>();
+  for (const r of recipes) {
+    if (collection !== 'all' && r.collection !== collection) continue;
+    if (region !== 'all' && r.region !== region) continue;
+    const category = (r.category || '').trim();
+    if (!category) continue;
+    set.add(category);
   }
   return Array.from(set).sort((a, b) => a.localeCompare(b, 'de'));
 }
@@ -485,7 +510,11 @@ export function dailyIndex(key: string, total: number): number {
  * Kuchen fallen heraus, weil sie als Tagesvorschlag kein Essen sind.
  */
 export function dailyCandidates(recipes: Recipe[]): Recipe[] {
-  const meals = recipes.filter((r) => (r.tags || []).indexOf('dessert') === -1);
+  // Desserts und Zubehör (Beilagen, Saucen, Salate) sind kein Tagesessen.
+  const meals = recipes.filter((r) => {
+    const tags = r.tags || [];
+    return tags.indexOf('dessert') === -1 && tags.indexOf('zubehör') === -1;
+  });
   return meals.length > 0 ? meals : recipes;
 }
 

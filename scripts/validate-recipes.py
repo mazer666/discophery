@@ -29,8 +29,8 @@ IMAGE_SOURCES = {'ai'}
 ORIGINS = {'pdf', 'eigen'}
 # Erlaubte Sonderkategorien (müssen mit scripts/recipes/tags.py übereinstimmen).
 TAGS = {
-    'vegetarisch', 'vegan', 'suppe', 'curry', 'ein-topf', 'beilage', 'dessert',
-    'frühstück', 'snack', 'sauce', 'dip', 'backen', 'blechgericht', 'grill',
+    'vegetarisch', 'vegan', 'suppe', 'curry', 'ein-topf', 'beilage', 'zubehör',
+    'dessert', 'frühstück', 'snack', 'sauce', 'dip', 'backen', 'blechgericht', 'grill',
     'airfryer', 'slow-cooker', 'mikrowelle', 'pfanne', 'low-carb', 'protein',
     'gemüse', 'huhn', 'vorrat', 'fermentiert', 'schnell', 'sandwich', 'glas',
     'smoothie', 'rock-cook', 'chinesisch',

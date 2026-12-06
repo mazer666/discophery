@@ -42,3 +42,55 @@ export function sideItems(recipe: Recipe): string[] {
   }
   return out;
 }
+
+// ── Verlinkung der Beilagen ─────────────────────────────────────────────────
+
+/**
+ * Zubehör-Rezepte (Tag 'zubehör') nach Titel.
+ *
+ * Beilagen, die es auch als eigenes Rezept gibt, werden im Detail zu Links.
+ */
+export function accessoryByTitle(recipes: Recipe[]): Map<string, Recipe> {
+  const map = new Map<string, Recipe>();
+  for (const recipe of recipes) {
+    if ((recipe.tags || []).indexOf('zubehör') === -1) continue;
+    const key = recipe.title.trim().toLowerCase();
+    if (!map.has(key)) map.set(key, recipe);
+  }
+  return map;
+}
+
+/**
+ * Findet das Zubehör-Rezept zu einem Beilagen-Eintrag.
+ * Der Vergleich ignoriert Groß- und Kleinschreibung sowie Randleerzeichen.
+ */
+export function accessoryFor(
+  item: string,
+  accessories: Map<string, Recipe>,
+): Recipe | null {
+  const key = (item || '').trim().toLowerCase();
+  if (!key) return null;
+  return accessories.get(key) || null;
+}
+
+/**
+ * Rezepte, die dieses Rezept als Beilage nennen.
+ *
+ * Damit kann der User von einem Zubehör-Rezept zurück zum Gericht springen,
+ * das es begleitet.
+ */
+export function usedIn(recipe: Recipe, recipes: Recipe[]): Recipe[] {
+  const title = (recipe.title || '').trim().toLowerCase();
+  if (!title) return [];
+  const out: Recipe[] = [];
+  for (const other of recipes) {
+    if (other.id === recipe.id) continue;
+    for (const item of sideItems(other)) {
+      if (item.trim().toLowerCase() === title) {
+        out.push(other);
+        break;
+      }
+    }
+  }
+  return out;
+}

@@ -271,6 +271,64 @@ with sync_playwright() as p:
     page.fill('#recipe-search', '')
     page.wait_for_timeout(300)
 
+    # 9c) Beilagen sind anklickbar und fuehren zum Beilagen-Rezept
+    page.goto(BASE + '#rezepte')
+    page.wait_for_selector('.recipe-card', timeout=20000)
+    page.fill('#recipe-search', 'Fish & Chips')
+    page.wait_for_timeout(500)
+    page.locator('.recipe-card').first.click()
+    page.wait_for_selector('#recipe-detail-backdrop.modal-backdrop--open')
+    page.wait_for_timeout(300)
+    parent_title = page.inner_text('#recipe-detail-title').strip()
+    link = page.locator('.recipe-sides__link').first
+    check('Beilagen sind anklickbar', link.count() == 1, link.count())
+    if link.count() == 1:
+        side_title = link.inner_text().strip()
+        link.click()
+        page.wait_for_timeout(400)
+        detail_title = page.inner_text('#recipe-detail-title').strip()
+        check('Klick auf Beilage oeffnet das Beilagen-Rezept',
+              detail_title == side_title, '%s != %s' % (detail_title, side_title))
+        back = page.locator('#btn-recipe-back')
+        check('Zurueck-Knopf ist sichtbar', back.count() == 1 and back.is_visible())
+        if back.count() == 1 and back.is_visible():
+            back.click()
+            page.wait_for_timeout(400)
+            back_title = page.inner_text('#recipe-detail-title').strip()
+            check('Zurueck-Knopf fuehrt zum vorherigen Rezept',
+                  back_title == parent_title, '%s != %s' % (back_title, parent_title))
+    page.keyboard.press('Escape')
+    page.wait_for_timeout(200)
+    page.fill('#recipe-search', '')
+    page.wait_for_timeout(300)
+
+    # 9d) Zubehoer-Rezepte zeigen, wo sie verwendet werden
+    accessory = next((r for r in DATA['recipes']
+                      if 'zubeh' in ' '.join(r.get('tags') or [])), None)
+    check('Zubehoer-Rezepte vorhanden', accessory is not None)
+    if accessory:
+        page.goto(BASE + '#rezept/' + accessory['id'])
+        page.wait_for_selector('#recipe-detail-backdrop.modal-backdrop--open')
+        page.wait_for_timeout(300)
+        check('Zubehoer-Rezept zeigt "Wird verwendet in"',
+              page.locator('.recipe-usedin__link').count() >= 1,
+              page.locator('.recipe-usedin__link').count())
+        page.keyboard.press('Escape')
+        page.wait_for_timeout(200)
+
+    # 9e) Kategorie-Auswahl: eigene Kategorien wie Burger sind waehlbar
+    page.goto(BASE + '#rezepte')
+    page.wait_for_selector('.recipe-card', timeout=20000)
+    page.select_option('#recipe-category', 'Burger')
+    page.wait_for_timeout(500)
+    burger_cards = page.locator('.recipe-card').count()
+    check('Kategorie Burger liefert Rezepte', burger_cards >= 20, burger_cards)
+    check('Burger-Rezepte sind in der Liste',
+          page.locator('.recipe-card__title:has-text("Burger")').count() >= 20,
+          page.locator('.recipe-card__title:has-text("Burger")').count())
+    page.select_option('#recipe-category', 'all')
+    page.wait_for_timeout(400)
+
     # 10) Neu wuerfeln
     page.keyboard.press('Escape')
     page.wait_for_timeout(200)
@@ -287,6 +345,10 @@ with sync_playwright() as p:
     daily_recipe = next((r for r in DATA['recipes'] if r['title'] == daily_title), None)
     check('Tagesrezept ist eine Mahlzeit statt Dessert',
           daily_recipe is not None and 'dessert' not in (daily_recipe.get('tags') or []),
+          daily_title)
+    check('Tagesrezept ist kein Zubehoer (Beilage, Sauce, Salat)',
+          daily_recipe is not None
+          and not any('zubeh' in t for t in (daily_recipe.get('tags') or [])),
           daily_title)
 
     # 11) Fehler

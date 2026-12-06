@@ -128,6 +128,8 @@ export interface RecipeFilter {
   query: string;
   collection: RecipeCollection | 'all';
   region: string | 'all';
+  /** Kategorie wie 'Burger' oder 'Tapas'. 'all' = alle Kategorien. */
+  category: string | 'all';
   sort: RecipeSort;
   /** Gewaehlte Sonderkategorien. */
   tags: string[];

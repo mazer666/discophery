@@ -65,7 +65,6 @@ _RULES = [
     (('kopfsalat',), 'Kopfsalat mit Essig-Öl-Dressing'),
     (('tomatensalat',), 'Tomatensalat mit Olivenöl'),
     (('salat', 'vinaigrette'), 'Grüner Salat mit Vinaigrette'),
-    (('salat', 'kernöl'), 'Blattsalat mit Kernöl'),
     (('salat', 'dressing'), 'Frischer Salat mit Dressing'),
     (('salat',), 'Grüner Salat mit Vinaigrette'),
     (('krautsalat',), 'Krautsalat'),

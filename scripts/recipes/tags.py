@@ -8,8 +8,8 @@ import re
 
 # Erlaubtes Vokabular - Reihenfolge = Anzeigereihenfolge in der App.
 TAG_ORDER = [
-    'vegetarisch', 'vegan', 'suppe', 'curry', 'ein-topf', 'beilage', 'dessert',
-    'frühstück', 'snack', 'sauce', 'dip', 'backen', 'blechgericht', 'grill',
+    'vegetarisch', 'vegan', 'suppe', 'curry', 'ein-topf', 'beilage', 'zubehör',
+    'dessert', 'frühstück', 'snack', 'sauce', 'dip', 'backen', 'blechgericht', 'grill',
     'airfryer', 'slow-cooker', 'mikrowelle', 'pfanne', 'low-carb', 'protein',
     'gemüse', 'huhn', 'vorrat', 'fermentiert', 'schnell', 'sandwich', 'glas',
     'smoothie', 'rock-cook', 'chinesisch',
@@ -122,7 +122,8 @@ TITLE_RULES = [
 TITLE_PATTERNS = {
     # 'Tortellini' ist keine Torte.
     'torte': r'torte(?!ll)',
-    'tart': r'\btart(?!e)',
+    # 'Tarte' ist ein Dessert, 'Beef Tartar' dagegen ein Vorspeisengericht.
+    'tart': r'\btart(?!e|ar)',
     'pie': r'\bpie\b',
     'rel': r'rels?\b',
     # 'Topfen' ist kein Topf, 'Tortellini' keine Torte.

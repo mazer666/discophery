@@ -32,7 +32,8 @@ SKIP_TITLE_WORDS = ['salat', 'suppe', 'vinaigrette', 'marinade', 'dip', 'chutney
 
 SOUP_TITLE_WORDS = ['suppe', 'soup', 'çorba', 'chorba', 'chowder', 'bisque', 'bouillon']
 
-SKIP_TAGS = {'dessert', 'beilage', 'snack', 'frühstück', 'backen', 'fermentiert'}
+SKIP_TAGS = {'dessert', 'beilage', 'zubehör', 'snack', 'frühstück', 'backen',
+              'fermentiert'}
 
 CATEGORY_SIDES = {
     'Burger': ['Pommes frites', 'Gepickelte Gurken'],

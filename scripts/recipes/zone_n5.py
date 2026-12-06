@@ -156,8 +156,8 @@ ZONE_N5 = [
         'prompt': 'Small fried meatball patties in a spicy tomato rougali sauce served with coconut rice, Appetizing food photograph, natural daylight from the side, 45-degree angle, rustic wooden table, plain unbranded tableware, shallow depth of field, high detail.',
     },
     {
-        'id': 'strassenfilet-mit-mango-chutney-und-koriander',
-        'title': 'Straßenfilet mit Mango-Chutney und Koriander',
+        'id': 'straussenfilet-mit-mango-chutney-und-koriander',
+        'title': 'Straußenfilet mit Mango-Chutney und Koriander',
         'region': 'Asien',
         'category': 'Wokgerichte',
         'servings': 4,

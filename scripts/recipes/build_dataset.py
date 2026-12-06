@@ -12,8 +12,9 @@ from zone_e2a import ZONE_E2A
 from zone_e2b import ZONE_E2B
 from zone_e3 import ZONE_E3
 from zone_f1 import ZONE_F1
-from tags import tags_for, ALLOWED_TAGS
+from tags import tags_for, ALLOWED_TAGS, TAG_ORDER
 from side_dishes import sides_for
+from side_catalogue import CATALOGUE, normalize_sides
 import importlib
 
 try:
@@ -75,6 +76,21 @@ for _index in range(1, 3):
     except ImportError:
         continue
     ZONE_I.extend(getattr(_module, 'ZONE_R%d' % _index, []))
+
+# Zone T: Beilagen, Saucen und Salate als eigene Rezepte.
+for _index in range(1, 3):
+    try:
+        _module = importlib.import_module('zone_t%d' % _index)
+    except ImportError:
+        continue
+    ZONE_I.extend(getattr(_module, 'ZONE_T%d' % _index, []))
+
+# Zone U: Beef Tartar in fuenf Varianten fuer die Tapas-Kategorie.
+try:
+    from zone_u1 import ZONE_U1
+except ImportError:
+    ZONE_U1 = []
+ZONE_I.extend(ZONE_U1)
 
 # Zone S: Gerichte, die beim Abgleich der abfotografierten Seiten fehlten.
 try:
@@ -803,6 +819,10 @@ def build():
     # --- Sonderkategorien vergeben (eigene Angaben plus Ableitung aus dem Text)
     for r in recipes:
         r['tags'] = tags_for(r)
+        # Jedes Rezept, das eine Beilage des Katalogs ist, traegt 'zubehoer'.
+        if r['title'] in CATALOGUE and 'zubehör' not in r['tags']:
+            r['tags'].append('zubehör')
+            r['tags'].sort(key=lambda t: TAG_ORDER.index(t) if t in TAG_ORDER else 99)
         if 'sourceLabel' not in r:
             if r['origin'] == 'pdf':
                 r['sourceLabel'] = ('Quelle: Meine Rezeptsammlung 2026, Seite '
@@ -811,9 +831,32 @@ def build():
                 r['sourceLabel'] = 'Quelle: eigene Rezeptsammlung (Discophery)'
 
     # --- Beilagen und Saucen: eigene Angaben, sonst eine passende Vorschlagsliste.
+    # Einzelne Zubehoer-Rezepte, die sonst nirgends als Beilage auftauchen.
+    EXTRA_SIDES = {
+        'pulled-pork-burger-mit-coleslaw': ['Cole Slaw'],
+        'jalapeno-burger': ['Guacamole'],
+        'hummus-burger-mit-granatapfel': ['Hummus'],
+        'griechischer-salat': ['Tsatsiki'],
+        'steak-airfryer-kraeuterbutter': ['Kräuterbutter'],
+        'gemuese-vom-grill': ['Kräuteröl'],
+        'beef-tartar-klassisch': ['Geröstetes Brot mit Kräutern'],
+        'beef-tartar-mit-avocado': ['Geröstetes Brot mit Kräutern'],
+        'beef-tartar-mit-parmesan-und-rucola': ['Geröstetes Brot mit Kräutern'],
+        'beef-tartar-mit-grillgemuese': ['Geröstetes Brot mit Kräutern'],
+        'beef-tartar-mit-chilisauce-und-ei': ['Geröstetes Brot mit Kräutern'],
+    }
     for r in recipes:
         if not r.get('sides'):
             r['sides'] = sides_for(r)
+        extra = EXTRA_SIDES.get(r['id'])
+        if extra:
+            known = {i for side in r['sides'] for i in side['items']}
+            items = [e for e in extra if e not in known]
+            if items:
+                r['sides'] = list(r['sides']) + [{'label': 'Dazu passt', 'items': items}]
+        # Die Beilagen auf die Katalognamen bringen, damit sie als Links
+        # auf das jeweilige Beilagen-Rezept funktionieren.
+        r['sides'] = normalize_sides(r.get('sides'))
 
     # --- Validierung
     problems = []

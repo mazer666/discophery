@@ -244,6 +244,9 @@
               <label class="visually-hidden" for="recipe-region">Region</label>
               <select id="recipe-region" class="recipes-select"></select>
 
+              <label class="visually-hidden" for="recipe-category">Kategorie</label>
+              <select id="recipe-category" class="recipes-select"></select>
+
               <label class="visually-hidden" for="recipe-sort">Sortierung</label>
               <select id="recipe-sort" class="recipes-select">
                 <option value="category">Nach Kategorie</option>
@@ -476,6 +479,14 @@
       aria-labelledby="recipe-detail-title"
     >
       <div class="modal__header">
+        <button id="btn-recipe-back" class="icon-button recipe-back" type="button"
+                aria-label="Zurück zum vorherigen Rezept" title="Zurück zum vorherigen Rezept" hidden>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+               stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+               stroke-linejoin="round" aria-hidden="true">
+            <polyline points="15 18 9 12 15 6"></polyline>
+          </svg>
+        </button>
         <h2 id="recipe-detail-title" class="modal__title"></h2>
         <button id="btn-close-recipe" class="icon-button" type="button" aria-label="Rezept schließen">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
