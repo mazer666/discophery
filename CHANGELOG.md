@@ -23,7 +23,7 @@ Alle nennenswerten Änderungen an diesem Projekt werden in dieser Datei dokument
 
 ### Beilagen-Schalter in der App
 - **Neues Feld `sides`:** jedes Rezept kann typische Beilagen, Salate, Saucen und Dips nennen. Für die 121 neuen Rezepte sind sie von Hand gesetzt, für den Altbestand leitet `scripts/recipes/side_dishes.py` passende Vorschläge ab (Salat, Bratkartoffeln, Ofengemüse, Sauce).
-- **Schalter „Beilagen an/aus"** in der Filterleiste: der User blendet die Beilagen im Rezeptdetail, im geteilten Text und im PDF ein oder aus. Die Einstellung bleibt lokal im Browser (localStorage), ohne Tracking.
+- **Schalter „ausblenden/anzeigen"** direkt im Rezept: unter der Überschrift „Beilagen & Saucen" blendet der User die Beilagen im Detail, im geteilten Text und im PDF ein oder aus. Die Einstellung bleibt lokal im Browser (localStorage), ohne Tracking.
 - **Bestand:** 436 der 709 Rezepte nennen Beilagen und Saucen.
 
 ### 16 Rezepte: Wokgerichte, asiatische Klassiker und deutsche Gerichte

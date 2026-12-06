@@ -230,32 +230,36 @@ with sync_playwright() as p:
     ing_persisted = page.locator('.recipe-ingredient--done').count()
     check('Abgehakte Zutaten ueberleben Reload', ing_persisted >= 1, ing_persisted)
 
-    # 9b) Beilagen-Schalter
-    sides_before = page.locator('.recipe-sides__item').count()
+    # 9b) Beilagen-Schalter: nur im Rezeptdetail, nicht in der Filterleiste
+    check('Kein Beilagen-Schalter in der Filterleiste',
+          page.locator('.recipes-toolbar #recipe-sides-toggle').count() == 0)
     page.keyboard.press('Escape')
     page.wait_for_timeout(250)
-    toggle_label = page.inner_text('#recipe-sides-toggle')
-    page.click('#recipe-sides-toggle')
-    page.wait_for_timeout(250)
-    check('Beilagen-Schalter zeigt seinen Zustand',
-          page.inner_text('#recipe-sides-toggle').strip() != toggle_label.strip(),
-          page.inner_text('#recipe-sides-toggle'))
-    page.goto(BASE + '#rezept/' + recipe_id)
+    page.fill('#recipe-search', 'Fish & Chips')
+    page.wait_for_timeout(500)
+    page.locator('.recipe-card').first.click()
     page.wait_for_selector('#recipe-detail-backdrop.modal-backdrop--open')
+    page.wait_for_timeout(300)
+    sides_before = page.locator('.recipe-sides__item').count()
+    check('Beilagen stehen im Rezeptdetail', sides_before > 0, sides_before)
+    check('Beilagen-Schalter sitzt im Rezept',
+          page.locator('#recipe-detail-body #recipe-sides-toggle').count() == 1)
+    page.click('#recipe-detail-body #recipe-sides-toggle')
     page.wait_for_timeout(250)
     check('Beilagen-Schalter blendet die Beilagen aus',
           page.locator('.recipe-sides__item').count() == 0,
           page.locator('.recipe-sides__item').count())
-    page.keyboard.press('Escape')
-    page.wait_for_timeout(250)
-    page.click('#recipe-sides-toggle')
-    page.wait_for_timeout(250)
-    page.goto(BASE + '#rezept/' + recipe_id)
-    page.wait_for_selector('#recipe-detail-backdrop.modal-backdrop--open')
+    check('Beilagen-Schalter bleibt erreichbar',
+          page.locator('#recipe-detail-body #recipe-sides-toggle').count() == 1)
+    page.click('#recipe-detail-body #recipe-sides-toggle')
     page.wait_for_timeout(250)
     check('Beilagen-Schalter blendet sie wieder ein',
           page.locator('.recipe-sides__item').count() == sides_before,
           page.locator('.recipe-sides__item').count())
+    page.keyboard.press('Escape')
+    page.wait_for_timeout(200)
+    page.fill('#recipe-search', '')
+    page.wait_for_timeout(300)
 
     # 10) Neu wuerfeln
     page.keyboard.press('Escape')
