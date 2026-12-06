@@ -4,6 +4,12 @@ Alle nennenswerten Änderungen an diesem Projekt werden in dieser Datei dokument
 
 ## [Unreleased] - Dezember 2026
 
+### Neue Kategorie: Rock & Cook
+- **15 eigene Rezepte** im Geist eines Rock-Kochbuchs, aber ohne Übernahme: Riff-Fritten mit scharfer Mayo, Beat-Suppe mit geröstetem Knoblauch und Weißbohnen, Backstage-Bowl mit Tofu und Erdnusssauce, Trommel-Frikadellen mit Käse, Tournee-Wrap mit Hähnchen, Headliner-Curry mit Hähnchen und Reis, Spotlight-Salat mit gegrilltem Hähnchen, Platten-Schnitten mit Roastbeef, Ampel-Bratlinge, Vinyl-Flatbread mit Tomaten und Knoblauch, Crowd-Popcorn mit Parmesan, Encore-Bowl mit Hähnchen und Gemüse, Soundcheck-Kartoffelpuffer mit Kräuterquark, Gitarren-Pizza mit scharfer Salami und Rock-Plate Chicken vom Blech.
+- **Eigene Kreationen:** keine Bandnamen, keine Songtitel, keine Zitate, keine Fremdquellen — die Rezepte sind neu entwickelt und tragen wie die übrigen eigenen Rezepte keine Quellenangabe.
+- **Neuer Tag `rock-cook`** in der Filterleiste; alle 15 Rezepte sind Gerichte oder Snacks und damit auch als Tagesrezept geeignet.
+- **Bestand:** 555 Rezepte, 5030 Zutaten, 2439 Schritte, 555 KI-Fotos.
+
 ### Zweite Folge abfotografierter Seiten
 - **26 weitere Rezepte**, eigenständig formuliert: Biologischer Rotweinkuchen, Schokoladentorte, Topfen-Pfirsich-Torte, Topfenwelle, Topfengitter, Ananas-Malakoff-Torte, Apfelgugelhupf, Ameisenhaufen-Schnitten, Nutellaschnitten, Schwedenbomben-Schnitten, Schwedenbomben-Torte, Topfencharlotte, Weichselkuchen, Ribiselkuchen, Rocher-Schnitten, Nussrehrücken, Raffaello-Schnitten, Novak-Schnitten, saftiger Obstkuchen, Maroninnockerl, Lido-Schnitten, Kokosbusserl, Lambadaschnitten, Ekakaffee-Sahneschnitten, Marmorkuchen und Tiramisu.
 - **Ergänzt und ohne Quellenangabe** — wie bei der ersten Folge.

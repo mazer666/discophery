@@ -126,6 +126,20 @@ with sync_playwright() as p:
     veg_cards = page.locator('.recipe-card').count()
     check('Sonderkategorie vegetarisch filtert', veg_cards == VEG,
           '%d von %d' % (veg_cards, VEG))
+    page.click('#recipe-tag-chips .recipe-chip[data-tag="vegetarisch"]')
+    page.wait_for_timeout(250)
+    check('Sonderkategorie abwaehlbar', page.locator('.recipe-card').count() == TOTAL,
+          page.locator('.recipe-card').count())
+    ROCK = sum(1 for r in DATA['recipes'] if 'rock-cook' in (r.get('tags') or []))
+    page.click('#recipe-tag-chips .recipe-chip[data-tag="rock-cook"]')
+    page.wait_for_timeout(250)
+    rock_cards = page.locator('.recipe-card').count()
+    check('Kategorie Rock & Cook filtert', rock_cards == ROCK and ROCK > 0,
+          '%d von %d' % (rock_cards, ROCK))
+    page.click('#recipe-tag-chips .recipe-chip[data-tag="rock-cook"]')
+    page.wait_for_timeout(250)
+    check('Kategorie Rock & Cook abwaehlbar',
+          page.locator('.recipe-card').count() == TOTAL)
     mode_text = page.inner_text('#recipe-tag-mode')
     check('Umschalter fuer Tag-Logik vorhanden', mode_text.strip() != '', mode_text)
     page.click('#recipe-tag-mode')
@@ -133,9 +147,8 @@ with sync_playwright() as p:
     check('Umschalter wechselt die Logik',
           page.inner_text('#recipe-tag-mode').strip() != mode_text.strip(),
           page.inner_text('#recipe-tag-mode'))
-    page.click('#recipe-tag-chips .recipe-chip[data-tag="vegetarisch"]')
-    page.wait_for_timeout(250)
-    check('Sonderkategorie abwaehlbar', page.locator('.recipe-card').count() == TOTAL)
+    page.click('#recipe-tag-mode')
+    page.wait_for_timeout(200)
 
     # 6) Detail oeffnen
     first_title = page.locator('.recipe-card__title').first.inner_text()

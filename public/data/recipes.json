@@ -3,16 +3,16 @@
  "generated": "2026-12-05",
  "source": "Meine_Rezeptsammlung_2026.pdf",
  "counts": {
-  "total": 540,
+  "total": 555,
   "afrika": 20,
-  "asien": 94,
+  "asien": 97,
   "australien": 16,
   "einzelrezepte": 26,
-  "europa": 214,
+  "europa": 223,
   "klassiker": 4,
   "lateinamerika": 31,
   "naher-osten": 11,
-  "nordamerika": 84,
+  "nordamerika": 87,
   "us-klassiker": 40
  },
  "recipes": [
@@ -64990,6 +64990,2325 @@
     },
     {
      "text": "Anrichten: Die Tiramisu in Stücke schneiden und mit Espresso servieren. Eine dünne Vanillesauce aus 250 ml Milch, 1 Pck Vanilleschote und 1 EL Zucker rundet das Dessert ab.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "riff-fritten-mit-scharfer-mayo",
+   "title": "Riff-Fritten mit scharfer Mayo",
+   "collection": "europa",
+   "region": "Europa",
+   "category": "Deutschland",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "riff-fritten-mit-scharfer-mayo.webp",
+   "imageSource": "ai",
+   "description": "Knusprige Riff-Fritten mit einer pikanten, cremigen Mayo, die der Schnittlauch frisch aufpeppt.",
+   "tip": "Die Kartoffeln nach dem Vorkochen auffrischen, damit die Fritten richtig knusprig werden.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 25 Minuten"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "vegan",
+    "snack",
+    "gemüse",
+    "schnell",
+    "rock-cook"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 800.0,
+     "unit": "g",
+     "item": "Kartoffeln (festkochend)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "EL",
+     "item": "Sonnenblumenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Paprikapulver",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Knoblauchpulver",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "g",
+     "item": "Mayonnaise",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Tomatenpaste",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Zitronensaft",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Cayennepfeffer",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Schnittlauch (fein geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Kartoffeln vorkochen: Die Kartoffeln gründlich waschen und ungeschnitten in Salzwasser garen, bis sie beim Einstecken weich sind. Danach abgießen und gut auffrischen, damit die Oberfläche aufgeraut ist.",
+     "group": null
+    },
+    {
+     "text": "Scharfe Mayo anrühren: Die Mayonnaise mit der Tomatenpaste, dem Zitronensaft, dem Cayennepfeffer und dem Schnittlauch cremig verrühren und mit etwas Salz abschmecken.",
+     "group": null
+    },
+    {
+     "text": "Fritten braten: Das Sonnenblumenöl in einer breiten Pfanne erhitzen und die Kartoffeln portionsweise goldbraun ausbacken. Anschließend auf Küchenpapier legen, damit das Fett abtropft.",
+     "group": null
+    },
+    {
+     "text": "Würzen und servieren: Die Fritten mit dem Paprikapulver und dem Knoblauchpulver bestreuen, mit der scharfen Mayo anrichten und sofort heiß servieren.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "beat-suppe-mit-roestetem-knoblauch-und-weissbohnen",
+   "title": "Beat-Suppe mit geröstetem Knoblauch und Weissbohnen",
+   "collection": "europa",
+   "region": "Europa",
+   "category": "Deutschland",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "beat-suppe-mit-roestetem-knoblauch-und-weissbohnen.webp",
+   "imageSource": "ai",
+   "description": "Cremige Gemüsesuppe mit geröstetem Knoblauch, Weissbohnen und einem Hauch Schlagobers.",
+   "tip": "Die Knoblauchzehen erst nach den Zwiebeln anrösten, damit sie zart bleiben und nicht bitter werden.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 40 Minuten"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "vegan",
+    "suppe",
+    "protein",
+    "gemüse",
+    "rock-cook"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 2.0,
+     "unit": "Stück",
+     "item": "Zwiebeln (gewürfelt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 4.0,
+     "unit": "Stück",
+     "item": "Knoblauchzehen",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "EL",
+     "item": "Olivenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 800.0,
+     "unit": "ml",
+     "item": "Gemüsebrühe",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 250.0,
+     "unit": "g",
+     "item": "Weissbohnen (gekocht)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "Stück",
+     "item": "Kartoffeln (geschält und gewürfelt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Balsamicoessig",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "ml",
+     "item": "Schlagobers",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Bund",
+     "item": "Schnittlauch (geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Mandeln (geröstet)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Pfeffer",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Basis anroesten: Die Zwiebeln in einem großen Topf mit dem Olivenöl anschwitzen, bis sie weich und durchscheinend sind. Die Knoblauchzehen dazugeben und weitere 2 Minuten goldbraun rösten.",
+     "group": null
+    },
+    {
+     "text": "Suppe kochen: Mit der Gemüsebrühe auffüllen, die gewürfelten Kartoffeln und die gekochten Weissbohnen dazugeben und alles 20 Minuten köcheln lassen.",
+     "group": null
+    },
+    {
+     "text": "Suppe abschmecken: Die Suppe mit dem Balsamicoessig, dem Salz und dem Pfeffer abschmecken und das Schlagobers unterheben, bis die Suppe cremig ist.",
+     "group": null
+    },
+    {
+     "text": "Warm servieren: Die Suppe mit dem geschnittenen Schnittlauch bestreuen, die gerösteten Mandeln darüber streuen und heiß aus der Schale servieren.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "backstage-bowl-mit-tofu-und-erdnusssauce",
+   "title": "Backstage-Bowl mit Tofu und Erdnusssauce",
+   "collection": "asien",
+   "region": "Asien",
+   "category": "Vietnam",
+   "servings": 2,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "backstage-bowl-mit-tofu-und-erdnusssauce.webp",
+   "imageSource": "ai",
+   "description": "Sattes Bowl-Gericht aus knusprigem Tofu, Reisnudeln und einer cremigen Erdnusssauce mit Limette.",
+   "tip": "Die Erdnussbutter vor dem Verrühren kurz in warmem Wasser anrühren, damit die Sauce ohne Klümpchen bleibt.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 25 Minuten"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "vegan",
+    "ein-topf",
+    "sauce",
+    "protein",
+    "schnell",
+    "rock-cook"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 300.0,
+     "unit": "g",
+     "item": "Tofu (in Würfel geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Stück",
+     "item": "Gurke (in Halbmonde geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "g",
+     "item": "Reisnudeln",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Erdnussbutter",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Sojasauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Limettensaft",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Sesamöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Ahornsirup",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 50.0,
+     "unit": "g",
+     "item": "Erdnüsse (geröstet)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Stück",
+     "item": "rote Chili (in Ringe geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "Stück",
+     "item": "Frühlingszwiebeln (in Ringe geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Erdnussöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Nudeln kochen: Die Reisnudeln nach Vorschrift kochen, abgießen und mit kaltem Wasser abspülen, damit sie nicht verkleben.",
+     "group": null
+    },
+    {
+     "text": "Tofu anbraten: Das Erdnussöl in einer Pfanne erhitzen und den Tofu darin rundum 6 bis 8 Minuten goldbraun braten. Mit einer Prise Salz abschmecken.",
+     "group": null
+    },
+    {
+     "text": "Erdnusssauce anruehren: Die Erdnussbutter mit der Sojasauce, dem Limettensaft, dem Sesamöl und dem Ahornsirup zu einer glatten Sauce verrühren.",
+     "group": null
+    },
+    {
+     "text": "Bowl anrichten: Die Reisnudeln in einer Schale verteilen, den Tofu und die Gurke dazugeben und die Erdnusssauce grosszügig darüber giessen.",
+     "group": null
+    },
+    {
+     "text": "Toppen und servieren: Die gerösteten Erdnüsse, die rote Chili und die Frühlingszwiebeln als Topping verteilen und die Bowl direkt auftischen.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "trommel-frikadellen-mit-kaese",
+   "title": "Trommel-Frikadellen mit Kaese",
+   "collection": "europa",
+   "region": "Europa",
+   "category": "Deutschland",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "trommel-frikadellen-mit-kaese.webp",
+   "imageSource": "ai",
+   "description": "Kleine Frikadellen aus Hackfleisch mit geschmolzenem Bergkaese, BBQ-Sauce, Kartoffeln und Salat.",
+   "tip": "Die Masse nur kurz kneten, damit die Frikadellen beim Braten saftig bleiben.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 40 Minuten"
+    }
+   ],
+   "tags": [
+    "ein-topf",
+    "snack",
+    "protein",
+    "gemüse",
+    "rock-cook"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 600.0,
+     "unit": "g",
+     "item": "Hackfleisch",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Stück",
+     "item": "Zwiebel (fein gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Stück",
+     "item": "Knoblauchzehe (gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Stück",
+     "item": "Ei",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "EL",
+     "item": "Semmelbroesel",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Senf",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Paprikapulver",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Pfeffer",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "g",
+     "item": "Bergkaese (gerieben)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "BBQ-Sauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 300.0,
+     "unit": "g",
+     "item": "Kartoffeln",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "g",
+     "item": "Salat (grün, gewaschen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Essig",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Senf",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Olivenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Frikadellenmasse kneten: Das Hackfleisch mit der Zwiebel, der Knoblauchzehe, dem Ei, den Semmelbroeseln, dem Senf und dem Paprikapulver zu einer glatten Masse verkneten. Mit dem Salz und dem Pfeffer abschmecken.",
+     "group": null
+    },
+    {
+     "text": "Frikadellen braten: Kleine flache Frikadellen formen und beidseitig in der Pfanne mit etwas Olivenöl 3 Minuten je Seite goldbraun braten.",
+     "group": null
+    },
+    {
+     "text": "Käse und Sauce: Die Frikadellen mit dem geriebenen Bergkaese bestreuen, die BBQ-Sauce darüber geben und bei niedriger Hitze schmelzen lassen, bis die Sauce blubbert.",
+     "group": null
+    },
+    {
+     "text": "Beilagen zubereiten: Die Kartoffeln in Salzwasser garen und warm aufschneiden. Den Salat mit dem Essig, dem Senf und dem Olivenöl anmachen.",
+     "group": null
+    },
+    {
+     "text": "Teller anrichten: Die Frikadellen mit den Kartoffeln und dem Salat auf die Teller legen und heiß servieren.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "tournee-wrap-mit-haehnchen",
+   "title": "Tournee-Wrap mit Haehnchen",
+   "collection": "nordamerika",
+   "region": "Nordamerika",
+   "category": "USA – Westen & Hawaii",
+   "servings": 2,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "tournee-wrap-mit-haehnchen.webp",
+   "imageSource": "ai",
+   "description": "Würziger Wrap mit angebratenem Hähnchen, Tomaten, Gurke, Mais und Cheddar.",
+   "tip": "Die Tortillas kurz in einer trockenen Pfanne wärmen, dann bleiben sie beim Einrollen schön biegsam.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 20 Minuten"
+    }
+   ],
+   "tags": [
+    "snack",
+    "low-carb",
+    "protein",
+    "gemüse",
+    "schnell",
+    "sandwich",
+    "rock-cook"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 2.0,
+     "unit": "Stück",
+     "item": "Weizen-Tortillas",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 250.0,
+     "unit": "g",
+     "item": "Hähnchenbrust (in Streifen geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "Stück",
+     "item": "Salatblätter",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "Stück",
+     "item": "Tomaten (in Streifen geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Stück",
+     "item": "Gurke (in Halbmonde geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "g",
+     "item": "Mais (gegart)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 4.0,
+     "unit": "EL",
+     "item": "Salsa",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "g",
+     "item": "Cheddar (gerieben)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "EL",
+     "item": "Frischkäse",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Zitronensaft",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Olivenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Hähnchen anbraten: Das Olivenöl in einer Pfanne erhitzen und die Hähnchenbrust 5 Minuten goldbraun anbraten. Mit dem Zitronensaft und dem Salz abschmecken.",
+     "group": null
+    },
+    {
+     "text": "Salsa anrühren: Die Frischkäse mit der Salsa cremig verrühren und kalt stellen, bis die Sauce etwas eindickt.",
+     "group": null
+    },
+    {
+     "text": "Tortillas belegen: Die Weizen-Tortillas mit den Salatblättern belegen, die angerührte Frischkäse großzügig darauf streichen und mit der Salsa beträufeln.",
+     "group": null
+    },
+    {
+     "text": "Tortillas füllen: Die Hähnchenbrust, die Tomaten, die Gurke und den Mais auf die Tortillas geben und den geriebenen Cheddar darüber streuen.",
+     "group": null
+    },
+    {
+     "text": "Wrap einrollen: Die Tortillas fest einrollen, auf der Diagonale halbieren und die Wrap-Hälften sofort servieren, solange die Füllung noch warm ist.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "headliner-curry-mit-haehnchen-und-reis",
+   "title": "Headliner-Curry mit Hähnchen und Reis",
+   "collection": "asien",
+   "region": "Asien",
+   "category": "Indien",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "headliner-curry-mit-haehnchen-und-reis.webp",
+   "imageSource": "ai",
+   "description": "Ein sattes Curry aus Hähnchenbrust, passierten Tomaten und Kokosmilch, das mit Garam Masala, Kurkuma und Limettensaft abgerundet wird.",
+   "tip": "Die Gewürze erst kurz vor dem Auffüllen einrühren, damit ihr Aroma nicht in der langen Schmorzeit verloren geht.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 45 Minuten"
+    }
+   ],
+   "tags": [
+    "curry",
+    "ein-topf",
+    "protein",
+    "gemüse",
+    "huhn",
+    "rock-cook"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 600.0,
+     "unit": "g",
+     "item": "Hähnchenbrust (in Stücke geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Stück",
+     "item": "Zwiebel (gewürfelt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "Stück",
+     "item": "Knoblauchzehen (fein gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 20.0,
+     "unit": "g",
+     "item": "Ingwer (fein gerieben)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Garam Masala",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Kurkuma",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Kreuzkümmel",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Chilipulver",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 400.0,
+     "unit": "g",
+     "item": "passierte Tomaten",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "ml",
+     "item": "Kokosmilch",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Ghee",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Limettensaft",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 300.0,
+     "unit": "g",
+     "item": "Basmatireis",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Bund",
+     "item": "Koriander (gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Hähnchen anbraten: 600 g Hähnchenbrust in 1 EL Ghee scharf anbraten, bis die Stücke rundum goldbraun sind. Das Fleisch danach herausnehmen und beiseitestellen.",
+     "group": null
+    },
+    {
+     "text": "Gemüse anschwitzen: Die gewürfelte Zwiebel, 3 Knoblauchzehen und den geriebenen Ingwer in derselben Pfanne weich anschwitzen, bis die Zwiebel durchscheinend ist und süßlich duftet.",
+     "group": null
+    },
+    {
+     "text": "Gewürze anrösten: 2 EL Garam Masala, 1 TL Kurkuma, 1 TL Kreuzkümmel und 1 TL Chilipulver über die Zwiebel streuen und eine Minute röstend aromatisieren, ohne die Gewürze zu verbrennen.",
+     "group": null
+    },
+    {
+     "text": "Curry schmoren: 400 g passierte Tomaten und 1 TL Salz dazugeben, das Hähnchen zurück in die Pfanne legen und alles 20 Minuten bei kleiner Hitze schmoren.",
+     "group": null
+    },
+    {
+     "text": "Sauce cremig rühren: 200 ml Kokosmilch unterrühren, 1 EL Limettensaft dazugeben und die Sauce offen weitere 5 Minuten köcheln, bis sie cremig und dickflüssig ist.",
+     "group": null
+    },
+    {
+     "text": "Reis kochen: 300 g Basmatireis in Salzwasser aufkochen, 12 Minuten bei kleiner Hitze garen und anschließend fluffig aufflockern.",
+     "group": null
+    },
+    {
+     "text": "Curry anrichten: Den Reis auf die Teller verteilen, das Curry darüber gießen und das Gericht mit dem gehackten Koriander bestreuen.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "spotlight-salat-mit-gegrilltem-haehnchen",
+   "title": "Spotlight-Salat mit gegrilltem Hähnchen",
+   "collection": "europa",
+   "region": "Europa",
+   "category": "Deutschland",
+   "servings": 2,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "spotlight-salat-mit-gegrilltem-haehnchen.webp",
+   "imageSource": "ai",
+   "description": "Ein knackiger Salat aus Rucola, Mais und Paprika, belegt mit angebratenem Hähnchenbrust und einem Dressing aus Balsamicoessig und Senf.",
+   "tip": "Das Dressing erst unmittelbar vor dem Anmachen anrühren, damit der Salat blattgrün und knackig bleibt.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 30 Minuten"
+    }
+   ],
+   "tags": [
+    "grill",
+    "low-carb",
+    "protein",
+    "gemüse",
+    "huhn",
+    "rock-cook"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 400.0,
+     "unit": "g",
+     "item": "Hähnchenbrust",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "g",
+     "item": "Rucola",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 150.0,
+     "unit": "g",
+     "item": "Mais",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Stück",
+     "item": "rote Paprika (in Streifen geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Stück",
+     "item": "Gurke (in Scheiben geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "g",
+     "item": "Kichererbsen (gegart)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Olivenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Balsamicoessig",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Honig",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Senf",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Stück",
+     "item": "Knoblauchzehe (gepresst)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Pfeffer",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Hähnchen marinieren: 400 g Hähnchenbrust mit 1 EL Olivenöl, 1 Prise Salz und 1 Prise Pfeffer von allen Seiten einreiben und 10 Minuten ruhen lassen.",
+     "group": null
+    },
+    {
+     "text": "Fleisch anbraten: Die Hähnchenbrust in der heißen Pfanne 6 bis 8 Minuten scharf anbraten, bis sie goldbraun sind, und anschließend in Streifen schneiden.",
+     "group": null
+    },
+    {
+     "text": "Salat anrichten: 200 g Rucola, 150 g Mais, die rote Paprika, die Gurke und 100 g Kichererbsen in einer weiten Schale verteilen und locker überschichten.",
+     "group": null
+    },
+    {
+     "text": "Dressing anrühren: 1 EL Balsamicoessig, 1 TL Honig, 1 TL Senf, das restliche Olivenöl und die gepresste Knoblauchzehe verrühren, bis eine cremige Sauce entsteht.",
+     "group": null
+    },
+    {
+     "text": "Salat anmachen: Das Dressing über den Salat gießen, die Streifen der Hähnchenbrust obendrauf legen und alles mit Salz und Pfeffer abschmecken.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "platten-schnitten-mit-roastbeef",
+   "title": "Platten-Schnitten mit Roastbeef",
+   "collection": "europa",
+   "region": "Europa",
+   "category": "Deutschland",
+   "servings": 2,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "platten-schnitten-mit-roastbeef.webp",
+   "imageSource": "ai",
+   "description": "Schnelle offene Brote mit Frischkäse, hauchdünnem Roastbeef, Essiggurken und Schnittlauch, die diagonal halbiert serviert werden.",
+   "tip": "Das Sauerteigbrot kurz vor dem Belegen leicht toasten, damit es unter dem Roastbeef nicht durchweicht.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 15 Minuten"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "dessert",
+    "snack",
+    "backen",
+    "protein",
+    "schnell",
+    "rock-cook"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 300.0,
+     "unit": "g",
+     "item": "Roastbeef (in dünne Scheiben geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "Scheibe",
+     "item": "Sauerteigbrot",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Frischkäse",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Senf",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Essiggurken (in Scheiben geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Bund",
+     "item": "Schnittlauch (fein geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Pfeffer",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Rucola",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Brot belegen: 2 Scheiben Sauerteigbrot mit 2 EL Frischkäse bestreichen und die 300 g Roastbeef großzügig darauflegen.",
+     "group": null
+    },
+    {
+     "text": "Belag verteilen: 1 TL Senf auf den Roastbeef streichen, 1 EL Essiggurken und den geschnittenen Schnittlauch darübergeben und mit 1 EL Rucola abschließen.",
+     "group": null
+    },
+    {
+     "text": "Würzen und schneiden: Die Schnitten mit 1 Prise Salz und 1 Prise Pfeffer abschmecken und mit einem scharfen Messer diagonal halbieren.",
+     "group": null
+    },
+    {
+     "text": "Schnitte anrichten: Die halbierten Schnitten auf einem Teller verteilen und sofort servieren, solange das Brot knusprig bleibt.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "ampel-bratlinge",
+   "title": "Ampel-Bratlinge",
+   "collection": "europa",
+   "region": "Europa",
+   "category": "Deutschland",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "ampel-bratlinge.webp",
+   "imageSource": "ai",
+   "description": "Goldbraune Kartoffel-Karotten-Bratlinge, die mit einem würzigen Krauterquark serviert werden.",
+   "tip": "Die geriebenen Kartoffeln leicht ausdrücken, damit die Bratlinge beim Wenden nicht zerfallen.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 30 Minuten"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "beilage",
+    "snack",
+    "protein",
+    "gemüse",
+    "rock-cook"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 700.0,
+     "unit": "g",
+     "item": "Kartoffeln (geschält und grob gerieben)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Stück",
+     "item": "Zwiebel (fein gewürfelt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "Stück",
+     "item": "Karotten (fein gerieben)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Mehl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Stück",
+     "item": "Ei",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Backpulver",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "EL",
+     "item": "Sonnenblumenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Paprikapulver",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "g",
+     "item": "Krauterquark",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Bund",
+     "item": "Schnittlauch (fein geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Stück",
+     "item": "Knoblauchzehe (gerieben)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Gemüse vorbereiten: 700 g Kartoffeln schälen und grob reiben, 1 Zwiebel fein würfeln und 2 Karotten fein gerieben bereitstellen.",
+     "group": null
+    },
+    {
+     "text": "Teig kneten: Kartoffeln, Zwiebel, Karotten, 2 EL Mehl, 1 Ei, 1 TL Backpulver und 1 Prise Salz zu einem geschmeidigen Teig kneten.",
+     "group": null
+    },
+    {
+     "text": "Bratlinge braten: Kleine flache Bratlinge formen und in 3 EL Sonnenblumenöl beidseitig goldbraun braten, anschließend mit 1 EL Paprikapulver bestreuen.",
+     "group": null
+    },
+    {
+     "text": "Quark anrühren: 200 g Krauterquark mit dem geschnittenen Schnittlauch und der geriebenen Knoblauchzehe glatt verrühren und mit 1 Prise Salz abschmecken.",
+     "group": null
+    },
+    {
+     "text": "Bratlinge servieren: Die Bratlinge warm auf einer Platte verteilen und mit dem Krauterquark und etwas Paprikapulver bestreut servieren.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "vinyl-flatbread-mit-tomaten-und-knoblauch",
+   "title": "Vinyl-Flatbread mit Tomaten und Knoblauch",
+   "collection": "europa",
+   "region": "Europa",
+   "category": "Italien",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "vinyl-flatbread-mit-tomaten-und-knoblauch.webp",
+   "imageSource": "ai",
+   "description": "Ein dünnes Hefeteig-Flatbread mit Tomaten, Knoblauch, Oregano und Basilikum, das am Rand knusprig goldbraun wird.",
+   "tip": "Die Tomaten vor dem Belegen etwas abtropfen lassen, damit der Teig unten knusprig und nicht matschig wird.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 25 Minuten"
+    },
+    {
+     "label": "Temperatur",
+     "value": "220 °C"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "vegan",
+    "backen",
+    "schnell",
+    "rock-cook"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 500.0,
+     "unit": "g",
+     "item": "Weizenmehl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 7.0,
+     "unit": "g",
+     "item": "Trockenhefe",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 10.0,
+     "unit": "g",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 300.0,
+     "unit": "ml",
+     "item": "Wasser",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "EL",
+     "item": "Olivenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 400.0,
+     "unit": "g",
+     "item": "Tomaten (in Scheiben geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "Stück",
+     "item": "Knoblauchzehen (fein gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Olivenöl (für die Tomaten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Oregano",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Bund",
+     "item": "Basilikum (gerissen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Pfeffer",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Olivenöl (für den Rand)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Teig kneten: 500 g Weizenmehl, 7 g Trockenhefe, 10 g Salz, 300 ml Wasser und 3 EL Olivenöl zu einem glatten Teig kneten.",
+     "group": null
+    },
+    {
+     "text": "Teig gehen lassen: Den Teig abdecken und etwa 1 Stunde ruhen lassen, bis er sich gut ausziehen lässt und viele Blasen zeigt.",
+     "group": null
+    },
+    {
+     "text": "Beleg vorbereiten: 400 g Tomaten mit 3 Knoblauchzehen, 1 TL Oregano, 1 Prise Pfeffer und 1 EL Olivenöl anmachen und die Flüssigkeit abtropfen lassen.",
+     "group": null
+    },
+    {
+     "text": "Flatbread formen: Den Teig auf ein Blech ziehen, die Tomaten verteilen und den Rand mit 2 EL Olivenöl bestreichen.",
+     "group": null
+    },
+    {
+     "text": "Flatbread backen: Bei 220 °C 15 bis 18 Minuten backen, bis der Rand goldbraun ist, und das fertige Brot mit dem Basilikum bestreuen.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "crowd-popcorn-mit-parmesan",
+   "title": "Crowd-Popcorn mit Parmesan",
+   "collection": "nordamerika",
+   "region": "Nordamerika",
+   "category": "USA – Midwest",
+   "servings": 2,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "crowd-popcorn-mit-parmesan.webp",
+   "imageSource": "ai",
+   "description": "Knuspriges Popcorn, das mit geschmolzener Butter, geriebenem Parmesan und Chiliflocken überzogen ist.",
+   "tip": "Die Buttermischung erst kurz vor dem Servieren über das Popcorn geben, sonst wird es schnell weich.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 10 Minuten"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "snack",
+    "schnell",
+    "rock-cook"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 100.0,
+     "unit": "g",
+     "item": "Popcorn-Mais",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "EL",
+     "item": "Öl (neutral)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 60.0,
+     "unit": "g",
+     "item": "Butter",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 60.0,
+     "unit": "g",
+     "item": "Parmesan (gerieben)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 0.5,
+     "unit": "TL",
+     "item": "Chiliflocken",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Honig",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Mais schwenken: Den Popcorn-Mais mit 3 EL Öl in einem schweren Topf bei mittlerer Hitze schwenken, bis die ersten Körner zu poppen beginnen. Den Deckel auflegen und den Topf vom Herd nehmen, damit die Körner weiter platzen.",
+     "group": null
+    },
+    {
+     "text": "Butter schmelzen: Die Butter in einem kleinen Topf schmelzen und den geriebenen Parmesan, das Salz und die Chiliflocken unterrühren, bis eine cremige Sauce entsteht.",
+     "group": null
+    },
+    {
+     "text": "Popcorn wenden: Das fertige Popcorn in eine große Schale geben und die Buttermischung sofort darüber gießen. Das Popcorn gründlich wenden, damit jedes Korn glänzt und gleichmäßig bestrichen ist.",
+     "group": null
+    },
+    {
+     "text": "Honig verfeinern: Das fertige Popcorn mit etwas Honig bestreichen und warm servieren, solange es noch knusprig ist und die Butter glänzt.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "encore-bowl-mit-haehnchen-und-gemuese",
+   "title": "Encore-Bowl mit Hähnchen und Gemüse",
+   "collection": "asien",
+   "region": "Asien",
+   "category": "Thailand",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "encore-bowl-mit-haehnchen-und-gemuese.webp",
+   "imageSource": "ai",
+   "description": "Eine flüssige Schale mit Jasminreis, angebratenem Hähnchen, buntem Gemüse und einer kräftigen Erdnusssauce.",
+   "tip": "Die Sauce erst kurz vor dem Anrichten anmachen, damit der Reis nicht durchnässt wird.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 30 Minuten"
+    }
+   ],
+   "tags": [
+    "ein-topf",
+    "protein",
+    "gemüse",
+    "huhn",
+    "rock-cook"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 300.0,
+     "unit": "g",
+     "item": "Hähnchenbrust (in Streifen geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "g",
+     "item": "Jasminreis",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Paprika (in Streifen geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Zucchini (in Halbmonde geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "g",
+     "item": "Sojasprossen",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "EL",
+     "item": "Sojasauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Fischauszug",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Honig",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Sesamöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Reisessig",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Erdnusssaucen",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Limette",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Chili (rot)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Bund",
+     "item": "Koriander",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Reis kochen: Den Jasminreis nach Packungsangabe in Wasser garen und warm halten, damit er die Sauce am Ende aufsaugt.",
+     "group": null
+    },
+    {
+     "text": "Sojasprossen blanchieren: Die Sojasprossen in kochendem Wasser kurz blanchieren und in ein Sieb geben, damit sie beim Anbraten nicht zu weich werden.",
+     "group": null
+    },
+    {
+     "text": "Hähnchen anbraten: Die Hähnchenbrust in einem Wok scharf anbraten, bis die Streifen goldbraun sind. Die Paprika und den Zucchini dazugeben und 3 Minuten mitbraten.",
+     "group": null
+    },
+    {
+     "text": "Sauce anmachen: Mit Sojasauce, Fischauszug, Honig, Sesamöl, Reisessig und Erdnusssaucen anmachen und 2 Minuten köcheln lassen, bis die Sauce cremig wird.",
+     "group": null
+    },
+    {
+     "text": "Bowl anrichten: Den Jasminreis in Schalen verteilen, das Hähnchen mit dem Gemüse und der Sauce darübergeben und mit Limette, Chili und Koriander abschmecken.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "soundcheck-kartoffelpuffer-mit-kraeuterquark",
+   "title": "Soundcheck-Kartoffelpuffer mit Kräuterquark",
+   "collection": "europa",
+   "region": "Europa",
+   "category": "Deutschland",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "soundcheck-kartoffelpuffer-mit-kraeuterquark.webp",
+   "imageSource": "ai",
+   "description": "Goldbraun gebratene Kartoffelpuffer, die mit einer pikanten Kräuterquark-Sauce serviert werden.",
+   "tip": "Die Kartoffeln nach dem Reiben kurz auspressen, dann bleiben die Puffer beim Braten fest und werden nicht zu Teig.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 40 Minuten"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "beilage",
+    "protein",
+    "gemüse",
+    "rock-cook"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 1.0,
+     "unit": "kg",
+     "item": "Kartoffeln",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Zwiebel",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Ei",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "EL",
+     "item": "Semmelbrösel",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Mehl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Backpulver",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 5.0,
+     "unit": "EL",
+     "item": "Sonnenblumenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 250.0,
+     "unit": "g",
+     "item": "Kräuterquark",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Bund",
+     "item": "Schnittlauch",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Bund",
+     "item": "Dill",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Essig",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Senf",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Pfeffer (gemahlen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Kartoffeln vorbereiten: Die Kartoffeln schälen, grob reiben und die Zwiebel fein würfeln. Beides in einer Schale sammeln, damit die Masse nicht zu feucht wird.",
+     "group": null
+    },
+    {
+     "text": "Pufferteig herstellen: Das Ei, die Semmelbrösel, das Mehl, das Backpulver und das Salz zur Kartoffelmasse geben und alles gut vermengen, bis der Teig an den Händen haftet.",
+     "group": null
+    },
+    {
+     "text": "Puffer braten: Kleine flache Puffer in Sonnenblumenöl beidseitig goldbraun braten und danach auf Küchenpapier legen, damit überschüssiges Fett abtropft.",
+     "group": null
+    },
+    {
+     "text": "Quark anrühren: Den Kräuterquark mit Schnittlauch, Dill, Essig, Senf, Salz und Pfeffer anrühren, bis eine streichfähige Sauce entsteht.",
+     "group": null
+    },
+    {
+     "text": "Servieren der Beilage: Die Puffer warm mit dem Kräuterquark anrichten und sofort servieren, solange die Ränder noch knusprig sind.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "gitarren-pizza-mit-scharfer-salami",
+   "title": "Gitarren-Pizza mit scharfer Salami",
+   "collection": "europa",
+   "region": "Europa",
+   "category": "Italien",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "gitarren-pizza-mit-scharfer-salami.webp",
+   "imageSource": "ai",
+   "description": "Ein dünner Pizzateig mit passierten Tomaten, Mozzarella und scharfer Salami, kräftig gewürzt mit Oregano und Chiliflocken.",
+   "tip": "Die Salami erst auflegen, wenn der Teig bereits etwas Farbe zeigt, sonst verbrennt sie vor dem Biss.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 30 Minuten"
+    },
+    {
+     "label": "Temperatur",
+     "value": "250 °C"
+    }
+   ],
+   "tags": [
+    "snack",
+    "backen",
+    "protein",
+    "rock-cook"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 500.0,
+     "unit": "g",
+     "item": "Weizenmehl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 7.0,
+     "unit": "g",
+     "item": "Trockenhefe",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 10.0,
+     "unit": "g",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 300.0,
+     "unit": "ml",
+     "item": "Wasser",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "EL",
+     "item": "Olivenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 250.0,
+     "unit": "g",
+     "item": "Tomaten (passiert)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Oregano",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "g",
+     "item": "Salami (in Scheiben geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 150.0,
+     "unit": "g",
+     "item": "Mozzarella (gerieben)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "g",
+     "item": "Parmesan (gerieben)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Bund",
+     "item": "Basilikum",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Chiliflocken",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Teig kneten: Weizenmehl, Trockenhefe, Salz und Wasser zu einem weichen Teig kneten und 1 EL Olivenöl dazugeben. Den Teig etwa 1 Stunde gehen lassen, bis er sich gut ausrollen lässt.",
+     "group": null
+    },
+    {
+     "text": "Boden ausrollen: Den Teig rund und dünn ausrollen und auf ein mit 1 EL Olivenöl benetztes Backblech legen. Die Ränder leicht aufziehen, damit sie beim Backen knusprig werden.",
+     "group": null
+    },
+    {
+     "text": "Boden belegen: Die Tomaten mit Oregano und 1 EL Olivenöl auf dem Teig verteilen, dann die Salami und den Mozzarella daraufgeben und die Chiliflocken darüber streuen.",
+     "group": null
+    },
+    {
+     "text": "Pizza backen: Den Backofen auf 250 °C vorheizen und die Pizza 12 bis 14 Minuten backen, bis der Rand goldbraun ist und der Käse Blasen wirft.",
+     "group": null
+    },
+    {
+     "text": "Pizza belegen: Die fertige Pizza mit dem geriebenen Parmesan bestreuen und mit Basilikum belegen. Kurz ruhen lassen, damit der Belag etwas bindet.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "rock-plate-chicken-vom-blech",
+   "title": "Rock-Plate Chicken vom Blech",
+   "collection": "nordamerika",
+   "region": "Nordamerika",
+   "category": "USA – Westen & Hawaii",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "rock-plate-chicken-vom-blech.webp",
+   "imageSource": "ai",
+   "description": "Würzige Hähnchenschenkel, die auf Kartoffeln, Paprika und Zwiebel zu einem saftigen Blechgericht garen.",
+   "tip": "Die Kartoffeln in Einzelwürfel schneiden, damit sie gleichmäßig garen und am Blech etwas knusprig werden.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 55 Minuten"
+    },
+    {
+     "label": "Temperatur",
+     "value": "200 °C"
+    }
+   ],
+   "tags": [
+    "ein-topf",
+    "blechgericht",
+    "protein",
+    "gemüse",
+    "huhn",
+    "rock-cook"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 8.0,
+     "unit": "",
+     "item": "Hähnchenschenkel",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 600.0,
+     "unit": "g",
+     "item": "Kartoffeln (in Würfel geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "",
+     "item": "rote Paprika (in Streifen geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Zwiebel (in Spalten geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 4.0,
+     "unit": "EL",
+     "item": "Olivenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "TL",
+     "item": "Paprikapulver",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Knoblauchpulver",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Oregano",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "TL",
+     "item": "Honig",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Sojasauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Pfeffer (gemahlen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "",
+     "item": "Zitrone",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Bund",
+     "item": "Petersilie",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Schenkel anreiben: Die Hähnchenschenkel mit 3 EL Olivenöl, Paprikapulver, Knoblauchpulver, Oregano, Honig, Sojasauce, Salz und Pfeffer anreiben und 10 Minuten ziehen lassen.",
+     "group": null
+    },
+    {
+     "text": "Blech vorbereiten: Das Backblech mit dem restlichen Olivenöl benetzen, die Kartoffeln, die rote Paprika und die Zwiebel darunterlegen und die Hähnchenschenkel obendrauf setzen.",
+     "group": null
+    },
+    {
+     "text": "Das Blech garen: Das Blech in den auf 200 °C vorgeheizten Backofen schieben und etwa 45 Minuten garen, bis das Fleisch goldbraun ist und der Saft klar herausläuft.",
+     "group": null
+    },
+    {
+     "text": "Fleisch anrichten: Die Hähnchenschenkel mit den Kartoffeln auf einer großen Platte anrichten und den warmen Saft aus dem Blech darübergeben.",
+     "group": null
+    },
+    {
+     "text": "Mit Zitrone abschmecken: Das Fleisch mit dem Saft der Zitrone beträufeln und mit gehackter Petersilie bestreuen, danach sofort servieren.",
      "group": null
     }
    ]

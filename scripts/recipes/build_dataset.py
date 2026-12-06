@@ -35,6 +35,14 @@ for _index in range(1, 5):
     except ImportError:
         continue
     ZONE_I.extend(getattr(_module, 'ZONE_J%d' % _index, []))
+
+# Zone K: Rezepte der neuen Kategorie Rock & Cook.
+for _index in range(1, 4):
+    try:
+        _module = importlib.import_module('zone_k%d' % _index)
+    except ImportError:
+        continue
+    ZONE_I.extend(getattr(_module, 'ZONE_K%d' % _index, []))
 import os as _os
 HERE = _os.path.dirname(_os.path.abspath(__file__))
 ROOT = _os.path.dirname(_os.path.dirname(HERE))

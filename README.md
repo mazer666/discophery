@@ -24,7 +24,8 @@ Diese App aggregiert RSS-Feeds deiner Lieblingsseiten und präsentiert sie in ei
 Neben dem News-Feed gibt es einen zweiten Bereich mit einer privaten Rezeptsammlung.
 
 - **Tagesrezept** — Jeden Tag ein anderer Vorschlag, per „Neu würfeln" lässt sich für heute ein anderes Rezept ziehen. Vorgeschlagen werden nur Gerichte, die für sich eine Mahlzeit ergeben — keine Torten und Kuchen.
-- **Alle Rezepte** — 540 Rezepte, sortierbar und durchsuchbar. Die Auswahl ist nach Regionen unterteilt: Einzelrezepte, Europa, Asien, Afrika, Naher Osten, Lateinamerika, Nordamerika, Australien, Klassiker und US-Klassiker.
+- **Alle Rezepte** — 555 Rezepte, sortierbar und durchsuchbar. Die Auswahl ist nach Regionen unterteilt: Einzelrezepte, Europa, Asien, Afrika, Naher Osten, Lateinamerika, Nordamerika, Australien, Klassiker und US-Klassiker.
+- **Rock & Cook** — 15 eigene Rezepte mit rockigem Namen: Riff-Fritten, Beat-Suppe, Backstage-Bowl, Trommel-Frikadellen, Tournee-Wrap, Headliner-Curry, Spotlight-Salat, Platten-Schnitten, Ampel-Bratlinge, Vinyl-Flatbread, Crowd-Popcorn, Encore-Bowl, Soundcheck-Kartoffelpuffer, Gitarren-Pizza und Rock-Plate Chicken vom Blech.
 - **Sonderkategorien** — Über eine Filterleiste lassen sich Rezepte nach Schlagwörtern eingrenzen, zum Beispiel vegetarisch, vegan, Airfryer, Slow Cooker, Suppe, Curry, Beilage, Dessert, Frühstück, Snack, Grill, Blechgericht oder Vorrat. Mehrere Kategorien wirken wahlweise gemeinsam (Beliebig) oder alle zusammen (Alle Tags).
 - **Portionen** — Die Personenzahl ist pro Rezept einstellbar; alle Mengen skalieren mit.
 - **Kochmodus** — Zubereitungsschritte lassen sich abhaken; der Stand bleibt im Browser gespeichert.

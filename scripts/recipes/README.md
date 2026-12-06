@@ -49,6 +49,7 @@ python3 scripts/validate-recipes.py         # Pruefung des Ergebnisses
 | `zone_h1.py` | weitere Einzelrezepte (Wiener Rostbraten, Cevapčići, Storchenschnitzel, Cordon bleu, Palatschinken, Peking duck …) |
 | `zone_i1.py`, `zone_i2.py`, `zone_i3.py` | 24 Rezepte aus abfotografierten Seiten der Sammlung, eigenständig formuliert und ohne Quellenangabe (`sourceLabel: None`) |
 | `zone_j1.py` … `zone_j4.py` | 26 weitere Rezepte aus der zweiten Folge abfotografierter Seiten, ebenfalls eigenständig formuliert und ohne Quellenangabe |
+| `zone_k1.py` … `zone_k3.py` | 15 Rezepte der Kategorie „Rock & Cook“ — eigene Kreationen mit rockigen Namen, ohne übernommene Rezepte |
 | `tags.py` | vergibt die Sonderkategorien: eigene Angaben der neuen Rezepte plus Ableitung aus Titel, Zutaten, Schritten und Zeitangabe für die älteren Rezepte |
 
 Der Builder liest alle Zonen ein und schreibt das Ergebnis nach `public/data/recipes.json`.
