@@ -12,7 +12,7 @@ TAG_ORDER = [
     'frühstück', 'snack', 'sauce', 'dip', 'backen', 'blechgericht', 'grill',
     'airfryer', 'slow-cooker', 'mikrowelle', 'pfanne', 'low-carb', 'protein',
     'gemüse', 'huhn', 'vorrat', 'fermentiert', 'schnell', 'sandwich', 'glas',
-    'smoothie', 'rock-cook',
+    'smoothie', 'rock-cook', 'chinesisch',
 ]
 
 ALLOWED_TAGS = set(TAG_ORDER)

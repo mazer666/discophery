@@ -140,6 +140,21 @@ with sync_playwright() as p:
     page.wait_for_timeout(250)
     check('Kategorie Rock & Cook abwaehlbar',
           page.locator('.recipe-card').count() == TOTAL)
+    CN = sum(1 for r in DATA['recipes'] if 'chinesisch' in (r.get('tags') or []))
+    page.click('#recipe-tag-chips .recipe-chip[data-tag="chinesisch"]')
+    page.wait_for_timeout(250)
+    cn_cards = page.locator('.recipe-card').count()
+    check('Kategorie Chinesisch filtert', cn_cards == CN and CN > 0,
+          '%d von %d' % (cn_cards, CN))
+    cn_titles = page.locator('.recipe-card__title').all_inner_texts()
+    DIACRITICS = 'āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü'
+    check('Chinesische Rezepte tragen den Originalnamen',
+          all(any(ch in t.lower() for ch in DIACRITICS) for t in cn_titles),
+          cn_titles[:3])
+    page.click('#recipe-tag-chips .recipe-chip[data-tag="chinesisch"]')
+    page.wait_for_timeout(250)
+    check('Kategorie Chinesisch abwaehlbar',
+          page.locator('.recipe-card').count() == TOTAL)
     mode_text = page.inner_text('#recipe-tag-mode')
     check('Umschalter fuer Tag-Logik vorhanden', mode_text.strip() != '', mode_text)
     page.click('#recipe-tag-mode')

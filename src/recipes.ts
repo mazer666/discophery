@@ -52,7 +52,7 @@ export const TAG_ORDER: string[] = [
   'frühstück', 'snack', 'sauce', 'dip', 'backen', 'blechgericht', 'grill',
   'airfryer', 'slow-cooker', 'mikrowelle', 'pfanne', 'low-carb', 'protein',
   'gemüse', 'huhn', 'vorrat', 'fermentiert', 'schnell', 'sandwich', 'glas',
-  'smoothie', 'rock-cook',
+  'smoothie', 'rock-cook', 'chinesisch',
 ];
 
 /** Anzeigenamen der Sonderkategorien. */
@@ -86,6 +86,7 @@ export const TAG_LABELS: Record<string, string> = {
   glas: 'Im Glas',
   smoothie: 'Smoothie',
   'rock-cook': 'Rock & Cook',
+  'chinesisch': 'Chinesisch',
 };
 
 /** Anzeigename einer Sonderkategorie (mit Rückfall auf den Schlüssel). */

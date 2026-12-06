@@ -3,9 +3,9 @@
  "generated": "2026-12-05",
  "source": "Meine_Rezeptsammlung_2026.pdf",
  "counts": {
-  "total": 555,
+  "total": 572,
   "afrika": 20,
-  "asien": 97,
+  "asien": 114,
   "australien": 16,
   "einzelrezepte": 26,
   "europa": 223,
@@ -67309,6 +67309,2659 @@
     },
     {
      "text": "Mit Zitrone abschmecken: Das Fleisch mit dem Saft der Zitrone beträufeln und mit gehackter Petersilie bestreuen, danach sofort servieren.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "haehnchen-in-erdnusssauce",
+   "title": "Hähnchen in Erdnusssauce (Huā Shēng Jī)",
+   "collection": "asien",
+   "region": "Asien",
+   "category": "China",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "haehnchen-in-erdnusssauce.webp",
+   "imageSource": "ai",
+   "description": "Zartes Hähnchen in einer cremigen Erdnusssauce mit Ingwer, Knoblauch und Curry, abgerundet mit gerösteten Erdnüssen und Frühlingszwiebeln.",
+   "tip": "Die Erdnusssauce erst kurz vor dem Anrichten anrühren, damit sie nicht ausflockt.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 45 Minuten"
+    }
+   ],
+   "tags": [
+    "ein-topf",
+    "sauce",
+    "low-carb",
+    "protein",
+    "gemüse",
+    "huhn",
+    "chinesisch"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 600.0,
+     "unit": "g",
+     "item": "Hähnchenbrust (in Stücke geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Erdnussbutter",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "ml",
+     "item": "Kokosmilch",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Sojasauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Sesamöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "Stück",
+     "item": "Knoblauchzehen (fein gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 20.0,
+     "unit": "g",
+     "item": "frischer Ingwer (gerieben)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Currypulver",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Paprikapulver",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Zitronensaft",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Bund",
+     "item": "Frühlingszwiebeln (in Ringe geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "EL",
+     "item": "Erdnüsse (geröstet)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Sesamkörner",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Pfeffer",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Hähnchen vorbereiten: Die Hähnchenbrust in mundgerechte Stücke schneiden und mit dem Salz und dem Pfeffer würzen.",
+     "group": null
+    },
+    {
+     "text": "Sauce anrühren: Die Erdnussbutter mit der Kokosmilch, der Sojasauce, dem Zitronensaft und 100 ml Wasser zu einer glatten Sauce verrühren.",
+     "group": null
+    },
+    {
+     "text": "Aromen anschwitzen: Das Sesamöl in einer Pfanne erhitzen, die Knoblauchzehen und den frischen Ingwer eine Minute anbraten und mit dem Currypulver und dem Paprikapulver weitere 30 Sekunden rösten.",
+     "group": null
+    },
+    {
+     "text": "Hähnchen anbraten: Das Hähnchen in die Pfanne geben und rundum goldbraun anbraten, bis die Stücke durchgaren.",
+     "group": null
+    },
+    {
+     "text": "Sauce garen: Die Sauce dazugeben, die Pfanne mit einem Deckel verschließen und das Hähnchen acht Minuten bei niedriger Hitze garen.",
+     "group": null
+    },
+    {
+     "text": "Garnieren und anrichten: Die Frühlingszwiebeln über das Hähnchen streuen, die gerösteten Erdnüsse und die Sesamkörner darüber verteilen und mit Reis servieren.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "huhn-mit-walnuessen",
+   "title": "Huhn mit Walnüssen (Hé Táo Jī)",
+   "collection": "asien",
+   "region": "Asien",
+   "category": "China",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "huhn-mit-walnuessen.webp",
+   "imageSource": "ai",
+   "description": "Knusprig angebratenes Huhn mit Walnüssen, Paprika und Champignons in einer glänzenden Sojasauce.",
+   "tip": "Die Walnüsse erst kurz vor dem Servieren unterheben, damit sie knusprig bleiben.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 40 Minuten"
+    }
+   ],
+   "tags": [
+    "protein",
+    "gemüse",
+    "huhn",
+    "chinesisch"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 700.0,
+     "unit": "g",
+     "item": "Hähnchenschenkel (in Stücke geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "g",
+     "item": "Walnüsse (geröstet und grob gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Stück",
+     "item": "rote Paprika (in Streifen geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "Stück",
+     "item": "Champignons (in Scheiben geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Stück",
+     "item": "Frühlingszwiebel (in Ringe geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Sojasauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Austernsauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Zucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Sesamöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Speisestärke",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 250.0,
+     "unit": "ml",
+     "item": "Hühnerbrühe",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Huhn anbraten: Das Sesamöl in einer Pfanne erhitzen und die Hähnchenschenkel rundum sechs Minuten goldbraun anbraten.",
+     "group": null
+    },
+    {
+     "text": "Gemüse schneiden: Die rote Paprika in Streifen schneiden, die Champignons in Scheiben schneiden und den Frühlingszwiebel in Ringe schneiden.",
+     "group": null
+    },
+    {
+     "text": "Sauce anrühren: Die Sojasauce, die Austernsauce, den Zucker und die Speisestärke mit der Hühnerbrühe glatt verrühren.",
+     "group": null
+    },
+    {
+     "text": "Gemüse scharf anbraten: Die Champignons und die rote Paprika drei Minuten anbraten und dann den Frühlingszwiebel dazugeben.",
+     "group": null
+    },
+    {
+     "text": "Alles zusammen: Das Hähnchen zu dem Gemüse geben, die Sauce dazugießen und alles zehn Minuten schmoren, bis die Sauce eindickt.",
+     "group": null
+    },
+    {
+     "text": "Walnüsse unterheben: Die gerösteten Walnüsse unterheben, das Gericht auf Reis anrichten und mit Frühlingszwiebeln bestreuen.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "haehnchen-mit-sojasprossen",
+   "title": "Hähnchenbrust mit Sojasprossen (Dòu Yá Jī)",
+   "collection": "asien",
+   "region": "Asien",
+   "category": "China",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "haehnchen-mit-sojasprossen.webp",
+   "imageSource": "ai",
+   "description": "Scharf angebratene Hähnchenstreifen mit knackigen Sojasprossen, roter Paprika und einer würzigen Sojasauce.",
+   "tip": "Die Sojasprossen erst kurz vor dem Garen zugeben, damit sie ihren Biss behalten.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 30 Minuten"
+    }
+   ],
+   "tags": [
+    "protein",
+    "gemüse",
+    "huhn",
+    "schnell",
+    "chinesisch"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 600.0,
+     "unit": "g",
+     "item": "Hähnchenbrust (in Streifen geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "g",
+     "item": "Sojasprossen (geputzt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Stück",
+     "item": "rote Paprika (in Streifen geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "Stück",
+     "item": "Knoblauchzehen (fein gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Sojasauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "helle Sojasauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Sesamöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Ingwerpulver",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Speisestärke",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Sonnenblumenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Sesamkörner",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Hähnchen marinieren: Die Hähnchenbrust in Streifen schneiden und mit der Sojasauce, dem Ingwerpulver und der Speisestärke 15 Minuten marinieren.",
+     "group": null
+    },
+    {
+     "text": "Gemüse schneiden: Die Sojasprossen putzen, die rote Paprika in Streifen schneiden und den Knoblauch fein hacken.",
+     "group": null
+    },
+    {
+     "text": "Hähnchen anbraten: Das Sonnenblumenöl in einem Wok erhitzen, die Hähnchenstreifen vier Minuten scharf anbraten und dann herausnehmen.",
+     "group": null
+    },
+    {
+     "text": "Gemüse anbraten: Die Sojasprossen, die rote Paprika und der Knoblauch drei Minuten im heißen Öl anbraten, bis das Gemüse noch etwas Biss hat.",
+     "group": null
+    },
+    {
+     "text": "Alles vereinen: Die Hähnchenstreifen zurück in den Wok geben, die helle Sojasauce und das Sesamöl dazugeben und zwei Minuten weiter schwenken.",
+     "group": null
+    },
+    {
+     "text": "Anrichten und servieren: Das Hähnchen mit den Sojasprossen auf Reis anrichten und mit den Sesamkörnern bestreuen.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "haehnchen-mit-sesam",
+   "title": "Hähnchen mit Sesam (Zhī Má Jī)",
+   "collection": "asien",
+   "region": "Asien",
+   "category": "China",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "haehnchen-mit-sesam.webp",
+   "imageSource": "ai",
+   "description": "Geschmortes Hähnchen in einer aromatischen Sesampaste-Sauce mit Knoblauch, Ingwer und Frühlingszwiebeln.",
+   "tip": "Den Knoblauch im Sesamöl nur kurz anbraten, sonst wird die Sauce bitter.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 40 Minuten"
+    }
+   ],
+   "tags": [
+    "protein",
+    "huhn",
+    "chinesisch"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 700.0,
+     "unit": "g",
+     "item": "Hähnchenbrust (in Scheiben geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "EL",
+     "item": "Sesamöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Sesampaste",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "helle Sojasauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Sojasauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Weißwein",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Honig",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Zucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "Stück",
+     "item": "Knoblauchzehen (gepresst)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 20.0,
+     "unit": "g",
+     "item": "frischer Ingwer (in Scheiben geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Bund",
+     "item": "Frühlingszwiebeln (in Ringe geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Pfeffer",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Hähnchen vorbereiten: Die Hähnchenbrust in fingerbreite Scheiben schneiden und mit dem Pfeffer würzen.",
+     "group": null
+    },
+    {
+     "text": "Sesamöl aromatisieren: Das Sesamöl in einer Pfanne erhitzen, den gepressten Knoblauch und den frischen Ingwer eine Minute anbraten, bis sie goldgelb sind.",
+     "group": null
+    },
+    {
+     "text": "Sauce anrühren: Die Sesampaste, die helle Sojasauce, die Sojasauce, den Weißwein, den Honig und den Zucker verrühren.",
+     "group": null
+    },
+    {
+     "text": "Hähnchen schmoren: Die Hähnchenscheiben in die Pfanne geben, die Sauce dazugießen und zwölf Minuten bei niedriger Hitze schmoren.",
+     "group": null
+    },
+    {
+     "text": "Sauce eindicken: Die Sauce offen weitere fünf Minuten köcheln lassen, bis sie dickflüssig am Hähnchen haftet.",
+     "group": null
+    },
+    {
+     "text": "Anrichten und servieren: Die Frühlingszwiebeln über das Hähnchen streuen und das Gericht warm mit Reis servieren.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "chili-haehnchen-nach-sichuan-art",
+   "title": "Chili-Hühnchen nach Sichuan-Art (Là Zǐ Jī)",
+   "collection": "asien",
+   "region": "Asien",
+   "category": "China",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "chili-haehnchen-nach-sichuan-art.webp",
+   "imageSource": "ai",
+   "description": "Würfelförmig angebratenes Hähnchen mit getrockneten roten Chilischoten, Knoblauch und Ingwer.",
+   "tip": "Die Chilischoten vor dem Anbraten kurz in heißem Öl rösten, damit sie ihr volles Aroma entfalten.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 30 Minuten"
+    }
+   ],
+   "tags": [
+    "protein",
+    "huhn",
+    "schnell",
+    "chinesisch"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 700.0,
+     "unit": "g",
+     "item": "Hähnchenbrust (in würfelförmige Stücke geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 150.0,
+     "unit": "g",
+     "item": "getrocknete rote Chilischoten (in Stücke geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Stück",
+     "item": "Frühlingszwiebel (in Ringe geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "Stück",
+     "item": "Knoblauchzehen (fein gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 20.0,
+     "unit": "g",
+     "item": "frischer Ingwer (fein gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Sojasauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "helle Sojasauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "scharfe Chilisauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Sesamöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Sonnenblumenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Zucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Hähnchen vorbereiten: Die Hähnchenbrust in zwei Zentimeter große Würfel schneiden und mit dem Salz und dem Zucker würzen.",
+     "group": null
+    },
+    {
+     "text": "Sauce anrühren: Die Sojasauce, die helle Sojasauce, die scharfe Chilisauce und das Sesamöl verrühren.",
+     "group": null
+    },
+    {
+     "text": "Chili anrösten: Das Sonnenblumenöl in einem Wok erhitzen, die getrockneten roten Chilischoten eine Minute rösten, bis sie dunkler werden.",
+     "group": null
+    },
+    {
+     "text": "Hähnchen anbraten: Die Hähnchenwürfel zu den Chilischoten geben und fünf Minuten scharf anbraten, bis sie goldbraun sind.",
+     "group": null
+    },
+    {
+     "text": "Aromen und Sauce: Den gehackten Knoblauch und den frischen Ingwer dazugeben, eine Minute rösten und dann die Sauce dazugießen.",
+     "group": null
+    },
+    {
+     "text": "Alles fertigstellen: Alles drei Minuten bei mittlerer Hitze köcheln lassen, den Frühlingszwiebel dazugeben und mit Reis servieren.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "suess-saures-ananas-haehnchen",
+   "title": "Süß-saures Ananas-Hühnchen (Gū Lǒu Jī)",
+   "collection": "asien",
+   "region": "Asien",
+   "category": "China",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "suess-saures-ananas-haehnchen.webp",
+   "imageSource": "ai",
+   "description": "Goldbraun angebratenes Hähnchen mit Ananas und Paprika in einer süß-sauren Sauce aus Essig, Zucker und Ketchup.",
+   "tip": "Die Ananasstücke erst spät dazugeben, damit sie ihre Form behalten.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 35 Minuten"
+    }
+   ],
+   "tags": [
+    "pfanne",
+    "protein",
+    "huhn",
+    "chinesisch"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 700.0,
+     "unit": "g",
+     "item": "Hähnchenbrust (in Stücke geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 300.0,
+     "unit": "g",
+     "item": "Ananasstücke (aus der Dose)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Stück",
+     "item": "rote Paprika (in Würfel geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Stück",
+     "item": "grüne Paprika (in Würfel geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Ananassaft",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 4.0,
+     "unit": "EL",
+     "item": "Essig",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 4.0,
+     "unit": "EL",
+     "item": "Zucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "EL",
+     "item": "Ketchup",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Spritzer",
+     "item": "Tabascosoße",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Speisestärke",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "EL",
+     "item": "Sonnenblumenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Hähnchen vorbereiten: Die Hähnchenbrust in Stücke schneiden und mit dem Salz einreiben.",
+     "group": null
+    },
+    {
+     "text": "Sauce anrühren: Den Essig mit dem Zucker, dem Ketchup, dem Ananassaft und dem Tabascosoße verrühren und die Speisestärke darunterziehen.",
+     "group": null
+    },
+    {
+     "text": "Hähnchen anbraten: Das Sonnenblumenöl in einem Wok erhitzen und die Hähnchenstücke sechs Minuten goldbraun anbraten.",
+     "group": null
+    },
+    {
+     "text": "Gemüse anbraten: Die rote Paprika und die grüne Paprika zwei Minuten anbraten, bis sie weich, aber noch farbig sind.",
+     "group": null
+    },
+    {
+     "text": "Sauce garen: Die Sauce dazugießen, die Ananasstücke hinzufügen und alles acht Minuten kochen, bis die Sauce dickflüssig wird.",
+     "group": null
+    },
+    {
+     "text": "Anrichten und servieren: Das Gericht auf einem Teller anrichten und mit Reis servieren.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "zitronen-haehnchen",
+   "title": "Zitronenhühnchen mit Ingwer (Níng Mén Jī)",
+   "collection": "asien",
+   "region": "Asien",
+   "category": "China",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "zitronen-haehnchen.webp",
+   "imageSource": "ai",
+   "description": "Geschmorte Hähnchenschenkel in einer hellen Zitronen-Ingwer-Sauce mit Hühnerbrühe und Honig.",
+   "tip": "Die Zitronenscheiben erst zum Schluss in den Topf geben, damit sie nicht zu bitter werden.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 45 Minuten"
+    }
+   ],
+   "tags": [
+    "ein-topf",
+    "protein",
+    "huhn",
+    "chinesisch"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 700.0,
+     "unit": "g",
+     "item": "Hähnchenschenkel",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "Stück",
+     "item": "Zitronen (unbehandelt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 20.0,
+     "unit": "g",
+     "item": "frischer Ingwer (in Scheiben geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "Stück",
+     "item": "Knoblauchzehen (gepresst)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Sojasauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Honig",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Sesamöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Zucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 250.0,
+     "unit": "ml",
+     "item": "Hühnerbrühe",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Pfeffer",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Hähnchen vorbereiten: Die Hähnchenschenkel trocken tupfen und von den Fettanteilen befreien.",
+     "group": null
+    },
+    {
+     "text": "Zitronen vorbereiten: Die Zitronen halbieren, den Saft einer Zitrone auspressen und die andere Zitrone in Scheiben schneiden.",
+     "group": null
+    },
+    {
+     "text": "Sauce anrühren: Den Zitronensaft mit der Sojasauce, dem Honig, dem Zucker und der Hühnerbrühe verrühren.",
+     "group": null
+    },
+    {
+     "text": "Schenkel anbraten: Das Sesamöl in einer Pfanne erhitzen und die Hähnchenschenkel rundum fünf Minuten goldbraun anbraten.",
+     "group": null
+    },
+    {
+     "text": "Hähnchen schmoren: Den gepressten Knoblauch, den frischen Ingwer und die Sauce dazugeben und die Hähnchenschenkel zwanzig Minuten bei niedriger Hitze schmoren.",
+     "group": null
+    },
+    {
+     "text": "Garnieren und anrichten: Die Zitronenscheiben im Wok kurz mitgaren, das Hähnchen damit belegen und mit Reis servieren.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "fruehlingsrollen-mit-huehnerfuellung",
+   "title": "Frühlingsrollen mit Hühnerfüllung (Chūn Juǎn)",
+   "collection": "asien",
+   "region": "Asien",
+   "category": "China",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "fruehlingsrollen-mit-huehnerfuellung.webp",
+   "imageSource": "ai",
+   "description": "Dampfgegarte Frühlingsrollen mit einer würzigen Füllung aus Hähnchen, Bambussprossen und Sojasprossen.",
+   "tip": "Die Füllung vor dem Einrollen gut auskühlen lassen, sonst reißen die Teigblätter.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 60 Minuten"
+    }
+   ],
+   "tags": [
+    "snack",
+    "protein",
+    "gemüse",
+    "huhn",
+    "chinesisch"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 12.0,
+     "unit": "Stück",
+     "item": "Frühlingsrollen-Teigblätter (Fertigware)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 300.0,
+     "unit": "g",
+     "item": "Hähnchenbrust (in Streifen geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "g",
+     "item": "Bambussprossen (in Streifen geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "g",
+     "item": "Mungobohnensprossen (geputzt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "Stück",
+     "item": "Frühlingszwiebeln (in Streifen geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 4.0,
+     "unit": "Stück",
+     "item": "Chinesische Pilze (getrocknet, in Streifen geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Stück",
+     "item": "Knoblauchzehe (fein gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Sojasauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "helle Sojasauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Sesamöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Ingwerpulver",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Pfeffer",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Füllung vorbereiten: Die Hähnchenbrust, die Bambussprossen, die Mungobohnensprossen, die Frühlingszwiebeln und die chinesischen Pilze in Streifen schneiden.",
+     "group": null
+    },
+    {
+     "text": "Füllung anbraten: Das Sesamöl in einem Wok erhitzen, den gehackten Knoblauch anbraten und die Hähnchenstreifen vier Minuten anbraten.",
+     "group": null
+    },
+    {
+     "text": "Gemüse hinzufügen: Die Bambussprossen, die Mungobohnensprossen, die Frühlingszwiebeln und die chinesischen Pilze dazugeben und vier Minuten weiter braten.",
+     "group": null
+    },
+    {
+     "text": "Füllung abschmecken: Mit der Sojasauce, der hellen Sojasauce, dem Ingwerpulver und dem Pfeffer abschmecken und die Füllung auskühlen lassen.",
+     "group": null
+    },
+    {
+     "text": "Rollen füllen: Die Teigblätter mit der Füllung belegen, die Ränder mit etwas Wasser befeuchten und die Rollen fest einrollen.",
+     "group": null
+    },
+    {
+     "text": "Rollen dampfen: Die Frühlingsrollen acht Minuten in einem Dämpfer garen und mit Sojasauce servieren.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "vegetarische-fruehlingsrollen",
+   "title": "Vegetarische Frühlingsrollen mit Tofu (Chūn Juǎn)",
+   "collection": "asien",
+   "region": "Asien",
+   "category": "China",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "vegetarische-fruehlingsrollen.webp",
+   "imageSource": "ai",
+   "description": "Frühlingsrollen mit einer Füllung aus Tofu, Bambussprossen, Sojasprossen und chinesischen Pilzen.",
+   "tip": "Den Tofu vor dem Füllen gut ausdrücken, damit die Rollen sauber bleiben.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 60 Minuten"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "vegan",
+    "snack",
+    "protein",
+    "gemüse",
+    "chinesisch"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 12.0,
+     "unit": "Stück",
+     "item": "Frühlingsrollen-Teigblätter (Fertigware)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 250.0,
+     "unit": "g",
+     "item": "Tofu (fest, in Streifen geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "g",
+     "item": "Bambussprossen (in Streifen geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "g",
+     "item": "Mungobohnensprossen (geputzt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 4.0,
+     "unit": "Stück",
+     "item": "Chinesische Pilze (getrocknet, in Streifen geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Stück",
+     "item": "Karotte (in feine Streifen geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Sojasauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "helle Sojasauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Sesamöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Sesampaste",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Ingwerpulver",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Füllung vorbereiten: Den Tofu in Streifen schneiden, die Bambussprossen, die Mungobohnensprossen, die chinesischen Pilze und die Karotte in Streifen schneiden.",
+     "group": null
+    },
+    {
+     "text": "Füllung anbraten: Das Sesamöl in einem Wok erhitzen und die Tofustreifen unter ständigem Wenden fünf Minuten goldbraun braten.",
+     "group": null
+    },
+    {
+     "text": "Gemüse hinzufügen: Die Bambussprossen, die Mungobohnensprossen, die chinesischen Pilze und die Karotte dazugeben und fünf Minuten weiter braten.",
+     "group": null
+    },
+    {
+     "text": "Füllung abschmecken: Mit der Sojasauce, der hellen Sojasauce, der Sesampaste und dem Ingwerpulver abschmecken und die Füllung auskühlen lassen.",
+     "group": null
+    },
+    {
+     "text": "Rollen füllen: Die Teigblätter mit der Füllung belegen, die Ränder mit etwas Wasser befeuchten und die Rollen fest einrollen.",
+     "group": null
+    },
+    {
+     "text": "Rollen dampfen: Die Frühlingsrollen acht Minuten in einem Dämpfer garen und mit Sojasauce servieren.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "wonton-suppe",
+   "title": "Won-ton-Suppe mit Gemüse (Wān Tūn Tāng)",
+   "collection": "asien",
+   "region": "Asien",
+   "category": "China",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "wonton-suppe.webp",
+   "imageSource": "ai",
+   "description": "Klare Hühnerbrühe mit kleinen Teigbeuteln, gefüllt mit Hack und Bambussprossen.",
+   "tip": "Die Füllung nur dünn auf den Teig legen, sonst platzen die Won-tons beim Garen.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 45 Minuten"
+    }
+   ],
+   "tags": [
+    "suppe",
+    "protein",
+    "huhn",
+    "chinesisch"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 250.0,
+     "unit": "g",
+     "item": "Won-Teigblätter (Fertigware)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 300.0,
+     "unit": "g",
+     "item": "Hähnchenbrust (fein gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "g",
+     "item": "Bambussprossen (in Streifen geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "Stück",
+     "item": "Frühlingszwiebeln (in Streifen geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "l",
+     "item": "Hühnerbrühe",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Sojasauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Sesamöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Ingwerpulver",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Pfeffer",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Bund",
+     "item": "Koriander (gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Füllung vorbereiten: Die Hähnchenbrust fein hacken, die Bambussprossen und die Frühlingszwiebeln in Streifen schneiden.",
+     "group": null
+    },
+    {
+     "text": "Füllung anrühren: Die gehackte Hähnchenbrust mit den Bambussprossen, den Frühlingszwiebeln, der Sojasauce, dem Ingwerpulver und dem Pfeffer verrühren.",
+     "group": null
+    },
+    {
+     "text": "Won-tons füllen: Je eine kleine Portion Füllung auf die Teigblätter legen, die Ränder befeuchten und die Teigblätter zu kleinen Beuteln falten.",
+     "group": null
+    },
+    {
+     "text": "Suppe erhitzen: Die Hühnerbrühe aufkochen, das Sesamöl dazugeben und die Won-tons sechs Minuten darin garen.",
+     "group": null
+    },
+    {
+     "text": "Anrichten und servieren: Die Won-tons mit dem gehackten Koriander bestreuen, in Schalen füllen und die Suppe darüber gießen.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "chinesischer-feuertopf",
+   "title": "Chinesischer Feuertopf (Huǒ Guō)",
+   "collection": "asien",
+   "region": "Asien",
+   "category": "China",
+   "servings": 6,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "chinesischer-feuertopf.webp",
+   "imageSource": "ai",
+   "description": "Ein warmer Fond, in dem am Tisch dünn geschnittenes Fleisch, Fisch, Glasnudeln und Gemüse gegart werden.",
+   "tip": "Die Zutaten getrennt anbieten, damit jeder selbst bestimmt, was zuerst in den Topf kommt.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 70 Minuten"
+    }
+   ],
+   "tags": [
+    "ein-topf",
+    "protein",
+    "gemüse",
+    "chinesisch"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 1.0,
+     "unit": "l",
+     "item": "Gemüsebrühe",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 400.0,
+     "unit": "g",
+     "item": "Rindfleisch (in dünne Scheiben geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 300.0,
+     "unit": "g",
+     "item": "Schweinefleisch (in dünne Scheiben geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 300.0,
+     "unit": "g",
+     "item": "Hähnchenbrust (in dünne Scheiben geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "g",
+     "item": "Seefischfilet (in Stücke geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "g",
+     "item": "Krabberfleisch (aus der Dose)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "g",
+     "item": "Tofu (in Würfel geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "g",
+     "item": "Bambussprossen",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 150.0,
+     "unit": "g",
+     "item": "Sojasprossen (geputzt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "g",
+     "item": "Glasnudeln",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "Stück",
+     "item": "Frühlingszwiebeln (in Ringe geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "Stück",
+     "item": "Knoblauchzehen (fein gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 20.0,
+     "unit": "g",
+     "item": "frischer Ingwer (in Scheiben geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 4.0,
+     "unit": "EL",
+     "item": "Sojasauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Austernsauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Hoisinsauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Sesampaste",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "scharfe Chilisauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "EL",
+     "item": "Weißwein",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Essig",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Speisestärke",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "EL",
+     "item": "Sonnenblumenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Fond anrühren: Die Gemüsebrühe mit der Sojasauce, der Austernsauce, der Hoisinsauce, der Sesampaste, der scharfen Chilisauce, dem Weißwein, dem Essig und der Speisestärke verrühren.",
+     "group": null
+    },
+    {
+     "text": "Gemüse vorbereiten: Die Frühlingszwiebeln in Ringe schneiden, den frischen Ingwer in Scheiben schneiden, die Bambussprossen und die Sojasprossen putzen und die Glasnudeln in kaltem Wasser weich werden lassen.",
+     "group": null
+    },
+    {
+     "text": "Fleisch vorbereiten: Das Rindfleisch, das Schweinefleisch und die Hähnchenbrust in dünne Scheiben schneiden, den Tofu würfeln und das Seefischfilet in Stücke teilen.",
+     "group": null
+    },
+    {
+     "text": "Feuertopf aufsetzen: Den Fond in einen großen Topf geben, das Sonnenblumenöl, die Frühlingszwiebeln, den gehackten Knoblauch und den frischen Ingwer dazugeben und alles zum Kochen bringen.",
+     "group": null
+    },
+    {
+     "text": "Fleisch garen: Die Fleischscheisen nach und nach in den heißen Fond legen und drei Minuten garen, dann den Tofu, das Seefischfilet und das Krabberfleisch dazugeben.",
+     "group": null
+    },
+    {
+     "text": "Beilagen zugeben: Die Glasnudeln, die Bambussprossen und die Sojasprossen in den Topf geben und noch zwei Minuten garen.",
+     "group": null
+    },
+    {
+     "text": "Anrichten und servieren: Den Feuertopf auf den Tisch bringen, die Dip-Sauce separat reichen und die Zutaten nach Belieben im Fond garen.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "scharfe-pflaumensauce",
+   "title": "Scharfe Pflaumensauce (Suān Là Méi Zǐ Jiàng)",
+   "collection": "asien",
+   "region": "Asien",
+   "category": "China",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "scharfe-pflaumensauce.webp",
+   "imageSource": "ai",
+   "description": "Süß-saure Sauce aus Pflaumen, Ingwer und roten Chilischoten, die zu Fleisch, Fisch oder Feuertopf passt.",
+   "tip": "Die Sauce gut pürieren, damit sie als Dip glatt über die Zutaten fliesst.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 25 Minuten"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "vegan",
+    "sauce",
+    "dip",
+    "schnell",
+    "chinesisch"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 300.0,
+     "unit": "g",
+     "item": "Pflaumen (entsteint)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "Stück",
+     "item": "rote Chilischoten (entkernt und fein gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "Stück",
+     "item": "Knoblauchzehen (fein gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 20.0,
+     "unit": "g",
+     "item": "frischer Ingwer (gerieben)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "EL",
+     "item": "Essig",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Sojasauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Honig",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Speisestärke",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "ml",
+     "item": "Wasser",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Pflaumen vorbereiten: Die Pflaumen entsteinen und in grobe Stücke schneiden.",
+     "group": null
+    },
+    {
+     "text": "Aromaten anbraten: Den gehackten Knoblauch, den frischen Ingwer und die roten Chilischoten in einer Pfanne eine Minute anbraten.",
+     "group": null
+    },
+    {
+     "text": "Pflaumen schmoren: Die Pflaumenstücke dazugeben, den Essig und das Wasser dazugeben und zehn Minuten bei niedriger Hitze schmoren.",
+     "group": null
+    },
+    {
+     "text": "Sauce binden: Die Sojasauce, den Honig und die Speisestärke dazugeben und die Sauce pürieren, bis sie glatt und dickflüssig ist.",
+     "group": null
+    },
+    {
+     "text": "Anrichten und servieren: Die scharfe Pflaumensauce in ein Schälchen füllen und zu Fleisch, Fisch oder zum Feuertopf reichen.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "knoblauchsauce",
+   "title": "Knoblauchsauce zum Feuertopf (Suàn Niú Jiàng)",
+   "collection": "asien",
+   "region": "Asien",
+   "category": "China",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "knoblauchsauce.webp",
+   "imageSource": "ai",
+   "description": "Zart goldgelb gebratener Knoblauch in einer würzigen Sauce aus Sesamöl und Sojasauce.",
+   "tip": "Das Knoblauchöl nur lauwarm verwenden, sonst verliert die Sauce ihren Duft.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 20 Minuten"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "vegan",
+    "sauce",
+    "dip",
+    "schnell",
+    "chinesisch"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 150.0,
+     "unit": "g",
+     "item": "Knoblauch (in Zehen geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 4.0,
+     "unit": "EL",
+     "item": "Sonnenblumenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Sesamöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "helle Sojasauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Essig",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Zucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Pfeffer",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Knoblauch vorbereiten: Die Knoblauchzehen schälen, halbieren und in dünne Scheiben schneiden.",
+     "group": null
+    },
+    {
+     "text": "Knoblauch ausziehen: Das Sonnenblumenöl erhitzen, die Knoblauchscheiben bei niedriger Hitze sechs Minuten langsam goldgelb braten, ohne dass sie dunkel werden.",
+     "group": null
+    },
+    {
+     "text": "Knoblauch entfernen: Die Knoblauchscheiben mit einer Schaumkelle herausnehmen und das Öl etwas abkühlen lassen.",
+     "group": null
+    },
+    {
+     "text": "Sauce anrühren: Das abgekühlte Öl mit dem Sesamöl, der hellen Sojasauce, dem Essig, dem Zucker, dem Salz und dem Pfeffer verrühren.",
+     "group": null
+    },
+    {
+     "text": "Anrichten und servieren: Die Knoblauchsauce in ein Schälchen geben und als Dip zum Feuertopf, zu gebratenem Gemüse oder zu Nudeln reichen.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "ente-mit-gemuese-nach-taiwan-art",
+   "title": "Ente mit Gemüse nach Taiwan-Art (Tái Wān Yā)",
+   "collection": "asien",
+   "region": "Asien",
+   "category": "China",
+   "servings": 6,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "ente-mit-gemuese-nach-taiwan-art.webp",
+   "imageSource": "ai",
+   "description": "Geschmorte Ente mit chinesischen Pilzen, Karotten und Sojasprossen in einer reichhaltigen Sojasauce.",
+   "tip": "Die Entenstücke vor dem Schmoren gut anbraten, damit die Sauce am Ende klar und konzentriert bleibt.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 90 Minuten"
+    }
+   ],
+   "tags": [
+    "ein-topf",
+    "protein",
+    "gemüse",
+    "chinesisch"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 800.0,
+     "unit": "g",
+     "item": "Entenkeule (in Stücke geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 4.0,
+     "unit": "Stück",
+     "item": "Chinesische Pilze (getrocknet, in Streifen geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "Stück",
+     "item": "Karotten (in Streifen geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "Stück",
+     "item": "Frühlingszwiebeln (in Streifen geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "g",
+     "item": "Mungobohnensprossen (geputzt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Stück",
+     "item": "Knoblauchzehe (fein gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 20.0,
+     "unit": "g",
+     "item": "frischer Ingwer (in Scheiben geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "EL",
+     "item": "Sojasauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "helle Sojasauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Austernsauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Sesamöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 500.0,
+     "unit": "ml",
+     "item": "Hühnerbrühe",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Zucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Pfeffer",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Ente vorbereiten: Die Entenkeule in Stücke schneiden, die Haut abtrennen und das Fleisch trocken tupfen.",
+     "group": null
+    },
+    {
+     "text": "Ente anbraten: Das Sesamöl in einer Pfanne erhitzen und die Entenstücke rundum acht Minuten goldbraun anbraten.",
+     "group": null
+    },
+    {
+     "text": "Gemüse schneiden: Die Karotten und die Frühlingszwiebeln in Streifen schneiden, die chinesischen Pilze einweichen und die Mungobohnensprossen putzen.",
+     "group": null
+    },
+    {
+     "text": "Ente schmoren: Die Entenstücke mit der Hühnerbrühe, der Sojasauce, der hellen Sojasauce, der Austernsauce, dem Zucker, dem frischen Ingwer und dem gehackten Knoblauch 45 Minuten schmoren.",
+     "group": null
+    },
+    {
+     "text": "Gemüse zugeben: Die Karotten, die Frühlingszwiebeln und die chinesischen Pilze dazugeben und weitere fünfzehn Minuten garen.",
+     "group": null
+    },
+    {
+     "text": "Garnieren und anrichten: Die Mungobohnensprossen unterheben, die Ente anrichten und mit Reis servieren.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "ente-mit-tausend-gewuerzen",
+   "title": "Ente mit Tausend Gewürzen (Bǎi Wèi Yā)",
+   "collection": "asien",
+   "region": "Asien",
+   "category": "China",
+   "servings": 6,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "ente-mit-tausend-gewuerzen.webp",
+   "imageSource": "ai",
+   "description": "Lang geschmorte Ente mit Fünf-Gewürz-Pulver, Taro und Frühlingszwiebeln in einer dunklen, aromatischen Sauce.",
+   "tip": "Die Taro-Scheiben vorkochen, damit sie im Schmorfonds weich werden, ohne zu zerfallen.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 120 Minuten"
+    }
+   ],
+   "tags": [
+    "ein-topf",
+    "protein",
+    "gemüse",
+    "chinesisch"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 900.0,
+     "unit": "g",
+     "item": "Ente (in Stücke geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 500.0,
+     "unit": "g",
+     "item": "Taro (Wurzelgemüse, geschält und in Scheiben geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 6.0,
+     "unit": "Stück",
+     "item": "Frühlingszwiebeln (in Ringe geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "EL",
+     "item": "Sojasauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "helle Sojasauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Hoisinsauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Sesampaste",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Austernsauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Reiswein",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "TL",
+     "item": "Fünf-Gewürz-Pulver",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Ingwerpulver",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Zucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "Stück",
+     "item": "Knoblauchzehen (fein gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 20.0,
+     "unit": "g",
+     "item": "frischer Ingwer (in Scheiben geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Sesamöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Ente marinieren: Die Ente in Stücke schneiden und mit der Sojasauce, der hellen Sojasauce, dem Fünf-Gewürz-Pulver und dem Ingwerpulver 30 Minuten marinieren.",
+     "group": null
+    },
+    {
+     "text": "Taro vorbereiten: Die Taro schälen, in einen Zentimeter dicke Scheiben schneiden und in wenig Wasser acht Minuten vorkochen.",
+     "group": null
+    },
+    {
+     "text": "Ente anbraten: Das Sesamöl in einer Pfanne erhitzen, den gehackten Knoblauch und den frischen Ingwer anbraten und die Entenstücke rundum kräftig anbraten.",
+     "group": null
+    },
+    {
+     "text": "Ente schmoren: Die Hoisinsauce, die Sesampaste, die Austernsauce, den Reiswein und den Zucker dazugeben, 500 ml Wasser zugießen und die Ente sechzig Minuten schmoren.",
+     "group": null
+    },
+    {
+     "text": "Taro garen: Die Taro-Scheiben in den Topf legen und weitere fünfzehn Minuten garen, bis sie weich sind.",
+     "group": null
+    },
+    {
+     "text": "Anrichten und servieren: Die Ente mit den Taro-Scheiben anrichten, die Frühlingszwiebeln darüber streuen und mit Reis servieren.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "rindfleisch-mit-austernsauce",
+   "title": "Rindfleisch mit Austernsauce (Hào Yóu Niú Ròu)",
+   "collection": "asien",
+   "region": "Asien",
+   "category": "China",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "rindfleisch-mit-austernsauce.webp",
+   "imageSource": "ai",
+   "description": "Scharf angebratenes Rindfleisch mit Frühlingszwiebeln in einer glänzenden Austernsauce.",
+   "tip": "Das Rind in zwei Portionen anbraten, damit der Wok nicht zu stark abkühlt und das Fleisch scharf bleibt.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 35 Minuten"
+    }
+   ],
+   "tags": [
+    "sauce",
+    "pfanne",
+    "protein",
+    "schnell",
+    "chinesisch"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 700.0,
+     "unit": "g",
+     "item": "Rinderhüfte (in dünne Scheiben geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "Bund",
+     "item": "Frühlingszwiebeln (in Streifen geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 4.0,
+     "unit": "EL",
+     "item": "Austernsauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Sojasauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Zucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Speisestärke",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 300.0,
+     "unit": "ml",
+     "item": "Rinderbrühe",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Sesamöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Sonnenblumenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Stück",
+     "item": "Knoblauchzehe (fein gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 20.0,
+     "unit": "g",
+     "item": "frischer Ingwer (in Scheiben geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rind marinieren: Die Rinderhüfte in dünne Scheiben schneiden und mit der Sojasauce und dem Zucker zwanzig Minuten marinieren.",
+     "group": null
+    },
+    {
+     "text": "Rind anbraten: Das Sonnenblumenöl in einem Wok stark erhitzen, die Rindscheiben in zwei Portionen je zwei Minuten scharf anbraten und herausnehmen.",
+     "group": null
+    },
+    {
+     "text": "Sauce anrühren: Die Austernsauce mit der Rinderbrühe und der Speisestärke verrühren und das Sesamöl dazugeben.",
+     "group": null
+    },
+    {
+     "text": "Gemüse anbraten: Den gehackten Knoblauch, den frischen Ingwer und die Frühlingszwiebeln zwei Minuten anbraten.",
+     "group": null
+    },
+    {
+     "text": "Rindscheiben zurücklegen: Die Rindscheiben zurück in den Wok geben, die Sauce dazugießen und alles vier Minuten schwenken, bis die Sauce dickflüssig wird.",
+     "group": null
+    },
+    {
+     "text": "Anrichten und servieren: Das Rindfleisch mit der Austernsauce auf Reis anrichten und mit Frühlingszwiebeln bestreuen.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "rindfleisch-in-sojasauce",
+   "title": "Rindfleisch in Sojasauce (Hóng Shāo Niú Ròu)",
+   "collection": "asien",
+   "region": "Asien",
+   "category": "China",
+   "servings": 6,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "rindfleisch-in-sojasauce.webp",
+   "imageSource": "ai",
+   "description": "Würfelförmig geschmortes Rindfleisch mit Sojasauce, Ingwer und Fünf-Gewürz-Pulver in sirupartiger Sauce.",
+   "tip": "Das Rind erst kräftig anbraten, bevor die Sauce dazukommt, dann bleibt es beim langen Schmoren zart.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 120 Minuten"
+    }
+   ],
+   "tags": [
+    "ein-topf",
+    "sauce",
+    "protein",
+    "chinesisch"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 800.0,
+     "unit": "g",
+     "item": "Rinderbrust (in große Würfel geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 4.0,
+     "unit": "Stück",
+     "item": "Frühlingszwiebeln (in Streifen geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "Stück",
+     "item": "Knoblauchzehen (gepresst)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 30.0,
+     "unit": "g",
+     "item": "frischer Ingwer (in Scheiben geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "EL",
+     "item": "Sojasauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "helle Sojasauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Austernsauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Zucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Reiswein",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Fünf-Gewürz-Pulver",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Sonnenblumenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 500.0,
+     "unit": "ml",
+     "item": "Rinderbrühe",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Pfeffer",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rind marinieren: Die Rinderbrust in gleichmäßige Würfel schneiden und mit der Sojasauce und dem Pfeffer dreißig Minuten marinieren.",
+     "group": null
+    },
+    {
+     "text": "Rind anbraten: Das Sonnenblumenöl in einem schweren Topf erhitzen und die Rindwürfel in Portionen rundum kräftig anbraten.",
+     "group": null
+    },
+    {
+     "text": "Aromaten anbraten: Die Frühlingszwiebeln, den gepressten Knoblauch und den frischen Ingwer dazugeben und zwei Minuten rösten.",
+     "group": null
+    },
+    {
+     "text": "Ente schmoren: Die helle Sojasauce, die Austernsauce, den Zucker, den Reiswein und das Fünf-Gewürz-Pulver dazugeben, die Rinderbrühe angießen und den Topf verschließen.",
+     "group": null
+    },
+    {
+     "text": "Rind weiter schmoren: Das Rind neunzig Minuten bei niedriger Hitze schmoren, bis es weich ist und die Sauce sirupartig eindickt.",
+     "group": null
+    },
+    {
+     "text": "Anrichten und servieren: Das Rindfleisch mit der Sauce anrichten und mit Reis servieren.",
      "group": null
     }
    ]

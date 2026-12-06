@@ -4,6 +4,13 @@ Alle nennenswerten Änderungen an diesem Projekt werden in dieser Datei dokument
 
 ## [Unreleased] - Dezember 2026
 
+### 17 chinesische Rezepte mit Originalnamen
+- **Eigene Kompositionen** aus 10 abfotografierten Seiten mit chinesischen Gerichten: Hähnchen in Erdnusssauce, Huhn mit Walnüssen, Hähnchenbrust mit Sojasprossen, Hähnchen mit Sesam, Chili-Hühnchen nach Sichuan-Art, süß-saures Ananas-Hühnchen, Zitronenhühnchen mit Ingwer, Frühlingsrollen mit Hühnerfüllung, vegetarische Frühlingsrollen mit Tofu, Won-ton-Suppe, chinesischer Feuertopf, scharfe Pflaumensauce, Knoblauchsauce, Ente mit Gemüse nach Taiwan-Art, Ente mit Tausend Gewürzen, Rindfleisch mit Austernsauce und Rindfleisch in Sojasauce.
+- **Echter chinesischer Name im Titel** (z. B. Hähnchen in Erdnusssauce (Huā Shēng Jī), Ente mit Tausend Gewürzen (Bǎi Wèi Yā), Rindfleisch in Sojasauce (Hóng Shāo Niú Ròu)).
+- **Eigenständig umformuliert:** eigene Zutatenlisten, eigene Schritte, keine Autoren- oder Küchennamen, keine Fremdquellen und keine Quellenangabe im Detail.
+- **Neuer Tag `chinesisch`** in der Filterleiste für die 17 Gerichte.
+- **Bestand:** 572 Rezepte, 5238 Zutaten, 2539 Schritte, 572 KI-Fotos.
+
 ### Neue Kategorie: Rock & Cook
 - **15 eigene Rezepte** im Geist eines Rock-Kochbuchs, aber ohne Übernahme: Riff-Fritten mit scharfer Mayo, Beat-Suppe mit geröstetem Knoblauch und Weißbohnen, Backstage-Bowl mit Tofu und Erdnusssauce, Trommel-Frikadellen mit Käse, Tournee-Wrap mit Hähnchen, Headliner-Curry mit Hähnchen und Reis, Spotlight-Salat mit gegrilltem Hähnchen, Platten-Schnitten mit Roastbeef, Ampel-Bratlinge, Vinyl-Flatbread mit Tomaten und Knoblauch, Crowd-Popcorn mit Parmesan, Encore-Bowl mit Hähnchen und Gemüse, Soundcheck-Kartoffelpuffer mit Kräuterquark, Gitarren-Pizza mit scharfer Salami und Rock-Plate Chicken vom Blech.
 - **Eigene Kreationen:** keine Bandnamen, keine Songtitel, keine Zitate, keine Fremdquellen — die Rezepte sind neu entwickelt und tragen wie die übrigen eigenen Rezepte keine Quellenangabe.

@@ -43,6 +43,14 @@ for _index in range(1, 4):
     except ImportError:
         continue
     ZONE_I.extend(getattr(_module, 'ZONE_K%d' % _index, []))
+# Zone L: chinesische Gerichte aus abfotografierten Seiten.
+for _index in range(1, 4):
+    try:
+        _module = importlib.import_module('zone_l%d' % _index)
+    except ImportError:
+        continue
+    ZONE_I.extend(getattr(_module, 'ZONE_L%d' % _index, []))
+
 import os as _os
 HERE = _os.path.dirname(_os.path.abspath(__file__))
 ROOT = _os.path.dirname(_os.path.dirname(HERE))
