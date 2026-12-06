@@ -3,12 +3,12 @@
  "generated": "2026-12-05",
  "source": "Meine_Rezeptsammlung_2026.pdf",
  "counts": {
-  "total": 572,
+  "total": 588,
   "afrika": 20,
-  "asien": 114,
+  "asien": 126,
   "australien": 16,
   "einzelrezepte": 26,
-  "europa": 223,
+  "europa": 227,
   "klassiker": 4,
   "lateinamerika": 31,
   "naher-osten": 11,
@@ -69962,6 +69962,2655 @@
     },
     {
      "text": "Anrichten und servieren: Das Rindfleisch mit der Sauce anrichten und mit Reis servieren.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "wok-haehnchen-mit-gemuese",
+   "title": "Wok-Hähnchen mit Gemüse (Chǎo Jī Cài)",
+   "collection": "asien",
+   "region": "Asien",
+   "category": "Wokgerichte",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "wok-haehnchen-mit-gemuese.webp",
+   "imageSource": "ai",
+   "description": "Scharf angebratetes Hähnchen mit Brokkoli, Paprika und Bambussprossen in einer glänzenden Wok-Sauce.",
+   "tip": "Den Wok richtig heiß werden lassen, bevor das Hähnchen hineinkommt, dann bekommt es Röstränder statt zu dampfen.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 30 Minuten"
+    }
+   ],
+   "tags": [
+    "pfanne",
+    "protein",
+    "gemüse",
+    "huhn",
+    "chinesisch"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 600.0,
+     "unit": "g",
+     "item": "Hähnchenbrust (in Streifen geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "g",
+     "item": "Brokkoli (in Röschen geteilt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Stück",
+     "item": "rote Paprika (in Streifen geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "Stück",
+     "item": "Karotten (in schräge Scheiben geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "g",
+     "item": "Bambussprossen (in Streifen geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "Stück",
+     "item": "Knoblauchzehen (fein gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 20.0,
+     "unit": "g",
+     "item": "frischer Ingwer (gerieben)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "EL",
+     "item": "Sonnenblumenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Sojasauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Austernsauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Zucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Speisestärke",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Sesamöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Hähnchen vorbereiten: Die Hähnchenbrust in Streifen schneiden und mit der Speisestärke und einem Teil der Sojasauce anrühren.",
+     "group": null
+    },
+    {
+     "text": "Gemüse schneiden: Den Brokkoli in Röschen teilen, die rote Paprika in Streifen schneiden, die Karotten in schräge Scheiben schneiden und die Bambussprossen in Streifen schneiden.",
+     "group": null
+    },
+    {
+     "text": "Hähnchen anbraten: Das Sonnenblumenöl in einem Wok sehr heiß werden lassen, die Hähnchenstreifen drei Minuten scharf anbraten und anschließend herausnehmen.",
+     "group": null
+    },
+    {
+     "text": "Gemüse anbraten: Das Sesamöl dazugeben, den gehackten Knoblauch und den frischen Ingwer kurz anschwitzen und danach das Gemüse vier Minuten anbraten.",
+     "group": null
+    },
+    {
+     "text": "Alles vereinen: Die Hähnchenstreifen zurück in den Wok geben, die Austernsauce, die restliche Sojasauce und den Zucker dazugeben und zwei Minuten schwenken.",
+     "group": null
+    },
+    {
+     "text": "Anrichten und servieren: Das Wokgericht auf Reis anrichten und sofort heiß servieren.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "wok-rind-mit-schwarzem-pfeffer",
+   "title": "Wok-Rind mit schwarzem Pfeffer (Hēi Pí Niú Ròu)",
+   "collection": "asien",
+   "region": "Asien",
+   "category": "Wokgerichte",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "wok-rind-mit-schwarzem-pfeffer.webp",
+   "imageSource": "ai",
+   "description": "Zarte Rindstreifen mit Zwiebeln, Champignons und Paprika in einer pfeffrigen Austernsauce.",
+   "tip": "Den schwarzen Pfeffer erst am Ende zur Sauce geben, dann bleibt sein Aroma frisch und aromatisch.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 30 Minuten"
+    }
+   ],
+   "tags": [
+    "pfanne",
+    "protein",
+    "gemüse",
+    "chinesisch"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 700.0,
+     "unit": "g",
+     "item": "Rinderhüfte (in dünne Streifen geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Stück",
+     "item": "Zwiebel (in Streifen geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Stück",
+     "item": "grüne Paprika (in Streifen geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "g",
+     "item": "Champignons (in Scheiben geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "Stück",
+     "item": "Knoblauchzehen (fein gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 20.0,
+     "unit": "g",
+     "item": "frischer Ingwer (gerieben)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "EL",
+     "item": "Sonnenblumenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Sojasauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Austernsauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "TL",
+     "item": "schwarzer Pfeffer (gemahlen)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Zucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Speisestärke",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Sesamöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rind vorbereiten: Die Rinderhüfte in dünne Streifen schneiden und mit der Speisestärke und einem Teil der Sojasauce anrühren.",
+     "group": null
+    },
+    {
+     "text": "Gemüse schneiden: Die Zwiebel und die grüne Paprika in Streifen schneiden und die Champignons in Scheiben schneiden.",
+     "group": null
+    },
+    {
+     "text": "Rind anbraten: Das Sonnenblumenöl in einem Wok sehr heiß werden lassen, die Rindstreifen zwei Minuten scharf anbraten und herausnehmen.",
+     "group": null
+    },
+    {
+     "text": "Gemüse anbraten: Das Sesamöl dazugeben, den gehackten Knoblauch und den frischen Ingwer anschwitzen und das Gemüse drei Minuten anbraten.",
+     "group": null
+    },
+    {
+     "text": "Sauce anrühren: Die Austernsauce, die restliche Sojasauce, den Zucker und den schwarzen Pfeffer mit 100 ml Wasser verrühren.",
+     "group": null
+    },
+    {
+     "text": "Alles vereinen: Die Sauce in den Wok geben, das Rind dazugeben und zwei Minuten schwenken, bis die Sauce dickflüssig am Fleisch haftet.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "wok-garnelen-mit-chili",
+   "title": "Wok-Garnelen mit Chili (Lóng Xiā)",
+   "collection": "asien",
+   "region": "Asien",
+   "category": "Wokgerichte",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "wok-garnelen-mit-chili.webp",
+   "imageSource": "ai",
+   "description": "Scharf angebratene Garnelen mit Bambussprossen, Paprika und einer pikanten Chili-Sauce.",
+   "tip": "Die Garnelen erst ganz am Ende zu den Gemüsen geben, damit sie saftig bleiben und nicht zäh werden.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 25 Minuten"
+    }
+   ],
+   "tags": [
+    "pfanne",
+    "protein",
+    "gemüse",
+    "schnell",
+    "chinesisch"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 500.0,
+     "unit": "g",
+     "item": "Garnelen (geschält und entdarmt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "g",
+     "item": "Bambussprossen (in Streifen geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Stück",
+     "item": "rote Paprika (in Streifen geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "Stück",
+     "item": "Frühlingszwiebeln (in Streifen geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "Stück",
+     "item": "Knoblauchzehen (fein gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 20.0,
+     "unit": "g",
+     "item": "frischer Ingwer (gerieben)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "EL",
+     "item": "Sonnenblumenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Sojasauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "scharfe Chilisauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Reiswein",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Zucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Sesamöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Garnelen vorbereiten: Die Garnelen trocken tupfen und die Bambussprossen, die rote Paprika und die Frühlingszwiebeln in Streifen schneiden.",
+     "group": null
+    },
+    {
+     "text": "Gemüse anbraten: Das Sonnenblumenöl in einem Wok sehr heiß werden lassen, die Bambussprossen und die rote Paprika zwei Minuten anbraten und herausnehmen.",
+     "group": null
+    },
+    {
+     "text": "Chili anschwitzen: Das Sesamöl dazugeben, den gehackten Knoblauch und den frischen Ingwer mit der scharfen Chilisauce eine Minute rösten.",
+     "group": null
+    },
+    {
+     "text": "Garnelen braten: Die Garnelen in den Wok geben und je nach Größe zwei bis drei Minuten scharf anbraten, bis sie kräftig rosa sind.",
+     "group": null
+    },
+    {
+     "text": "Sauce anrühren: Die Sojasauce, der Reiswein und der Zucker mit 50 ml Wasser verrühren und über die Garnelen gießen.",
+     "group": null
+    },
+    {
+     "text": "Anrichten und servieren: Die Frühlingszwiebeln und das Gemüse zurück in den Wok geben, eine Minute schwenken und mit Reis servieren.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "wok-gemuese-mit-cashew",
+   "title": "Wok-Gemüse mit Cashew (Xiāng Guō Shū Cài)",
+   "collection": "asien",
+   "region": "Asien",
+   "category": "Wokgerichte",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "wok-gemuese-mit-cashew.webp",
+   "imageSource": "ai",
+   "description": "Buntes Wok-Gemüse mit Pilzen, Mungobohnensprossen und gerösteten Cashewkernen in einer leichten Sojasauce.",
+   "tip": "Die Cashewkerne erst nach dem Gemüse unterheben, damit sie knusprig bleiben.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 25 Minuten"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "vegan",
+    "pfanne",
+    "protein",
+    "gemüse",
+    "schnell"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 300.0,
+     "unit": "g",
+     "item": "Brokkoli (in Röschen geteilt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "g",
+     "item": "Karotten (in schräge Scheiben geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 150.0,
+     "unit": "g",
+     "item": "Chinesische Pilze (getrocknet, eingeweicht)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 150.0,
+     "unit": "g",
+     "item": "Mungobohnensprossen (geputzt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "g",
+     "item": "Cashewkerne (geröstet)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "Stück",
+     "item": "Knoblauchzehen (fein gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 20.0,
+     "unit": "g",
+     "item": "frischer Ingwer (gerieben)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "EL",
+     "item": "Sonnenblumenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Sojasauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Sesamöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Zucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Speisestärke",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Gemüse vorbereiten: Die chinesischen Pilze in warmem Wasser einweichen, den Brokkoli in Röschen teilen, die Karotten in schräge Scheiben schneiden und die Mungobohnensprossen putzen.",
+     "group": null
+    },
+    {
+     "text": "Sauce anrühren: Die Sojasauce, der Zucker und die Speisestärke mit 100 ml Wasser glatt verrühren.",
+     "group": null
+    },
+    {
+     "text": "Karotten anbraten: Das Sonnenblumenöl in einem Wok erhitzen, die Karotten und die chinesischen Pilze drei Minuten anbraten und herausnehmen.",
+     "group": null
+    },
+    {
+     "text": "Restliches Gemüse: Den gehackten Knoblauch und den frischen Ingwer anschwitzen, dann den Brokkoli und die Mungobohnensprossen zwei Minuten anbraten.",
+     "group": null
+    },
+    {
+     "text": "Sauce anrühren und binden: Die Sauce dazugießen, das Gemüse zurück in den Wok geben und zwei Minuten schwenken, bis alles glänzt und die Sauce dickflüssig ist.",
+     "group": null
+    },
+    {
+     "text": "Cashewkerne unterheben: Die gerösteten Cashewkerne unterheben und das Gericht mit Reis servieren.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "nasi-goreng-mit-haehnchen",
+   "title": "Nasi Goreng mit Hähnchen (Nasi Goreng)",
+   "collection": "asien",
+   "region": "Asien",
+   "category": "Südostasien",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "nasi-goreng-mit-haehnchen.webp",
+   "imageSource": "ai",
+   "description": "Knuspriger Jasminreis mit Hähnchen, Saté-Sauce, Spiegelei und frischen Gurken.",
+   "tip": "Ein Teil des Reiswassers in die Sauce geben, dann wird der Reis würzig statt trocken.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 45 Minuten"
+    }
+   ],
+   "tags": [
+    "ein-topf",
+    "protein",
+    "gemüse",
+    "huhn"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 400.0,
+     "unit": "g",
+     "item": "Jasminreis",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 400.0,
+     "unit": "g",
+     "item": "Hähnchenbrust (in Stücke geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 250.0,
+     "unit": "g",
+     "item": "Saté-Sauce (Erdnusssauce)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "g",
+     "item": "Mungobohnensprossen (geputzt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "Stück",
+     "item": "Frühlingszwiebeln (in Streifen geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "Stück",
+     "item": "Knoblauchzehen (fein gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 20.0,
+     "unit": "g",
+     "item": "frischer Ingwer (gerieben)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "Stück",
+     "item": "Eier",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Stück",
+     "item": "Gurke (in Scheiben geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "Stück",
+     "item": "Limetten (in Spalten geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "EL",
+     "item": "Sonnenblumenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Sojasauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Palmzucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Currypulver",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Reis garen: Den Jasminreis in 400 ml Wasser garen, bis er fluffig ist, und etwas Kochwasser zum Anrühren der Sauce aufheben.",
+     "group": null
+    },
+    {
+     "text": "Hähnchen anbraten: Das Sonnenblumenöl in einem Wok erhitzen und die Hähnchenbrust fünf Minuten goldbraun anbraten.",
+     "group": null
+    },
+    {
+     "text": "Aromaten rösten: Den gehackten Knoblauch, den frischen Ingwer und die geschnittenen Frühlingszwiebeln dazugeben und zwei Minuten rösten.",
+     "group": null
+    },
+    {
+     "text": "Sauce anrühren: Die Saté-Sauce, die Sojasauce, den Palmzucker und das Currypulver mit 100 ml vom Kochwasser verrühren.",
+     "group": null
+    },
+    {
+     "text": "Alles vereinen: Die Sauce zu dem Hähnchen geben, den Reis und die Mungobohnensprossen dazugeben und alles fünf Minuten schwenken, bis der Reis goldbraun wird.",
+     "group": null
+    },
+    {
+     "text": "Anrichten und servieren: Die Nasi Goreng auf Teller heben, ein Spiegelei obendrauf legen und mit der Gurke und den Limetten servieren.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "bami-goreng-mit-huhn",
+   "title": "Bami Goreng mit Huhn (Mi Goreng)",
+   "collection": "asien",
+   "region": "Asien",
+   "category": "Südostasien",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "bami-goreng-mit-huhn.webp",
+   "imageSource": "ai",
+   "description": "Gebratene Weizennudeln mit Huhn, Gemüse, Ei und Erdnüssen nach indonesischer Art.",
+   "tip": "Die Nudeln vor dem Anbraten mit einem Schuss Nudelwasser vom Kleben befreien.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 35 Minuten"
+    }
+   ],
+   "tags": [
+    "pfanne",
+    "protein",
+    "gemüse",
+    "huhn"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 400.0,
+     "unit": "g",
+     "item": "Bami-Nudeln (gekocht)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 400.0,
+     "unit": "g",
+     "item": "Hähnchenbrust (in Streifen geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "Stück",
+     "item": "Möhren (in Streifen geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "g",
+     "item": "Weißkohl (in Streifen geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "Stück",
+     "item": "Frühlingszwiebeln (in Streifen geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "Stück",
+     "item": "Knoblauchzehen (fein gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 20.0,
+     "unit": "g",
+     "item": "frischer Ingwer (gerieben)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "Stück",
+     "item": "Eier",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 60.0,
+     "unit": "g",
+     "item": "Erdnüsse (geröstet und gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "EL",
+     "item": "Sonnenblumenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "süße Sojasauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Austernsauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Zucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Nudeln vorbereiten: Die Bami-Nudeln abtropfen lassen und mit einem Schuss Nudelwasser vom Kleben befreien.",
+     "group": null
+    },
+    {
+     "text": "Huhn anbraten: Das Sonnenblumenöl in einem Wok erhitzen und die Hähnchenstreifen fünf Minuten goldbraun anbraten.",
+     "group": null
+    },
+    {
+     "text": "Gemüse scharf anbraten: Den gehackten Knoblauch, den frischen Ingwer, die Möhren und den Weißkohl dazugeben und vier Minuten scharf anbraten.",
+     "group": null
+    },
+    {
+     "text": "Nudeln braten: Die Bami-Nudeln zu dem Gemüse geben und weitere drei Minuten braten, bis sie leicht goldbraun werden.",
+     "group": null
+    },
+    {
+     "text": "Sauce abschmecken: Die süße Sojasauce, die Austernsauce und den Zucker dazugeben und alles gut vermengen.",
+     "group": null
+    },
+    {
+     "text": "Anrichten und servieren: Die Bami Goreng auf Teller verteilen, die Eier als Spiegelei obendrauf legen und mit den gerösteten Erdnüssen und den Frühlingszwiebeln servieren.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "curryreis-mit-puten-und-fruechten",
+   "title": "Curryreis mit Puten und Früchten (Nasi Kari)",
+   "collection": "asien",
+   "region": "Asien",
+   "category": "Südostasien",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "curryreis-mit-puten-und-fruechten.webp",
+   "imageSource": "ai",
+   "description": "Mildes Curry mit Puten, Ananas, Mango und roter Paprika, serviert auf Basmatireis.",
+   "tip": "Die Mango erst am Ende dazugeben, damit sie weich bleibt und ihren fruchtigen Geschmack behält.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 50 Minuten"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "curry",
+    "ein-topf",
+    "protein",
+    "gemüse"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 500.0,
+     "unit": "g",
+     "item": "Putenbrust (in Stücke geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 350.0,
+     "unit": "g",
+     "item": "Basmatireis",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "g",
+     "item": "Ananas (frisch, in Würfel geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "g",
+     "item": "Mango (frisch, in Würfel geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Stück",
+     "item": "rote Paprika (in Würfel geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Stück",
+     "item": "Zwiebel (in Würfel geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 400.0,
+     "unit": "ml",
+     "item": "Kokosmilch",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "rote Currypaste",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Sonnenblumenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Zitronensaft",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Sojasauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Ingwerpulver",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Kreuzkümmel",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Bund",
+     "item": "Koriander (gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Pfeffer",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Pute vorbereiten: Die Putenbrust in Stücke schneiden und mit dem Salz und dem Pfeffer würzen.",
+     "group": null
+    },
+    {
+     "text": "Curry anrühren: Die rote Currypaste mit dem Ingwerpulver, dem Kreuzkümmel und dem Zitronensaft zu einer dicken Paste verrühren.",
+     "group": null
+    },
+    {
+     "text": "Pute anbraten: Das Sonnenblumenöl in einer Pfanne erhitzen und die Putenstücke fünf Minuten goldbraun anbraten.",
+     "group": null
+    },
+    {
+     "text": "Curry kochen: Die Zwiebeln dazugeben, die Currypaste unterrühren und eine Minute rösten, dann die Kokosmilch und die Sojasauce dazugeben.",
+     "group": null
+    },
+    {
+     "text": "Früchte hinzufügen: Die Ananas, die Mango und die rote Paprika dazugeben und das Curry zehn Minuten bei niedriger Hitze schmoren.",
+     "group": null
+    },
+    {
+     "text": "Reis garen und anrichten: Den Basmatireis garen, das Curry auf dem Reis anrichten und mit dem gehackten Koriander bestreuen.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "glasnudelsuppe-mit-huehnerfleisch",
+   "title": "Glasnudelsuppe mit Hühnerfleisch (Jī Tāng Fěn Sī Tāng)",
+   "collection": "asien",
+   "region": "Asien",
+   "category": "China",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "glasnudelsuppe-mit-huehnerfleisch.webp",
+   "imageSource": "ai",
+   "description": "Klare Hühnerbrühe mit chinesischen Glasnudeln, Hühnerfleisch, Ingwer und Koriander.",
+   "tip": "Die Glasnudeln erst kurz vor dem Servieren einrühren, sonst zerfallen sie in der heißen Brühe.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 30 Minuten"
+    }
+   ],
+   "tags": [
+    "suppe",
+    "protein",
+    "huhn",
+    "schnell",
+    "glas",
+    "chinesisch"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 500.0,
+     "unit": "g",
+     "item": "Hähnchenbrust (in dünne Scheiben geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 150.0,
+     "unit": "g",
+     "item": "Chinesische Glasnudeln",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "l",
+     "item": "Hühnerbrühe",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 20.0,
+     "unit": "g",
+     "item": "frischer Ingwer (in Scheiben geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "Stück",
+     "item": "Knoblauchzehen (fein gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "Stück",
+     "item": "Frühlingszwiebeln (in Streifen geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Sojasauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Austernsauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Sesamöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Pfeffer",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Bund",
+     "item": "Koriander (gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Brühe aufsetzen: Die Hühnerbrühe in einem Topf zum Kochen bringen, den frischen Ingwer, den gehackten Knoblauch und die Frühlingszwiebeln dazugeben und zehn Minuten ziehen lassen.",
+     "group": null
+    },
+    {
+     "text": "Glasnudeln vorbereiten: Die chinesischen Glasnudeln in kaltem Wasser einweichen, bis sie weich sind, und danach abtropfen lassen.",
+     "group": null
+    },
+    {
+     "text": "Hähnchen garen: Die Hähnchenbrust in dünne Scheiben schneiden und in der heißen Brühe zwei Minuten garen.",
+     "group": null
+    },
+    {
+     "text": "Sauce abschmecken: Die Brühe mit der Sojasauce, der Austernsauce, dem Sesamöl und dem Pfeffer abschmecken.",
+     "group": null
+    },
+    {
+     "text": "Nudeln einrühren: Die chinesischen Glasnudeln in die Suppe geben und eine Minute ziehen lassen, ohne dass die Suppe kocht.",
+     "group": null
+    },
+    {
+     "text": "Anrichten und servieren: Die Glasnudelsuppe in Schalen füllen, mit dem gehackten Koriander bestreuen und heiß servieren.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "orangenente-mit-orangenschale",
+   "title": "Orangenente mit Orangenschale (Chéng Pí Yā)",
+   "collection": "asien",
+   "region": "Asien",
+   "category": "China",
+   "servings": 6,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "orangenente-mit-orangenschale.webp",
+   "imageSource": "ai",
+   "description": "Geschmorte Ente mit getrockneter Orangenschale, Ingwer und einer sauce aus Soja und Austernsauce.",
+   "tip": "Die getrocknete Orangenschale vorher kurz in warmem Wasser einweichen, dann gibt sie deutlich mehr Aroma ab.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 120 Minuten"
+    }
+   ],
+   "tags": [
+    "ein-topf",
+    "protein",
+    "chinesisch"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 900.0,
+     "unit": "g",
+     "item": "Ente (in Stücke geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 10.0,
+     "unit": "g",
+     "item": "Orangenschale (getrocknet, in Stücke geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "Stück",
+     "item": "Frühlingszwiebeln (in Streifen geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "Stück",
+     "item": "Knoblauchzehen (gepresst)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 30.0,
+     "unit": "g",
+     "item": "frischer Ingwer (in Scheiben geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "EL",
+     "item": "Sojasauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "helle Sojasauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Austernsauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Zucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Reiswein",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Fünf-Gewürz-Pulver",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 500.0,
+     "unit": "ml",
+     "item": "Rinderbrühe",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Sonnenblumenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Pfeffer",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Ente vorbereiten: Die Ente in Stücke schneiden, die Haut abtrennen und das Fleisch trocken tupfen.",
+     "group": null
+    },
+    {
+     "text": "Aromen vorbereiten: Die Orangenschale in warmem Wasser einweichen, den gepressten Knoblauch und den frischen Ingwer bereitlegen.",
+     "group": null
+    },
+    {
+     "text": "Ente anbraten: Das Sonnenblumenöl in einem Topf erhitzen und die Entenstücke rundum acht Minuten kräftig anbraten.",
+     "group": null
+    },
+    {
+     "text": "Ente schmoren: Die Frühlingszwiebeln, den Knoblauch und den frischen Ingwer dazugeben, die Sojasauce, die helle Sojasauce, die Austernsauce, den Zucker, den Reiswein und das Fünf-Gewürz-Pulver über die Ente gießen.",
+     "group": null
+    },
+    {
+     "text": "Brühe zugießen: Die Rinderbrühe und die eingeweichte Orangenschale dazugeben und alles neunzig Minuten bei niedriger Hitze schmoren.",
+     "group": null
+    },
+    {
+     "text": "Sauce eindicken: Den Deckel abnehmen und die Sauce weitere zehn Minuten offen einkochen, bis sie sirupartig glänzt.",
+     "group": null
+    },
+    {
+     "text": "Anrichten und servieren: Die Ente mit der Sauce anrichten, mit Reis servieren und mit den Frühlingszwiebeln bestreuen.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "schweinefleisch-szechuan",
+   "title": "Schweinefleisch Szechuan (Huí Guō Ròu)",
+   "collection": "asien",
+   "region": "Asien",
+   "category": "China",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "schweinefleisch-szechuan.webp",
+   "imageSource": "ai",
+   "description": "Doppelt gebratenes Schweinefleisch mit Kohl, Bambussprossen und scharfer Chili-Bohnenpaste.",
+   "tip": "Das Fleisch zuerst garen und dann erneut anbraten – genau das macht dieses Gericht so aromatisch.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 45 Minuten"
+    }
+   ],
+   "tags": [
+    "pfanne",
+    "protein",
+    "gemüse",
+    "chinesisch"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 500.0,
+     "unit": "g",
+     "item": "Schweinefleisch (in dünne Scheiben geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 250.0,
+     "unit": "g",
+     "item": "Weißkohl (in Streifen geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "g",
+     "item": "Bambussprossen (in Streifen geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Stück",
+     "item": "rote Paprika (in Streifen geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "Stück",
+     "item": "Knoblauchzehen (fein gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 20.0,
+     "unit": "g",
+     "item": "frischer Ingwer (gerieben)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "EL",
+     "item": "Sonnenblumenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Sojasauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Austernsauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Chili-Bohnenpaste",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Zucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Fünf-Gewürz-Pulver",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Sesamöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Fleisch vorbereiten: Das Schweinefleisch in dünne Scheiben schneiden und den Weißkohl, die Bambussprossen und die rote Paprika in Streifen schneiden.",
+     "group": null
+    },
+    {
+     "text": "Fleisch garen: Das Schweinefleisch in kochendem Wasser kurz blanchieren, herausnehmen und gut abtropfen lassen.",
+     "group": null
+    },
+    {
+     "text": "Fleisch anbraten: Das Sonnenblumenöl in einem Wok erhitzen und das Schweinefleisch unter ständigem Wenden fünf Minuten knusprig braten.",
+     "group": null
+    },
+    {
+     "text": "Chili anschwitzen: Das Sesamöl dazugeben, den gehackten Knoblauch, den frischen Ingwer und die Chili-Bohnenpaste zwei Minuten rösten, bis die Sauce dunkel und duftig wird.",
+     "group": null
+    },
+    {
+     "text": "Gemüse garen: Den Weißkohl, die Bambussprossen und die rote Paprika dazugeben und vier Minuten unter Rühren braten.",
+     "group": null
+    },
+    {
+     "text": "Sauce abschmecken: Mit der Sojasauce, der Austernsauce, dem Zucker und dem Fünf-Gewürz-Pulver abschmecken, eine Minute schwenken und mit Reis servieren.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "schweinefleisch-mit-erdnusssauce",
+   "title": "Schweinefleisch mit Erdnusssauce (Moo Satay)",
+   "collection": "asien",
+   "region": "Asien",
+   "category": "Thailand",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "schweinefleisch-mit-erdnusssauce.webp",
+   "imageSource": "ai",
+   "description": "Angebratenes Schweinefleisch mit einer cremigen Erdnusssauce aus Kokosmilch, Chili und Zitronensaft.",
+   "tip": "Die Erdnussbutter mit etwas Kokosmilch glatt rühren, sonst bleibt die Sauce klumpig.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 30 Minuten"
+    }
+   ],
+   "tags": [
+    "sauce",
+    "pfanne",
+    "protein",
+    "gemüse"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 600.0,
+     "unit": "g",
+     "item": "Schweinefleisch (in Würfel geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "EL",
+     "item": "Erdnussbutter",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "ml",
+     "item": "Kokosmilch",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Stück",
+     "item": "rote Paprika (in Streifen geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "Stück",
+     "item": "Frühlingszwiebeln (in Streifen geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "Stück",
+     "item": "Knoblauchzehen (fein gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 20.0,
+     "unit": "g",
+     "item": "frischer Ingwer (gerieben)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "EL",
+     "item": "Sonnenblumenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Sojasauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Zitronensaft",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Honig",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "scharfe Chilisauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Kreuzkümmel",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Erdnüsse (geröstet)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Fleisch anbraten: Das Sonnenblumenöl in einer Pfanne erhitzen und das Schweinefleisch sechs Minuten rundum goldbraun anbraten.",
+     "group": null
+    },
+    {
+     "text": "Aromaten rösten: Den gehackten Knoblauch, den frischen Ingwer und die rote Paprika dazugeben und zwei Minuten rösten.",
+     "group": null
+    },
+    {
+     "text": "Sauce anrühren: Die Erdnussbutter mit der Kokosmilch, der Sojasauce, dem Zitronensaft, dem Honig, der scharfen Chilisauce und dem Kreuzkümmel glatt verrühren.",
+     "group": null
+    },
+    {
+     "text": "Sauce garen: Die Sauce dazugeben, die Frühlingszwiebeln hinzufügen und alles fünf Minuten bei niedriger Hitze köcheln lassen, bis die Sauce cremig wird.",
+     "group": null
+    },
+    {
+     "text": "Anrichten und servieren: Das Schweinefleisch mit der Erdnusssauce auf Reis anrichten und mit den gerösteten Erdnüssen bestreuen.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "kabeljau-mit-mango-sauce",
+   "title": "Kabeljau mit Mango-Sauce (Ikan Mangga)",
+   "collection": "asien",
+   "region": "Asien",
+   "category": "Südostasien",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "kabeljau-mit-mango-sauce.webp",
+   "imageSource": "ai",
+   "description": "Gebratener Kabeljau mit einer fruchtigen Sauce aus Mango, Essig und Ingwer.",
+   "tip": "Die Mango erst nach dem Braten des Fisches dazugeben, damit sie als frische Sauce auftritt.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 30 Minuten"
+    }
+   ],
+   "tags": [
+    "sauce",
+    "pfanne",
+    "protein",
+    "gemüse",
+    "schnell"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 700.0,
+     "unit": "g",
+     "item": "Kabeljau (in Stücke geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "Stück",
+     "item": "Mango (frisch, in Würfel geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Stück",
+     "item": "rote Paprika (in Würfel geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "Stück",
+     "item": "Frühlingszwiebeln (in Streifen geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "Stück",
+     "item": "Knoblauchzehen (fein gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 20.0,
+     "unit": "g",
+     "item": "frischer Ingwer (gerieben)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "EL",
+     "item": "Sonnenblumenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "EL",
+     "item": "Essig",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Zucker",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Sojasauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Ingwerpulver",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Speisestärke",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "geröstete Erdnüsse",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Fisch vorbereiten: Den Kabeljau in Stücke schneiden und die Mango, die rote Paprika und die Frühlingszwiebeln in Würfel beziehungsweise Streifen schneiden.",
+     "group": null
+    },
+    {
+     "text": "Fisch anbraten: Das Sonnenblumenöl in einer Pfanne erhitzen und den Kabeljau von beiden Seiten kräftig anbraten, bis er goldbraun ist.",
+     "group": null
+    },
+    {
+     "text": "Sauce anrühren: Die Mango, den Essig, den Zucker, die Sojasauce, den Ingwerpulver und die Speisestärke mit 100 ml Wasser verrühren.",
+     "group": null
+    },
+    {
+     "text": "Sauce garen: Den gehackten Knoblauch und den frischen Ingwer dazugeben, die Sauce angießen und drei Minuten köcheln lassen, bis sie dickflüssig wird.",
+     "group": null
+    },
+    {
+     "text": "Gemüse zu geben: Die rote Paprika und die Frühlingszwiebeln hinzufügen und zwei Minuten weiter köcheln.",
+     "group": null
+    },
+    {
+     "text": "Anrichten und servieren: Den Kabeljau mit der Mango-Sauce auf Reis anrichten und mit den gerösteten Erdnüssen bestreuen.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "madeira-rind-mit-austernsauce",
+   "title": "Madeira-Rind mit Austernsauce (Rind à la Madeira)",
+   "collection": "europa",
+   "region": "Europa",
+   "category": "Österreich & Deutschland",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "madeira-rind-mit-austernsauce.webp",
+   "imageSource": "ai",
+   "description": "Geschmortes Rindfleisch in einer reduzierten Madeira-Sauce mit Austernsauce, Zwiebeln und Champignons.",
+   "tip": "Den Madeira erst nach dem Anbraten des Fleisches zugießen, damit die Sauce nicht bitter wird.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 60 Minuten"
+    }
+   ],
+   "tags": [
+    "ein-topf",
+    "sauce",
+    "protein",
+    "gemüse"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 700.0,
+     "unit": "g",
+     "item": "Rinderhüfte (in Würfel geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 250.0,
+     "unit": "ml",
+     "item": "Madeira (Wein)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Austernsauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Sojasauce",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Tomatenmark",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Stück",
+     "item": "Zwiebel (in Halbmonde geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "Stück",
+     "item": "Karotten (in Scheiben geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "g",
+     "item": "Champignons (in Scheiben geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Butter",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Sonnenblumenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Speisestärke",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 100.0,
+     "unit": "ml",
+     "item": "Rinderbrühe",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Pfeffer",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rind vorbereiten: Die Rinderhüfte in gleichmäßige Würfel schneiden und mit dem Salz und dem Pfeffer würzen.",
+     "group": null
+    },
+    {
+     "text": "Rind anbraten: Das Sonnenblumenöl in einer Pfanne erhitzen und die Rindwürfel rundum scharf anbraten, bis sie dunkel gebräunt sind.",
+     "group": null
+    },
+    {
+     "text": "Gemüse anbraten: Die Zwiebel und die Karotten in der gleichen Pfanne anschwitzen und die Champignons dazugeben.",
+     "group": null
+    },
+    {
+     "text": "Sauce ansetzen: Die Butter zerlassen, das Tomatenmark kurz anschwitzen und mit dem Madeira sowie der Rinderbrühe ablöschen.",
+     "group": null
+    },
+    {
+     "text": "Sauce binden: Die Austernsauce, die Sojasauce und die Speisestärke dazugeben, die Sauce einkochen und das Rind darin schmoren.",
+     "group": null
+    },
+    {
+     "text": "Anrichten und servieren: Das Rindfleisch mit der Madeira-Sauce anrichten und mit Reis oder Semmeln servieren.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "ueberbackener-kabeljau-in-biersauce",
+   "title": "Überbackener Kabeljau in Biersauce",
+   "collection": "europa",
+   "region": "Europa",
+   "category": "Österreich & Deutschland",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "ueberbackener-kabeljau-in-biersauce.webp",
+   "imageSource": "ai",
+   "description": "Kabeljau in einer kräftigen Biersauce mit Sahne und Senf, überbacken mit Bergkäse.",
+   "tip": "Die Biersauce vor dem Überbacken kurz aufkochen, sonst läuft sie beim Gratinieren über.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 60 Minuten"
+    }
+   ],
+   "tags": [
+    "ein-topf",
+    "beilage",
+    "sauce",
+    "protein"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 800.0,
+     "unit": "g",
+     "item": "Kabeljau (in Stücke geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 400.0,
+     "unit": "ml",
+     "item": "Bier (hell)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "ml",
+     "item": "Fischfond",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "ml",
+     "item": "Sahne",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Mehl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Stück",
+     "item": "Zwiebel (fein gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Butter",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Senf",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Senfkorn",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Paprikapulver",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 150.0,
+     "unit": "g",
+     "item": "Bergkäse (gerieben)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Semmelbrösel",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Zitronensaft",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Pfeffer",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Fisch vorbereiten: Den Kabeljau in Stücke schneiden, mit dem Salz und dem Zitronensaft würzen und in eine flache Form legen.",
+     "group": null
+    },
+    {
+     "text": "Sauce ansetzen: Die Butter in einer Pfanne schmelzen, die Zwiebel anschwitzen, das Mehl einrühren und mit dem Bier und dem Fischfond ablöschen.",
+     "group": null
+    },
+    {
+     "text": "Sauce verfeinern: Die Sahne, den Senf, das Senfkorn und das Paprikapulver dazugeben und die Sauce fünf Minuten cremig köcheln lassen.",
+     "group": null
+    },
+    {
+     "text": "Sauce auffüllen: Die Sauce über den Kabeljau gießen, bis alles bedeckt ist, und den Bergkäse sowie die Semmelbrösel darüber streuen.",
+     "group": null
+    },
+    {
+     "text": "Gratin überbacken: Die Form bei 190 Grad in den Ofen schieben und 25 Minuten überbacken, bis die Kruste goldbraun ist.",
+     "group": null
+    },
+    {
+     "text": "Anrichten und servieren: Den überbackenen Kabeljau mit grünem Salat oder Kartoffeln servieren.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "schwammerleintopf",
+   "title": "Schwammerleintopf",
+   "collection": "europa",
+   "region": "Europa",
+   "category": "Österreich & Deutschland",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "schwammerleintopf.webp",
+   "imageSource": "ai",
+   "description": "Ein kräftiger Pilztopf aus Champignons und Steinpilzen mit Weißwein, Sahne und Thymian.",
+   "tip": "Die Pilze erst anbraten und erst danach mit der Flüssigkeit löschen, so bleibt das Aroma im Topf.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 45 Minuten"
+    }
+   ],
+   "tags": [
+    "vegetarisch",
+    "ein-topf",
+    "gemüse"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 600.0,
+     "unit": "g",
+     "item": "Champignons (in Scheiben geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "g",
+     "item": "Steinpilze (in Scheiben geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 250.0,
+     "unit": "ml",
+     "item": "Weißwein",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 300.0,
+     "unit": "ml",
+     "item": "Gemüsebrühe",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 200.0,
+     "unit": "ml",
+     "item": "Sahne",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Mehl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Butter",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Stück",
+     "item": "Zwiebel (fein gehackt)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Thymian (getrocknet)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Bund",
+     "item": "Schnittlauch (geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Pfeffer",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Semmelbrösel",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Pilze vorbereiten: Die Champignons und die Steinpilze in Scheiben schneiden und die Zwiebel fein hacken.",
+     "group": null
+    },
+    {
+     "text": "Pilze anbraten: Die Butter in einem großen Topf schmelzen, die Zwiebel anschwitzen und die Pilze portionsweise scharf anbraten.",
+     "group": null
+    },
+    {
+     "text": "Mit Wein ablöschen: Mit dem Weißwein angießen, den Thymian dazugeben und den Wein um die Hälfte einkochen lassen.",
+     "group": null
+    },
+    {
+     "text": "Topf vollenden: Die Gemüsebrühe dazugeben, das Mehl mit etwas kaltem Wasser anrühren und unterrühren, dann die Sahne zufügen.",
+     "group": null
+    },
+    {
+     "text": "Topf eindicken: Den Schwammerleintopf bei niedriger Hitze zwanzig Minuten köcheln lassen, bis die Sauce cremig ist.",
+     "group": null
+    },
+    {
+     "text": "Anrichten und servieren: Den Topf mit dem geschnittenen Schnittlauch bestreuen, die Semmelbrösel darüber streuen und mit Brot servieren.",
+     "group": null
+    }
+   ]
+  },
+  {
+   "id": "bierfleisch-mit-frittierten-selleriescheiben",
+   "title": "Bierfleisch mit frittierten Selleriescheiben",
+   "collection": "europa",
+   "region": "Europa",
+   "category": "Österreich & Deutschland",
+   "servings": 4,
+   "servingsEstimated": true,
+   "servingsNote": "Portionsangabe als Richtwert.",
+   "image": "bierfleisch-mit-frittierten-selleriescheiben.webp",
+   "imageSource": "ai",
+   "description": "Zartes Rindfleisch in einer dunklen Biersauce mit frittierten Selleriescheiben und Zwiebeln.",
+   "tip": "Die Selleriescheiben in zwei Durchgängen frittieren, dann bleiben sie knusprig und werden nicht zäh.",
+   "details": [
+    {
+     "label": "Zeit",
+     "value": "ca. 90 Minuten"
+    }
+   ],
+   "tags": [
+    "ein-topf",
+    "protein",
+    "gemüse"
+   ],
+   "dataNotes": [],
+   "origin": "eigen",
+   "sourcePages": [],
+   "sourceLabel": null,
+   "ingredients": [
+    {
+     "amount": 700.0,
+     "unit": "g",
+     "item": "Rinderhüfte (in Würfel geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 500.0,
+     "unit": "ml",
+     "item": "Bier (hell)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 300.0,
+     "unit": "ml",
+     "item": "Rinderbrühe",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "EL",
+     "item": "Mehl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Stange",
+     "item": "Sellerie (in Scheiben geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "Stück",
+     "item": "Zwiebeln (in Halbmonde geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "Stück",
+     "item": "Karotten (in Scheiben geschnitten)",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 250.0,
+     "unit": "g",
+     "item": "Semmelbrösel",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 2.0,
+     "unit": "Stück",
+     "item": "Eier",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 3.0,
+     "unit": "EL",
+     "item": "Sonnenblumenöl",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "EL",
+     "item": "Butter",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "TL",
+     "item": "Paprikapulver",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Salz",
+     "note": null,
+     "group": null,
+     "estimated": false
+    },
+    {
+     "amount": 1.0,
+     "unit": "Prise",
+     "item": "Pfeffer",
+     "note": null,
+     "group": null,
+     "estimated": false
+    }
+   ],
+   "steps": [
+    {
+     "text": "Rind vorbereiten: Die Rinderhüfte in gleichmäßige Würfel schneiden und mit dem Salz und dem Pfeffer würzen.",
+     "group": null
+    },
+    {
+     "text": "Rind anbraten: Das Sonnenblumenöl in einer Pfanne erhitzen und die Rindwürfel rundum kräftig anbraten, bis sie dunkel sind.",
+     "group": null
+    },
+    {
+     "text": "Sauce ansetzen: Die Zwiebeln und die Karotten anschwitzen, mit dem Bier und der Rinderbrühe ablöschen und das Mehl einrühren.",
+     "group": null
+    },
+    {
+     "text": "Fleisch schmoren: Das Rind in die Sauce legen, das Paprikapulver dazugeben und alles neunzig Minuten bei niedriger Hitze schmoren.",
+     "group": null
+    },
+    {
+     "text": "Sellerie frittieren: Die Selleriescheiben portionsweise im heißen Fett knusprig frittieren und auf Küchenpapier abtropfen lassen.",
+     "group": null
+    },
+    {
+     "text": "Panierte Beilage: Die Semmelbrösel mit den verklopften Eiern vermengen, die Rindwürfel panieren und in der Butter goldbraun braten.",
+     "group": null
+    },
+    {
+     "text": "Anrichten und servieren: Das Bierfleisch mit der Biersauce, den frittierten Selleriescheiben und der Panade servieren.",
      "group": null
     }
    ]

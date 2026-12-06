@@ -4,6 +4,13 @@ Alle nennenswerten Änderungen an diesem Projekt werden in dieser Datei dokument
 
 ## [Unreleased] - Dezember 2026
 
+### 16 Rezepte: Wokgerichte, asiatische Klassiker und deutsche Gerichte
+- **Neue Kategorie „Wokgerichte"** mit vier chinesischen Wokgerichten: Wok-Hähnchen mit Gemüse (Chǎo Jī Cài), Wok-Rind mit schwarzem Pfeffer (Hēi Pí Niú Ròu), Wok-Garnelen mit Chili (Lóng Xiā) und Wok-Gemüse mit Cashew (Xiāng Guō Shū Cài).
+- **Asiatische Klassiker:** Nasi Goreng mit Hähnchen, Bami Goreng mit Huhn (Mi Goreng), Curryreis mit Puten und Früchten (Nasi Kari), Glasnudelsuppe mit Hühnerfleisch (Jī Tāng Fěn Sī Tāng), Orangenente mit Orangenschale (Chéng Pí Yā), Schweinefleisch Szechuan (Huí Guō Ròu), Schweinefleisch mit Erdnusssauce (Moo Satay) und Kabeljau mit Mango-Sauce (Ikan Mangga).
+- **Deutsche Gerichte:** Madeira-Rind mit Austernsauce, überbackener Kabeljau in Biersauce, Schwammerleintopf und Bierfleisch mit frittierten Selleriescheiben.
+- **Eigene Kompositionen** mit eigenen Zutatenlisten und Schritten, keine Quellenangabe im Detail, 16 neue KI-Fotos.
+- **Bestand:** 588 Rezepte, 5452 Zutaten, 2636 Schritte, 588 KI-Fotos.
+
 ### 17 chinesische Rezepte mit Originalnamen
 - **Eigene Kompositionen** aus 10 abfotografierten Seiten mit chinesischen Gerichten: Hähnchen in Erdnusssauce, Huhn mit Walnüssen, Hähnchenbrust mit Sojasprossen, Hähnchen mit Sesam, Chili-Hühnchen nach Sichuan-Art, süß-saures Ananas-Hühnchen, Zitronenhühnchen mit Ingwer, Frühlingsrollen mit Hühnerfüllung, vegetarische Frühlingsrollen mit Tofu, Won-ton-Suppe, chinesischer Feuertopf, scharfe Pflaumensauce, Knoblauchsauce, Ente mit Gemüse nach Taiwan-Art, Ente mit Tausend Gewürzen, Rindfleisch mit Austernsauce und Rindfleisch in Sojasauce.
 - **Echter chinesischer Name im Titel** (z. B. Hähnchen in Erdnusssauce (Huā Shēng Jī), Ente mit Tausend Gewürzen (Bǎi Wèi Yā), Rindfleisch in Sojasauce (Hóng Shāo Niú Ròu)).

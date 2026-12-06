@@ -51,6 +51,14 @@ for _index in range(1, 4):
         continue
     ZONE_I.extend(getattr(_module, 'ZONE_L%d' % _index, []))
 
+# Zone M: Wokgerichte, asiatische Klassiker und deutsche Gerichte.
+for _index in range(1, 4):
+    try:
+        _module = importlib.import_module('zone_m%d' % _index)
+    except ImportError:
+        continue
+    ZONE_I.extend(getattr(_module, 'ZONE_M%d' % _index, []))
+
 import os as _os
 HERE = _os.path.dirname(_os.path.abspath(__file__))
 ROOT = _os.path.dirname(_os.path.dirname(HERE))
