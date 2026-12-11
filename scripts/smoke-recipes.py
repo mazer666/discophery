@@ -17,6 +17,7 @@ Umgebungsvariablen:
 """
 import json
 import os
+import re
 import sys
 
 from playwright.sync_api import sync_playwright
@@ -413,7 +414,38 @@ with sync_playwright() as p:
 
     browser.close()
 
-# 14) Datenebene: Ziel zehn Rezepte je Unterregion
+# 14) Datenebene: oesterreichische Begriffe
+GERMAN_LEFTOVERS = re.compile(
+    r'\bHack\b|\bHackfleisch\b|\bHähnchen\b|\bSahne\b|\bBrötchen\b'
+    r'|\bKartoffeln?\b|\bTomaten?\b|\bQuark\b|\bSpätzle\b|\bPflaumen?\b'
+    r'|\bAubergine\b|\bAprikose\b|\bMöhren?\b|\bPoulet\b')
+
+
+def recipe_texts(recipe):
+    texts = [recipe.get('title'), recipe.get('description'), recipe.get('tip')]
+    for ingredient in recipe.get('ingredients') or []:
+        texts.extend([ingredient.get('item'), ingredient.get('note'),
+                      ingredient.get('group')])
+    for step in recipe.get('steps') or []:
+        texts.extend([step.get('text'), step.get('group')])
+    for side in recipe.get('sides') or []:
+        texts.extend(side.get('items'))
+        texts.append(side.get('label'))
+    return [t for t in texts if t]
+
+
+leftovers = []
+for recipe in DATA['recipes']:
+    for text in recipe_texts(recipe):
+        if GERMAN_LEFTOVERS.search(text):
+            leftovers.append('%s: %s' % (recipe['title'], text[:80]))
+check('Keine deutschen Begriffe mehr im Datensatz', not leftovers, leftovers[:5])
+
+all_text = ' '.join(t for recipe in DATA['recipes'] for t in recipe_texts(recipe))
+for term in ['Faschiertes', 'Erdäpfel', 'Paradeiser', 'Obers', 'Semmel', 'Nockerl']:
+    check('Oesterreichischer Begriff "%s" kommt vor' % term, term in all_text)
+
+# 15) Datenebene: Ziel zehn Rezepte je Unterregion
 for name, minimum in TARGET_CATEGORIES.items():
     count = CATEGORY_COUNTS.get(name, 0)
     check('Unterregion %s hat mindestens %d Rezepte' % (name, minimum), count >= minimum, count)

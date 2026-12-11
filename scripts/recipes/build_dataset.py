@@ -15,6 +15,7 @@ from zone_f1 import ZONE_F1
 from tags import tags_for, ALLOWED_TAGS, TAG_ORDER
 from side_dishes import sides_for
 from side_catalogue import CATALOGUE, normalize_sides
+from austrian import austrianize_recipe
 import importlib
 
 try:
@@ -857,6 +858,14 @@ def build():
         # Die Beilagen auf die Katalognamen bringen, damit sie als Links
         # auf das jeweilige Beilagen-Rezept funktionieren.
         r['sides'] = normalize_sides(r.get('sides'))
+
+    # --- Oesterreichische Begriffe
+    # Die Umstellung kommt bewusst am Ende: Sonderkategorien und Beilagen
+    # werden aus den deutschen Ausgangstexten abgeleitet. Beilagen-Namen und
+    # Titel der Beilagen-Rezepte stammen dabei aus derselben Quelle und
+    # bleiben nach der Umstellung gleich, damit die Verlinkung stimmt.
+    for r in recipes:
+        austrianize_recipe(r)
 
     # --- Validierung
     problems = []

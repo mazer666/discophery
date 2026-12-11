@@ -4,6 +4,13 @@ Alle nennenswerten Änderungen an diesem Projekt werden in dieser Datei dokument
 
 ## [Unreleased] - Dezember 2026
 
+### Oesterreichische Sprache in allen Rezepten
+- **Die App spricht jetzt durchgehend Oesterreichisch:** Hackfleisch heisst Faschiertes, Hähnchen heisst Huhn, Sahne heisst Obers, Brötchen heisst Semmel, Kartoffel heisst Erdapfel, Tomate heisst Paradeiser, Aubergine heisst Melanzani, Aprikose heisst Marille, Möhre heisst Karotte, Quark heisst Topfen, Spätzle heisst Nockerl und Pflaume heisst Zwetschke.
+- **Die Umstellung läuft als Regel im Build** (`scripts/recipes/austrian.py`), damit Titel, Zutaten, Schritte, Beschreibungen, Tipps und Beilagen aller Zonen gleich behandelt werden: 86 Titel und rund 1800 Textstellen in 465 von 772 Rezepten.
+- **Komposita werden mitgeführt:** Rinderhack wird Rinderfaschiertes, Bratkartoffeln werden Braterdäpfel, Kartoffelsalat wird Erdapfelsalat, Burgerbrötchen wird Burgersemmel, Tomatensauce wird Paradeisersauce und Hühnerkeulen bleiben Hühnerkeulen.
+- **„gehackt" und „hacken" bleiben unverändert**, nur die Zutat „Hack" heisst jetzt „Faschiertes". „Süßkartoffel" bleibt ebenfalls so.
+- **IDs und Bilddateien bleiben unverändert**, damit bestehende Links und die KI-Fotos gültig bleiben.
+
 ### Rock & Cook: 13 Gerichte aus den Fotoseiten neu formuliert
 - **Die Rezepte aus dem Rock-&-Cook-Buch** sind jetzt als eigene Kompositionen in der Sammlung: Schwarzes Risotto mit Tintfisch und Sepia, Tropischer Hot Dog mit Hackfleisch und Ananas, Oktopus-Salat mit Paprika und Olivenöl, Schokoladenkuchen mit Kinderschokolade, knusprige Frühlingsrollen aus dem Backofen, Fisch-Tacos mit Chili und Limette, geräuchertes Hähnchen am Knochen in Bouillon, Frühlingszwiebelsuppe mit Käsebrot, Fish & Chips mit Essigsauce, Wraps mit Hähnchen, Tomate und Mozzarella, geschwärzter Fisch aus der Pfanne, Limetten-Tarte mit Zitronencreme und vietnamesische Suppe mit Garnelen und Limette.
 - **Eigene Zutatenlisten und Schritte**, keine Bandnamen, keine Album- oder Songtitel, keine Zitate und keine Quellenangabe — die Rezepte stehen unter dem Tag `rock-cook` und zählen zu den 28 Rock-&-Cook-Rezepten.
