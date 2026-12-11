@@ -9,6 +9,7 @@ Alle nennenswerten Änderungen an diesem Projekt werden in dieser Datei dokument
 - **Die Umstellung läuft als Regel im Build** (`scripts/recipes/austrian.py`), damit Titel, Zutaten, Schritte, Beschreibungen, Tipps und Beilagen aller Zonen gleich behandelt werden: 86 Titel und rund 1800 Textstellen in 465 von 772 Rezepten.
 - **Komposita werden mitgeführt:** Rinderhack wird Rinderfaschiertes, Bratkartoffeln werden Braterdäpfel, Kartoffelsalat wird Erdapfelsalat, Burgerbrötchen wird Burgersemmel, Tomatensauce wird Paradeisersauce und Hühnerkeulen bleiben Hühnerkeulen.
 - **„gehackt" und „hacken" bleiben unverändert**, nur die Zutat „Hack" heisst jetzt „Faschiertes". „Süßkartoffel" bleibt ebenfalls so.
+- **Fälle stimmen:** „mit Hack" heisst „mit Faschiertem", „das Hack" heisst „das Faschierte", und die Mehrzahl im Dativ wird korrekt gebildet („mit den Erdäpfeln", „mit frischen Paradeisern").
 - **IDs und Bilddateien bleiben unverändert**, damit bestehende Links und die KI-Fotos gültig bleiben.
 
 ### Rock & Cook: 13 Gerichte aus den Fotoseiten neu formuliert

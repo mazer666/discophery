@@ -44,6 +44,30 @@ def _rx(pattern, ignore_case=True):
 # klein. So entsteht aus "Rinderhack" das richtige "Rinderfaschiertes".
 RULES = [
     # --- Hack und Faschiertes ---------------------------------------------
+    # Faelle mit Artikel oder Praeposition zuerst: "mit Hack" heisst
+    # "mit Faschiertem", "das Hack" heisst "das Faschierte".
+    (_rx(r'(?<=mit )Hackfleisch(?![a-zäöüß])'), 'Faschiertem'),
+    (_rx(r'(?<=mit )Hack(?![a-zäöüß])'), 'Faschiertem'),
+    (_rx(r'(?<=dem )Hackfleisch(?![a-zäöüß])'), 'Faschiertem'),
+    (_rx(r'(?<=dem )Hack(?![a-zäöüß])'), 'Faschiertem'),
+    (_rx(r'(?<=den )Hack(?![a-zäöüß])'), 'Faschiertem'),
+    (_rx(r'(?<=aus )Hackfleisch(?![a-zäöüß])'), 'Faschiertem'),
+    (_rx(r'(?<=aus )Hack(?![a-zäöüß])'), 'Faschiertem'),
+    (_rx(r'(?<=von )Hack(?![a-zäöüß])'), 'Faschiertem'),
+    (_rx(r'(?<=zu )Hack(?![a-zäöüß])'), 'Faschiertem'),
+    (_rx(r'(?<=in )Hack(?![a-zäöüß])'), 'Faschiertem'),
+    (_rx(r'(?<=bei )Hack(?![a-zäöüß])'), 'Faschiertem'),
+    (_rx(r'(?<=vor )Hack(?![a-zäöüß])'), 'Faschiertem'),
+    (_rx(r'(?<=nach )Hack(?![a-zäöüß])'), 'Faschiertem'),
+    (_rx(r'(?<=ohne )Hack(?![a-zöüß])'), 'Faschiertem'),
+    (_rx(r'(?<=das )Hackfleisch(?![a-zäöüß])'), 'Faschierte'),
+    (_rx(r'(?<=das )Hack(?![a-zäöüß])'), 'Faschierte'),
+    (_rx(r'(?<=des )Hack(?![a-zäöüß])'), 'Faschierten'),
+    (_rx(r'(?<=der )Hack(?![a-zäöüß])'), 'Faschiertem'),
+    (_rx(r'Hackfleischsauce'), 'faschiertesaue'),
+    (_rx(r'Rinderhackscheiben'), 'rinderfaschiertes-Scheiben'),
+    (_rx(r'Lammhackklopse'), 'lammfaschiertes-Klopse'),
+    (_rx(r'Hackchen'), 'faschiertes'),
     (_rx(r'Hackfleisch'), 'faschiertes'),
     (_rx(r'Hackfüllung'), 'faschiertesfüllung'),
     (_rx(r'Hackmasse'), 'faschiertesmasse'),
@@ -162,6 +186,31 @@ RULES = [
 ]
 
 
+# Mehrzahl im Dativ: "die Erdäpfel" heisst "den Erdäpfeln", bei den
+# Paradeisern genauso. Die beiden Wörter bekommen die Endung -n nur, wenn
+# ein Adjektiv im Dativ oder der Artikel "den" davorsteht.
+_DATIVE_PLURAL = re.compile(r'\b(Erdäpfel|Paradeiser)\b')
+
+
+def _fix_dative_plural(text):
+    def repl(match):
+        word = match.group(0)
+        before = text[:match.start()].rstrip()
+        tokens = before.split(' ') if before else []
+        previous = tokens[-1].lower() if tokens else ''
+        article = tokens[-2].lower() if len(tokens) > 1 else ''
+        if previous == 'den':
+            return word + 'n'
+        # Ein Adjektiv mit -endung -en zeigt den Dativ, ausser der Artikel
+        # "die" oder "der" steht davor, dann ist der Nominativ gemeint.
+        if (previous.endswith('en') and len(previous) > 3
+                and article not in ('die', 'der', 'das')):
+            return word + 'n'
+        return word
+
+    return _DATIVE_PLURAL.sub(repl, text)
+
+
 def _apply(pattern, replacement, text):
     """Ersetzt nach der Regel und haelt die Grossschreibung passend."""
     def repl(match):
@@ -190,7 +239,7 @@ def austrianize(text):
         out = _apply(pattern, replacement, out)
     for index, term in enumerate(PROTECTED):
         out = out.replace('\x00%d\x00' % index, term)
-    return out
+    return _fix_dative_plural(out)
 
 
 def austrianize_recipe(recipe):
