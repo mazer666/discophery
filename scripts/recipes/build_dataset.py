@@ -93,6 +93,14 @@ except ImportError:
     ZONE_U1 = []
 ZONE_I.extend(ZONE_U1)
 
+# Zone V: eigene Kompositionen nach den Gerichten der eigenen Speisekarten.
+for _index in range(1, 10):
+    try:
+        _module = importlib.import_module('zone_v%d' % _index)
+    except ImportError:
+        continue
+    ZONE_I.extend(getattr(_module, 'ZONE_V%d' % _index, []))
+
 # Zone S: Gerichte, die beim Abgleich der abfotografierten Seiten fehlten.
 try:
     from zone_s1 import ZONE_S1
